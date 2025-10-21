@@ -1,4 +1,4 @@
-# Welcome to the madeinportugal.store!
+## Welcome to the madeinportugal.store!
 
 Artificial Intelligence (AI), particularly Generative AI, is transforming various domains, including software development, which is of paramount importance to our profession.
 
