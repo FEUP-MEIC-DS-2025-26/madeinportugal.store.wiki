@@ -36,25 +36,26 @@ All documentation and knowledge pertaining to the overall system of tools and ea
 ## Collaborative Tools
 Digital collaboration will take place at a team of Microsoft Teams, using several public and provate channels 
 
-## One team, one..many microservices and assistants...
+## Prototypes, Services, Assistants
 Each team will focus ideally on a small set of services, assistants or tools to develop and integrate in the whole ecosystem.
 
 Here is a list of initial ideas being prototyped (to explore and validate the technologies involved):
 * Store (automation tools, using the Jumpseller API)
-  * [T1.1: ...](https://github.com/FEUP-MEIC-DS-2025-26/)
+  * [T0.0: <prototype short name>](#)
   * ...
 
 * Backoffice (web apps and tools)
   * [T7.3: Flag spam and malicious reviews on products](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/AI%E2%80%90Powered-Spam-Malicious-Review--Detection)
   * [T7.1: Product configuration page](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5B7.1-Prototype%5D-Product-Configuration-Page)
+  * [T0.0: <prototype short name>](#)
   * ...
 
 * Knowledge Base (wikibase integration tools)
-  * [T1.1: ...](https://github.com/FEUP-MEIC-DS-2025-26/)
+  * [T0.0: <prototype short name>](#)
   * ...
 
 * Community (landing web page for the marketplace and tools)
-  * [T1.1: ...](https://github.com/FEUP-MEIC-DS-2025-26/)
+  * [T0.0: <prototype short name>](#)
   * ...
 
 Since software development is a very broad topic, we will focus on supporting Agile Software Development (from user stories to acceptance tests and continuous delivery), eventually for a specific kind of applications and using a custom technological stack, still to be defined.
