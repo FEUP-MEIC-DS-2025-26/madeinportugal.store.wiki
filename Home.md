@@ -34,7 +34,7 @@ The course employs a feature team strategy, with each team supervised by a dedic
 All documentation and knowledge pertaining to the overall system of tools and each individual tool should be housed within this wiki, and only here. 
 
 ## Collaborative Tools
-Digital collaboration will take place at a team of Microsoft Teams, using several public and provate channels 
+Digital collaboration will take place at [a team of Microsoft Teams](https://teams.microsoft.com/l/team/19%3AsQXc22bIR5Ay6cLN0Cw6CkeY6uFSLO7cCis374YRTzc1%40thread.tacv2/conversations?groupId=96c9c6ef-624c-42c5-b78a-b1909159d70a&tenantId=b7821bc8-67cc-447b-b579-82f7854174fc), using several public and provate channels 
 
 ## Prototypes, Services, Assistants
 Each team will focus ideally on a small set of services, assistants or tools to develop and integrate in the whole ecosystem.
