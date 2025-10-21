@@ -47,6 +47,7 @@ Here is a list of initial ideas being prototyped (to explore and validate the te
 * Backoffice (web apps and tools)
   * [T7.3: Flag spam and malicious reviews on products](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/AI%E2%80%90Powered-Spam-Malicious-Review--Detection)
   * [T7.1: Product configuration page](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5B7.1-Prototype%5D-Product-Configuration-Page)
+  * [T5.1: Private messages](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5B5.1-Prototype%5D-Private-Messages)
   * [T0.0: <prototype short name>](#)
   * ...
 
