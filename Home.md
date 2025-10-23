@@ -44,7 +44,7 @@ Here is a list of initial ideas being prototyped (to explore and validate the te
   * [T0.0: <prototype short name>](#)
   * [T5.3: E‐Commerce Core Features](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5BT5.3-Prototype%5D-E%E2%80%90Commerce-Core-Features)
   * [T4.4: Product Categories](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5B4.4-Prototype%5D-Product-Categories)
-  * ...
+  * [T6.1: Checkout Flow]()
 
 * Backoffice (web apps and tools)
   * [T7.3: Flag spam and malicious reviews on products](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/AI%E2%80%90Powered-Spam-Malicious-Review--Detection)
