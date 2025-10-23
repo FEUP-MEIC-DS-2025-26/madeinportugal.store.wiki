@@ -1,4 +1,4 @@
-## Welcome to the madeinportugal.store!
+[text](url)## Welcome to the madeinportugal.store!
 
 Artificial Intelligence (AI), particularly Generative AI, is transforming various domains, including software development, which is of paramount importance to our profession.
 
@@ -42,7 +42,7 @@ Each team will focus ideally on a small set of services, assistants or tools to 
 Here is a list of initial ideas being prototyped (to explore and validate the technologies involved):
 * Store (automation tools, using the Jumpseller API)
   * [T0.0: <prototype short name>](#)
-  * [T5.3: E‐Commerce Core Features] (https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5BT5.3-Prototype%5D-E%E2%80%90Commerce-Core-Features)(#)
+  * [T5.3: E‐Commerce Core Features](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5BT5.3-Prototype%5D-E%E2%80%90Commerce-Core-Features)
   * ...
 
 * Backoffice (web apps and tools)
