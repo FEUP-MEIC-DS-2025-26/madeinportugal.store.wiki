@@ -61,6 +61,7 @@ Here is a list of initial ideas being prototyped (to explore and validate the te
   * [T7.2: Image Search Service](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5B7.2-Prototype%5D-Image-Search-Service)
   * [T5.4: Delivery Choices](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5B5.4-Prototype%5D-Delivery-Choices)
   * [T4.3: Producer Description](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5B4.3-Prototype%5D-Producer-Description)
+  * [T4.4: Product Categories](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5B4.4-Prototype%5D-Product-Categories)
   * [T0.0: <prototype short name>](#)
   * ...
 
