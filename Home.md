@@ -43,6 +43,7 @@ Here is a list of initial ideas being prototyped (to explore and validate the te
 * Store (automation tools, using the Jumpseller API)
   * [T0.0: <prototype short name>](#)
   * [T5.3: E‐Commerce Core Features](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5BT5.3-Prototype%5D-E%E2%80%90Commerce-Core-Features)
+  * [T4.4: Product Categories](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5B4.4-Prototype%5D-Product-Categories)
   * ...
 
 * Backoffice (web apps and tools)
@@ -61,7 +62,7 @@ Here is a list of initial ideas being prototyped (to explore and validate the te
   * [T7.2: Image Search Service](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5B7.2-Prototype%5D-Image-Search-Service)
   * [T5.4: Delivery Choices](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5B5.4-Prototype%5D-Delivery-Choices)
   * [T4.3: Producer Description](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5B4.3-Prototype%5D-Producer-Description)
-  * [T4.4: Product Categories](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5B4.4-Prototype%5D-Product-Categories)
+  * [T4.4: Navigation Bar](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5B4.4-Prototype%5D-Navigation-Bar)
   * [T0.0: <prototype short name>](#)
   * ...
 
