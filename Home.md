@@ -1,4 +1,4 @@
-[text](url)## Welcome to the madeinportugal.store!
+## Welcome to the madeinportugal.store!
 
 Artificial Intelligence (AI), particularly Generative AI, is transforming various domains, including software development, which is of paramount importance to our profession.
 
@@ -6,7 +6,7 @@ Our objective is to assess the current state of AI to effectively support softwa
 
 All the exploration will be conducted through direct application to the development of a substantial software system: madeinportugal.store, aka mip.s.
 
-## Vision 
+## Vision
 Our case study will focus on a marketplace dedicated to the sustainable fair-trade of local and regional traditional products originating from Portugal. These products face a significant risk of disappearing from our homes, shops, production, economy, and the planet.
 
 The main purpose of madeinportugal.store in the course is to serve as a platform for brainstorming, envisioning, designing, implementing, and integrating a comprehensive software system deployed on the cloud. This system will encompass an orchestrated ensemble of minimal AI assistants, web services, and tools that will seamlessly interoperate to form a vast digital ecosystem. The core component is an online store, which will be kindly provided by [Jumpseller](https://jumpseller.pt/), a company based in Porto. The store will be configured using their [API](https://jumpseller.pt/support/api/).
@@ -31,10 +31,10 @@ The course employs a feature team strategy, with each team supervised by a dedic
 - Daniel Pinho (Classes 1MEIC04 and 1MEIC06)
 
 ## Wiki
-All documentation and knowledge pertaining to the overall system of tools and each individual tool should be housed within this wiki, and only here. 
+All documentation and knowledge pertaining to the overall system of tools and each individual tool should be housed within this wiki, and only here.
 
 ## Collaborative Tools
-Digital collaboration will take place at [a team of Microsoft Teams](https://teams.microsoft.com/l/team/19%3AsQXc22bIR5Ay6cLN0Cw6CkeY6uFSLO7cCis374YRTzc1%40thread.tacv2/conversations?groupId=96c9c6ef-624c-42c5-b78a-b1909159d70a&tenantId=b7821bc8-67cc-447b-b579-82f7854174fc), using several public and provate channels 
+Digital collaboration will take place at [a team of Microsoft Teams](https://teams.microsoft.com/l/team/19%3AsQXc22bIR5Ay6cLN0Cw6CkeY6uFSLO7cCis374YRTzc1%40thread.tacv2/conversations?groupId=96c9c6ef-624c-42c5-b78a-b1909159d70a&tenantId=b7821bc8-67cc-447b-b579-82f7854174fc), using several public and provate channels
 
 ## Prototypes, Services, Assistants
 Each team will focus ideally on a small set of services, assistants or tools to develop and integrate in the whole ecosystem.
