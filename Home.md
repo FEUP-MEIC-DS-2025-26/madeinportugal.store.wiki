@@ -88,7 +88,7 @@ The complete list of best development practices enforced can be found [here](Pra
 
 ## Development Conventions
 
-Hera are conventions defined for all teams follow together.
+Here are conventions defined for all teams follow together.
 
 * [Definition of Ready, aka DoR](Definition-of-Ready)
 * [Definition of Done, aka DoD](Definition-of-Done)
