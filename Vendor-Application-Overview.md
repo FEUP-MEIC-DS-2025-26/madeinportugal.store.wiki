@@ -30,33 +30,33 @@ This module ensures transparency, structured verification, and a clear communica
 ## 4. User Flow Diagram
 
 ```text
-┌──────────────────────────┐
-│ Producer accesses Vendor │
-│ Application page         │
-└────────────┬─────────────┘
-             ↓
-   Fills in business details
-             ↓
-  Uploads logo + certification
-             ↓
-  Progress bar updates (50%, 75%, etc.)
-             ↓
+   ┌──────────────────────────┐
+   │ Producer accesses Vendor │
+   │ Application page         │
+   └────────────┬─────────────┘
+                ↓
+    Fills in business details
+                ↓
+   Uploads logo + certification
+                ↓
+Progress bar updates (50%, 75%, etc.)
+                ↓
    Clicks “Submit Application”
-             ↓
-┌──────────────────────────┐
-│ Status = Pending         │
-│ Email confirmation sent  │
-└────────────┬─────────────┘
-             ↓
-     [Admin Review Process]
-             ↓
-┌──────────────────────────┐
-│ Admin marks:             │
-│  → Under Review          │
-│  → Approved              │
-│  → Rejected              │
-└────────────┬─────────────┘
-             ↓
+                ↓
+   ┌──────────────────────────┐
+   │ Status = Pending         │
+   │ Email confirmation sent  │
+   └────────────┬─────────────┘
+                ↓
+      [Admin Review Process]
+                ↓
+   ┌──────────────────────────┐
+   │ Admin marks:             │
+   │  → Under Review          │
+   │  → Approved              │
+   │  → Rejected              │
+   └────────────┬─────────────┘
+                ↓
 Email notification sent to producer
 ```
 
