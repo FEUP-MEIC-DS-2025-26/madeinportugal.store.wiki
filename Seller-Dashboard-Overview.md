@@ -108,7 +108,7 @@ Charts & summaries update dynamically
 ## 8. Design Principles
 
 * **Data clarity:** Highlight key insights, not overload.
-* **Visual hierarchy:** Metrics → Charts → Detailed tables.
+* **Visual hierarchy:** Metrics -> Charts -> Detailed tables.
 * **Consistency:** Same layout structure across all vendor tools.
 * **Transparency:** Sellers can always trace data back to real orders.
 
