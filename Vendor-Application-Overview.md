@@ -2,7 +2,7 @@
 
 ## 1. Purpose  
 The **Vendor Application** feature enables producers to formally apply to become verified vendors within the marketplace.  
-It serves as the foundation of the Fairtrade onboarding flow — connecting sustainable producers with conscious buyers.  
+It serves as the foundation of the Fairtrade onboarding flow by connecting sustainable producers with conscious buyers.  
 
 This module ensures transparency, structured verification, and a clear communication channel between producers and admins.
 
