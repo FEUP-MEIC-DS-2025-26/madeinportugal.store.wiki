@@ -50,12 +50,12 @@ This module ensures transparency, structured verification, and a clear communica
              ↓
      [Admin Review Process]
              ↓
-┌────────────────────────────────┐
-│ Admin marks:                   │
-│  → Under Review                 │
-│  → Approved                     │
-│  → Rejected                     │
-└────────────────────────────────┘
+┌──────────────────────────┐
+│ Admin marks:             │
+│  → Under Review          │
+│  → Approved              │
+│  → Rejected              │
+└────────────┬─────────────┘
              ↓
 Email notification sent to producer
 ```
