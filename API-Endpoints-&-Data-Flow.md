@@ -26,12 +26,3 @@
 3.  Store in database &rightarrow; status: `pending`
 4.  Admin reviews &rightarrow; updates status
 5.  Vendor gets notified (future feature)
-
----
-
-## 🧠 Roles & Permissions
-
-### Public (Unauthenticated)
-* Access registration form
-* Submit application
-* View own submission status (future)
