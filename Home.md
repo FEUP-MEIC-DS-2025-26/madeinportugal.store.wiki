@@ -53,6 +53,7 @@ Here is a list of initial ideas being prototyped (to explore and validate the te
   * [T5.1: Private messages](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5B5.1-Prototype%5D-Private-Messages)
   * [T6.3: Chatbot Message Service](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5B6.3-Prototype%5D-Chatbot-Messaging-Service)
   * [T7.4: MCP Server](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5B7.4-Prototype%5D-MCP-Server)
+  * [T1.1: Certificate Submission and Validation]([1.1-Prototype]-Certificate-Submission-and-Validation)
   * [T0.0: <prototype short name>](#)
   * ...
 
@@ -95,3 +96,6 @@ Here are conventions defined for all teams follow together.
 * [Definition of Ready, aka DoR](Definition-of-Ready)
 * [Definition of Done, aka DoD](Definition-of-Done)
 
+## Communities of Practice (devCoPs)
+
+The stategy used to deploy the microservices can be found [here](devCoPs) 
