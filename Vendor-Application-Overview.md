@@ -1,86 +1,70 @@
-# 🏗️ Vendor Application Overview
+# Vendor Application Overview
 
-## 1. Purpose  
-The **Vendor Application** feature enables producers to formally apply to become verified vendors within the marketplace.  
-It serves as the foundation of the Fairtrade onboarding flow by connecting sustainable producers with conscious buyers.  
+## 1. Purpose
+The Vendor Application feature enables producers to formally onboard as vendors within the marketplace.  
+It replaces manual approval processes by directly integrating with the Jumpseller API, allowing automatic seller creation upon submission.
 
-This module ensures transparency, structured verification, and a clear communication channel between producers and admins.
+This ensures a fast, transparent, and traceable onboarding process aligned with Fairtrade standards.
 
 ---
 
 ## 2. Objectives
-- Provide an intuitive form for producers to submit their **business and certification data**.  
-- Guide producers through a **progressive onboarding** experience (with completion bar).  
-- Ensure smooth **document uploads and status tracking**.  
-- Allow **admins** to efficiently review, verify, and approve/reject applications.  
-- Maintain strong **traceability** for certifications and compliance checks.  
+- Provide an intuitive form for producers to submit business and certification data.  
+- Guide producers through a **progressive onboarding experience** (with completion bar).  
+- Enable smooth document uploads (logo, certificates, etc.).  
+- Automatically create vendor profiles through the **Jumpseller API**.  
+- Maintain traceability for certifications and compliance checks.
 
 ---
 
 ## 3. User Roles
-
 | Role | Responsibilities |
 |------|-------------------|
 | **Producer** | Fills in business profile, uploads certificates, submits application |
-| **Admin** | Reviews applications, verifies documents, manages statuses |
-| **System** | Sends email notifications, handles uploads, and tracks progress |
+| **System** | Sends confirmation email, handles uploads, integrates with Jumpseller API |
 
 ---
 
 ## 4. User Flow Diagram
-
-```text
-   ┌──────────────────────────┐
-   │ Producer accesses Vendor │
-   │ Application page         │
-   └────────────┬─────────────┘
-                ↓
-    Fills in business details
-                ↓
-   Uploads logo + certification
-                ↓
+```
+┌──────────────────────────┐
+│ Producer accesses Vendor │
+│ Application page         │
+└────────────┬─────────────┘
+             ↓
+Fills in business details
+             ↓
+Uploads logo + certification
+             ↓
 Progress bar updates (50%, 75%, etc.)
-                ↓
-   Clicks “Submit Application”
-                ↓
-   ┌──────────────────────────┐
-   │ Status = Pending         │
-   │ Email confirmation sent  │
-   └────────────┬─────────────┘
-                ↓
-      [Admin Review Process]
-                ↓
-   ┌──────────────────────────┐
-   │ Admin marks:             │
-   │  → Under Review          │
-   │  → Approved              │
-   │  → Rejected              │
-   └────────────┬─────────────┘
-                ↓
-Email notification sent to producer
+             ↓
+Clicks “Submit Application”
+             ↓
+┌──────────────────────────┐
+│ System validates input   │
+│ and sends data to API    │
+│ → Jumpseller Vendor Created │
+└────────────┬─────────────┘
+             ↓
+Email confirmation sent to producer
 ```
 
 ---
 
 ## 5. Application States
-
 | State | Description | Trigger |
 |--------|--------------|----------|
 | **Draft** | Producer is filling out the form | Auto-save or manual draft |
-| **Pending Verification** | Submitted, awaiting review | User submits form |
-| **Under Review** | Admin is assessing data | Admin updates status |
-| **Approved** | Application accepted | Admin approves |
-| **Rejected** | Application declined | Admin rejects |
+| **Submitted** | Data sent to Jumpseller API | User submits form |
 
 ---
 
 ## 6. Core Form Fields
-
 | Field | Type | Validation | Description |
 |--------|------|-------------|--------------|
 | Business Name | Text | Required, min 3 chars | Official vendor name |
 | Country | Dropdown | Required | ISO country list |
-| Description / Story | Text area | Optional, max 2000 chars | Tells the brand’s story |
+| Description / Story | Text area | Optional, max 2000 chars | Brand’s story |
 | Contact Email | Email | Required, valid format | Used for communication |
 | Logo | File upload | Optional, JPG/PNG max 2MB | Company logo |
 | Fairtrade Certificate | File upload | Required, PDF/JPG max 10MB | Proof of certification |
@@ -90,10 +74,6 @@ Email notification sent to producer
 ---
 
 ## 7. Notifications
-
 | Event | Email Subject | Recipient | Purpose |
 |--------|----------------|------------|----------|
-| Submission | “We’ve received your vendor application” | Producer | Confirms submission |
-| Review Started | “Your application is under review” | Producer | Updates progress |
-| Approved | “Welcome! You’re now a verified vendor” | Producer | Final approval |
-| Rejected | “Update on your vendor application” | Producer | Informs rejection + next steps |
+| **Submission** | “We’ve received your vendor application” | Producer | Confirms submission and next steps |
