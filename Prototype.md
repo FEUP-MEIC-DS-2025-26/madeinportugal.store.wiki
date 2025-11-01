@@ -18,7 +18,7 @@ The prototype is implemented using TypeScript and Python, with a focus on both m
 * The recent orders list surfaces important activity immediately, showcasing order details and payment status.
 
 Registration Flow:
-<img width="792" height="906" alt="image" src="https://github.com/user-attachments/assets/8ca75f53-0a16-4f86-9d98-40b24c5d2ece" />
+<img width="792" alt="image" src="https://github.com/user-attachments/assets/8ca75f53-0a16-4f86-9d98-40b24c5d2ece" />
 
 Seller Dashboard:
-<img width="1916" height="903" alt="image" src="https://github.com/user-attachments/assets/b9a8c1a3-9e97-4bb5-9760-d13ace43393a" />
+<img width="792" alt="image" src="https://github.com/user-attachments/assets/b9a8c1a3-9e97-4bb5-9760-d13ace43393a" />
