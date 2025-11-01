@@ -55,6 +55,7 @@ Here is a list of initial ideas being prototyped (to explore and validate the te
   * [T7.4: MCP Server](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5B7.4-Prototype%5D-MCP-Server)
   * [T1.1: Certificate Submission and Validation]([1.1-Prototype]-Certificate-Submission-and-Validation)
   * [T3.4: Order Tracking](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5B3.4-Prototype%5D-Order-Tracking)
+  * [T7.2: Image Search Service](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5B7.2-Prototype%5D-Image-Search-Service)
   * ...
 
 * Knowledge Base (wikibase integration tools)
@@ -63,7 +64,6 @@ Here is a list of initial ideas being prototyped (to explore and validate the te
 
 * Community (landing web page for the marketplace and tools)
   * [T1.2: Landing Page](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5B1.2-Prototype%5D-Landing-Page)
-  * [T7.2: Image Search Service](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5B7.2-Prototype%5D-Image-Search-Service)
   * [T5.4: Delivery Choices](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5B5.4-Prototype%5D-Delivery-Choices)
   * [T4.3: Producer Description](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5B4.3-Prototype%5D-Producer-Description)
   * [T4.4: Navigation Bar](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5B4.4-Prototype%5D-Navigation-Bar)
