@@ -38,6 +38,8 @@ frontend/
 
 ## 2. Individual summary
 
+Below are short explanations for the frontend files and folders shown above.
+
 - `package.json` — NPM manifest listing dependencies and scripts (dev, build, preview).
 
 - `index.html` — Vite entry HTML that mounts the React app and injects compiled assets.
