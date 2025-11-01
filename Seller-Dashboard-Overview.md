@@ -5,7 +5,7 @@
 The **Seller Dashboard** provides sellers with a centralized, visual interface to monitor sales, orders, and product performance.
 It enables data-driven decisions, operational insights, and performance tracking across various timeframes.
 
-The dashboard is designed to be simple, accessible, and visually engaging — providing transparency for small producers and established vendors alike.
+The dashboard is designed to be simple, accessible, and visually engaging, while also providing transparency for small producers and established vendors alike.
 
 ---
 
