@@ -44,7 +44,6 @@ Here is a list of initial ideas being prototyped (to explore and validate the te
   * [T0.0: <prototype short name>](#)
   * [T5.3: E‐Commerce Core Features](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5BT5.3-Prototype%5D-E%E2%80%90Commerce-Core-Features)
   * [T4.4: Product Categories](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5B4.4-Prototype%5D-Product-Categories)
-  * [T6.1: Checkout Flow](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5B6.1-Prototype%5D-Checkout-Flow)
 
 * Backoffice (web apps and tools)
   * [T3.1: Recommendations](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5B3.1-Prototype%5D-Recommendations)
@@ -56,6 +55,7 @@ Here is a list of initial ideas being prototyped (to explore and validate the te
   * [T1.1: Certificate Submission and Validation]([1.1-Prototype]-Certificate-Submission-and-Validation)
   * [T3.4: Order Tracking](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5B3.4-Prototype%5D-Order-Tracking)
   * [T7.2: Image Search Service](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5B7.2-Prototype%5D-Image-Search-Service)
+  * [T6.1: Push Notifications System](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5B6.1-Prototype%5D-Push-Notifications-System)
   * ...
 
 * Knowledge Base (wikibase integration tools)
