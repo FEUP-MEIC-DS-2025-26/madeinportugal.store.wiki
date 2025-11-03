@@ -8,7 +8,7 @@ The endpoints use Next.js App Router locations (`app/api/...`). Below is a short
 
 GET /api/products
 
-	Description: Returns the list of all products.
+        Description: Returns the list of all products.
 	Response:
 		200 OK: Array of Product objects.
 
