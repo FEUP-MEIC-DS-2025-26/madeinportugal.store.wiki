@@ -41,10 +41,8 @@ Each team will focus ideally on a small set of services, assistants or tools to 
 
 Here is a list of initial ideas being prototyped (to explore and validate the technologies involved):
 * Store (automation tools, using the Jumpseller API)
-  * [T0.0: <prototype short name>](#)
   * [T5.3: E‐Commerce Core Features](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5BT5.3-Prototype%5D-E%E2%80%90Commerce-Core-Features)
   * [T4.4: Product Categories](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5B4.4-Prototype%5D-Product-Categories)
-
 * Backoffice (web apps and tools)
   * [T3.1: Recommendations](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5B3.1-Prototype%5D-Recommendations)
   * [T7.3: Flag spam and malicious reviews on products](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5B7.3-Prototype%5D-AI%E2%80%90Powered-Spam-Malicious-Reviews--Detection)
@@ -56,20 +54,13 @@ Here is a list of initial ideas being prototyped (to explore and validate the te
   * [T3.4: Order Tracking](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5B3.4-Prototype%5D-Order-Tracking)
   * [T7.2: Image Search Service](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5B7.2-Prototype%5D-Image-Search-Service)
   * [T6.1: Push Notifications System](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5B6.1-Prototype%5D-Push-Notifications-System)
-  * [T6.4: Wishlist and Product Report](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5B6.4-Prototype%5D-Wishlist-and-Product-Report)
-  * ...
-
 * Knowledge Base (wikibase integration tools)
-  * [T0.0: <prototype short name>](#)
   * ...
-
 * Community (landing web page for the marketplace and tools)
   * [T1.2: Landing Page](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5B1.2-Prototype%5D-Landing-Page)
   * [T5.4: Delivery Choices](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5B5.4-Prototype%5D-Delivery-Choices)
   * [T4.3: Producer Description](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5B4.3-Prototype%5D-Producer-Description)
   * [T4.4: Navigation Bar](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5B4.4-Prototype%5D-Navigation-Bar)
-  * [T0.0: <prototype short name>](#)
-  * ...
 
 Since software development is a very broad topic, we will focus on supporting Agile Software Development (from user stories to acceptance tests and continuous delivery), eventually for a specific kind of applications and using a custom technological stack, still to be defined.
 
