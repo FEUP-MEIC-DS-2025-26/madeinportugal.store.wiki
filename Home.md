@@ -56,6 +56,7 @@ Here is a list of initial ideas being prototyped (to explore and validate the te
   * [T3.4: Order Tracking](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5B3.4-Prototype%5D-Order-Tracking)
   * [T7.2: Image Search Service](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5B7.2-Prototype%5D-Image-Search-Service)
   * [T6.1: Push Notifications System](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5B6.1-Prototype%5D-Push-Notifications-System)
+  * [T6.4: Wishlist and Product Report](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5B6.4-Prototype%5D-Wishlist-and-Product-Report)
   * ...
 
 * Knowledge Base (wikibase integration tools)
