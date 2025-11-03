@@ -6,30 +6,30 @@
 
 GET /api/wishlist?buyerId={buyerId}
 
-  Description: Returns the products in the wishlist for the specified user (`buyerId`).
-  Parameters:
-    buyerId (number) - ID of the user/buyer.
-  Response:
-    200 OK: Array of Product objects (products in the wishlist).
-    400 Bad Request: If `buyerId` is not provided.
+    Description: Returns the products in the wishlist for the specified user (`buyerId`).
+    Parameters:
+      buyerId (number) - ID of the user/buyer.
+    Response:
+      200 OK: Array of Product objects (products in the wishlist).
+      400 Bad Request: If `buyerId` is not provided.
 
 POST /api/wishlist/add?buyerId={buyerId}&productId={productId}
 
-  Description: Adds a product to the buyer's wishlist.
-  Parameters (query): buyerId, productId
-  Response:
-    200 OK: The created WishlistItem object.
-    400 Bad Request: If buyerId or productId is missing.
-    500 Internal Server Error: Unexpected server error.
+     Description: Adds a product to the buyer's wishlist.
+     Parameters (query): buyerId, productId
+     Response:
+       200 OK: The created WishlistItem object.
+       400 Bad Request: If buyerId or productId is missing.
+       500 Internal Server Error: Unexpected server error.
 
 DELETE /api/wishlist/remove?buyerId={buyerId}&productId={productId}
 
-  Description: Removes a product from the buyer's wishlist.
-  Parameters (query): buyerId, productId
-  Response:
-    200 OK: { success: true }
-    400 Bad Request: If buyerId or productId is missing.
-    500 Internal Server Error: Unexpected server error.
+     Description: Removes a product from the buyer's wishlist.
+     Parameters (query): buyerId, productId
+     Response:
+       200 OK: { success: true }
+       400 Bad Request: If buyerId or productId is missing.
+       500 Internal Server Error: Unexpected server error.
 
 ## Example objects
 
