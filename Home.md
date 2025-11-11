@@ -57,6 +57,7 @@ Here is a list of initial ideas being prototyped (to explore and validate the te
 * Community (landing web page for the marketplace and tools)
   * Product Discovery
     * [T1.2: Landing Page](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5B1.2-Prototype%5D-Landing-Page)
+    * [T1.3: Transaction's History](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5B1.3-Prototype%5D-Transactions'-History)
     * [T4.4: Navigation Bar](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5B4.4-Prototype%5D-Navigation-Bar)
     * [T4.3: Producer Description](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5B4.3-Prototype%5D-Producer-Description)
     * [T3.1: Recommendations](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5B3.1-Prototype%5D-Recommendations)
