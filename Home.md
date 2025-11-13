@@ -51,6 +51,7 @@ Here is a list of initial ideas being prototyped (to explore and validate the te
   * Seller
     * [T7.1: Product configuration page](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5B7.1-Prototype%5D-Product-Configuration-Page)
     * [T1.1: Certificate Submission and Validation]([1.1-Prototype]-Certificate-Submission-and-Validation)
+    * [T4.1: Seller Product Performance Table](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5B4.1-Prototype%5D-Performance-Table)
 
 * Knowledge Base (wikibase integration tools)
   * ...
