@@ -49,7 +49,7 @@ Here is a list of initial ideas being prototyped (to explore and validate the te
   * Moderator
     * [T7.3: Flag spam and malicious reviews on products](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5B7.3-Prototype%5D-AI%E2%80%90Powered-Spam-Malicious-Reviews--Detection)
   * Seller
-    * [T7.1: Product configuration page](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5B7.1-Prototype%5D-Product-Configuration-Page)
+    * [T7.1: Product configuration page](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5B7.1%5D-Product-Configuration-Page)
     * [T1.1: Certificate Submission and Validation]([1.1-Prototype]-Certificate-Submission-and-Validation)
     * [T4.1: Seller Product Performance Table](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5B4.1-Prototype%5D-Performance-Table)
 
@@ -102,4 +102,4 @@ Here are conventions defined for all teams follow together.
 
 ## Communities of Practice (devCoPs)
 
-The stategy used to deploy the microservices can be found [here](devCoPs) 
+The stategy used to deploy the microservices can be found [here](devCoPs)
