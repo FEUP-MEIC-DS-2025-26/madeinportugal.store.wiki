@@ -72,7 +72,8 @@ docker run -p 5173:5173 vendor-frontend
 # Backend
 cd backend
 docker build -t vendor-backend .
-docker run -p 8000:8000 vendor-backend```
+docker run -p 8000:8000 vendor-backend
+```
 
 Deployment is handled automatically when merging into the _main_ branch.
 
