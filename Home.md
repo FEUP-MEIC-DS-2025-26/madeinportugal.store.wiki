@@ -70,7 +70,7 @@ Here is a list of initial ideas being prototyped (to explore and validate the te
     * [T7.4: MCP Server](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5B7.4-Prototype%5D-MCP-Server)
   * Purchase & Fulfillment
     * [T5.4: Delivery Choices](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5B5.4-Prototype%5D-Delivery-Choices)
-    * [T3.4: Order Tracking](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5B3.4-Prototype%5D-Order-Tracking)
+    * [T3.4: Order Tracking](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5B3.4%5D-Order-Tracking)
 
 
 
