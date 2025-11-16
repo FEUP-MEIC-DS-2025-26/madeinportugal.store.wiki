@@ -10,11 +10,13 @@ This section is a step-by-step guide on how to setup and run our application.
 * Node.js & npm (package manager)
 * Vite (build tool)
 * Vitest (test runner)
+
 **Backend:**
 * Python 3.x
 * pip (package manager)
 * FastAPI (web framework)
 * pytest (test runner)
+
 **Both:**
 * Docker (used to test the full flow before deployment)
 
