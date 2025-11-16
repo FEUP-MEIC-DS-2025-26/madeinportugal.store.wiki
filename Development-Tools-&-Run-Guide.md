@@ -89,7 +89,8 @@ Deployment is handled automatically when merging into the _main_ branch.
 * Each module may include a _.env_ file containing runtime configuration variables, such as API URLs or secrets.
 
 **Backend .env Example**
-```
+
+```pwsh
 # -----------------------------
 # Jumpseller API Configuration
 # -----------------------------
@@ -122,6 +123,6 @@ DEBUG=False
 ```
 
 **Frontend .env Example**
-```
+```pwsh
 VITE_API_URL=https://api.madeinportugal.store
 ```
