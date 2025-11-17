@@ -16,6 +16,17 @@ T1.4.
 * ..
 * ..
 
+T2.2.
+
+During this sprint, we achieved several positive outcomes: Jumpseller became fully operational, we successfully migrated the frontend to React, built pipelines.
+
+The less positive outcomes were the tests, which where working until the integration with Jumpseller, so we have to redo them in the next sprint. We also tried to deploy to Google Cloud but unfortunately we couldn't deploy the API until the end of this sprint, so we are going to deploy it in the next one.
+
+Nevertheless, there were aspects that could have gone better. The information regarding Jumpseller was not publicly available, which meant we had to rely on another group and this caused delays. Furthermore, we only gained access to the assessment parameters very close to the end of the sprint, as they were not communicated during lectures or practical sessions, and we only noticed their publication on Moodle at the last minute.
+
+For the next sprint, it will be essential to ask the lecturers to align their expectations with us more clearly, in order to avoid delays and ensure greater transparency and efficiency in teamwork.
+
+
 **T7.1.**
 * **What Went Well**
   - Great team collaboration and proactivity.
