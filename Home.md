@@ -106,4 +106,4 @@ The stategy used to deploy the microservices can be found [here](devCoPs)
 
 ## Retrospectives
 
-All team and overall retrospectives, organized by sprint, are available [here](Retrospectives)).
+All team and overall retrospectives, organized by sprint, are available [here](Retrospectives).
