@@ -16,6 +16,20 @@ T1.4.
 * ..
 * ..
 
+**T7.1.**
+* **What Went Well**
+  - Great team collaboration and proactivity.
+  - Effective resolution of issues and blockers throughout the sprint.
+  - Collaboration with other teams for service integration.
+  - Good adherence to the project's guidelines and best practices.
+  - Consistent progress towards sprint goals and timely completion of tasks.
+
+* **What Went Wrong**
+  - Communication between some team members was a bit lacking, leading to uncertainty about task progress.
+
+* **What is Still a Problem**
+  - Some problems that ended unresolved with the delivery of the prototype (namely, resolution of some quirks of the AI integration) were still not completely addressed (mainly due to not being an objective for this sprint).
+
 ...
 
 # Sprint #2
