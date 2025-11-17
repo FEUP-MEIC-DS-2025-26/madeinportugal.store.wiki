@@ -40,6 +40,19 @@ T1.4.
 * **What is Still a Problem**
   - Some problems that ended unresolved with the delivery of the prototype (namely, resolution of some quirks of the AI integration) were still not completely addressed (mainly due to not being an objective for this sprint).
 
+
+**T7.4.**
+* **What Went Well**
+  - Tasks were more evenly spread between group members, leading to more productivity as a whole;
+  - Integration of another group's project (image search) into ours proceeded smoothly;
+  - Finished polishing prototype to allow for easier development in the future;
+  - Good adherence to the project's guidelines and best practices.
+
+* **What Went Wrong**
+  - Communication with other groups was slow, leading work to be pushed to the next sprint;
+  - Communication between some team members was a bit lacking, leading to uncertainty about progress;
+  - Project components were merged late, leading to errors having to be fixed right before deployment;
+
 ...
 
 # Sprint #2
