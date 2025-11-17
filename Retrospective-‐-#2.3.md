@@ -6,9 +6,11 @@
 
 ## What to Improve
 
-* Communication with other teams (we should be more comfortable asking questions);
-* Knowledge about the deployment pipeline (Research);
-* Feature development effort estimation (In-depth analysis of the features);
+* Communication with other teams; 
+> *there will be more open communication with other teams during development. There should be no confusion about overall project direction and status, we should be more comfortable asking questions.*
+* Knowledge about the deployment pipeline;
+> *research about the topic*
+* Feature development effort estimation;
+> *in-depth analysis of the features prior to the attribution of the estimate*
 * Be more clear on responsibility distribution inside the team (Try to define roles and workload, more concrete sprint planning); 
-
-## Others
+> *there will be better and more balanced work distribution within the team. Each member should have a specific assigned task. Try to define roles and workload, more concrete sprint planning*
