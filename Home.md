@@ -106,7 +106,7 @@ The stategy used to deploy the microservices can be found [here](devCoPs)
 
 ## Sprint Reviews
 
-All team sprint reviews are available [here](Sprint Reviews).
+All team sprint reviews are available [here](Sprint-Reviews).
 
 
 ## Retrospectives
