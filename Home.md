@@ -106,8 +106,6 @@ The stategy used to deploy the microservices can be found [here](devCoPs)
 
 ## Sprint Reviews
 
-All team sprint reviews are available [here](Sprint-Reviews).
-
 | 1MEIC01 | 1MEIC02 | 1MEIC03 | 1MEIC04 | 1MEIC05 | 1MEIC06 | 1MEIC07 |
 | ------- | ------- | ------- | ------- | ------- | ------- | ------- |
 | [1.1](Sprint-Reviews-1.1) | [2.1](Sprint-Reviews-2.1) | [3.1](Sprint-Reviews-3.1) | [4.1](Sprint-Reviews-4.1) | [5.1](Sprint-Reviews-5.1) | [6.1](Sprint-Reviews-6.1) | [7.1](Sprint-Reviews-7.1) |
