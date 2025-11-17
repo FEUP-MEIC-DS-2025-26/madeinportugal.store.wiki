@@ -1,10 +1,12 @@
+# Sprint 1
+
 ## What went well
 
 * Good adaptation to the new techstack;
 * What was done is well implemented;
 * Intrateam communication;
 
-## What to Improve
+## What to Improve (and `Verifiable action points` for Sprint 2)
 
 * Communication with other teams; 
 > *there will be more open communication with other teams during development. There should be no confusion about overall project direction and status, we should be more comfortable asking questions.*
