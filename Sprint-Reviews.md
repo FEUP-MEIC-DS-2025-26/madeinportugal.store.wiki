@@ -2,4 +2,4 @@ Teams
 
 * 1.1
 * 1.2
-* ...
+* [2.3](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/Sprint-Review-%E2%80%90-%232.3)
