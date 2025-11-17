@@ -16,7 +16,7 @@ T1.4.
 * ..
 * ..
 
-**[T2.1](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/Retrospective-%E2%80%90-%232.1)
+**[T2.1](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/Retrospective-%E2%80%90-%232.1)**
 
 [T2.2.](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/2.2-%E2%80%90-Sprint-1-Retrospectives)
 
