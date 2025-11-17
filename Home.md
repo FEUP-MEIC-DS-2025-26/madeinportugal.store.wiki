@@ -40,15 +40,15 @@ Digital collaboration will take place at [a team of Microsoft Teams](https://tea
 Each team will focus ideally on a small set of services, assistants or tools to develop and integrate in the whole ecosystem.
 
 Here is a list of initial ideas being prototyped (to explore and validate the technologies involved):
-* Store (automation tools, using the Jumpseller API)
+* Store (automation tools, using the Jumpseller API) - (APO - [@henrism10](https://github.com/henrism10))
   * [T5.3: E‐Commerce Core Features](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5BT5.3-Prototype%5D-E%E2%80%90Commerce-Core-Features)
   * [T4.4: Product Categories](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5B4.4-Prototype%5D-Product-Categories)
   * [T3.3: Leaderboards, Loyalty System and Product Reviews](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/[3.3]-Product-Leaderboard,-Awards-and-Loyalty)
 * Backoffice (web apps and tools)
   * Inventory Manager
-  * Moderator
+  * Moderator - (APO - [@nottPdj](https://github.com/nottPdj))
     * [T7.3: Flag spam and malicious reviews on products](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5B7.3-Prototype%5D-AI%E2%80%90Powered-Spam-Malicious-Reviews--Detection)
-  * Seller
+  * Seller (APO - [@larampc](https://github.com/larampc))
     * [T7.1: Product configuration page](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5B7.1%5D-Product-Configuration-Page)
     * [T1.1: Certificate Submission and Validation]([1.1-Prototype]-Certificate-Submission-and-Validation)
     * [T4.1: Seller Product Performance Table](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5B4.1-Prototype%5D-Performance-Table)
@@ -56,19 +56,19 @@ Here is a list of initial ideas being prototyped (to explore and validate the te
 * Knowledge Base (wikibase integration tools)
   * ...
 * Community (landing web page for the marketplace and tools)
-  * Product Discovery
+  * Product Discovery (APO - [@El-Castro](https://github.com/El-Castro))
     * [T1.2: Landing Page](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5B1.2-Prototype%5D-Landing-Page)
     * [T1.3: Transaction's History](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5B1.3-Prototype%5D-Transactions'-History)
     * [T4.4: Navigation Bar](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5B4.4-Prototype%5D-Navigation-Bar)
     * [T4.3: Producer Description](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5B4.3-Prototype%5D-Producer-Description)
     * [T3.1: Recommendations](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5B3.1-Prototype%5D-Recommendations)
     * [T7.2: Image Search Service](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5B7.2-Prototype%5D-Image-Search-Service)
-  * Customer Engagement
+  * Customer Engagement (APO - [@jgmesquita](https://github.com/jgmesquita))
     * [T5.1: Private messages](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5B5.1-Prototype%5D-Private-Messages)
     * [T6.1: Push Notifications System](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5B6.1-Prototype%5D-Push-Notifications-System)
     * [T6.3: Chatbot Message Service](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5B6.3-Prototype%5D-Chatbot-Messaging-Service)
     * [T7.4: MCP Server](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5B7.4-Prototype%5D-MCP-Server)
-  * Purchase & Fulfillment
+  * Purchase & Fulfillment - (APO - [@AlexL534](https://github.com/AlexL534))
     * [T5.4: Delivery Choices](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5B5.4-Prototype%5D-Delivery-Choices)
     * [T3.4: Order Tracking](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5B3.4%5D-Order-Tracking)
 
