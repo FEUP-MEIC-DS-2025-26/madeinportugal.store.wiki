@@ -112,7 +112,7 @@ All team sprint reviews are available [here](Sprint-Reviews).
 | ------- | ------- | ------- | ------- | ------- | ------- | ------- |
 | [1.1](Sprint-Reviews-1.1) | [2.1](Sprint-Reviews-2.1) | [3.1](Sprint-Reviews-3.1) | [4.1](Sprint-Reviews-4.1) | [5.1](Sprint-Reviews-5.1) | [6.1](Sprint-Reviews-6.1) | [7.1](Sprint-Reviews-7.1) |
 | [1.2](Sprint-Reviews-1.2) | [2.2](Sprint-Reviews-2.2) | [3.2](Sprint-Reviews-3.2) | [4.2](Sprint-Reviews-4.2) | [5.2](Sprint-Reviews-5.2) | [6.2](Sprint-Reviews-6.2) | [7.2](Sprint-Reviews-7.2) |
-| [1.3.](Sprint-Reviews-1.3.) | [2.3](Sprint-Reviews-2.3) | [3.3](Sprint-Reviews-3.3) | [4.3](Sprint-Reviews-4.3) | [5.3](Sprint-Reviews-5.3) | [6.3](Sprint-Reviews-6.3) | [7.3](Sprint-Reviews-7.3) |
+| [1.3.](Sprint-Reviews-1.3.) | [2.3](Sprint-Review-%E2%80%90-%232.3) | [3.3](Sprint-Reviews-3.3) | [4.3](Sprint-Reviews-4.3) | [5.3](Sprint-Reviews-5.3) | [6.3](Sprint-Reviews-6.3) | [7.3](Sprint-Reviews-7.3) |
 | [1.4](Sprint-Reviews-1.4) | [2.4](Sprint-Reviews-2.4) | [3.4](Sprint-Reviews-3.4) | [4.4](Sprint-Reviews-4.4) | [5.4](Sprint-Reviews-5.4) | [6.4](Sprint-Reviews-6.4) | [7.4](Sprint-Reviews-7.4) |
 
 
