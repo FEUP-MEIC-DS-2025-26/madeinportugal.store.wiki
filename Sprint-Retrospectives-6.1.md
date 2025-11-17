@@ -1,3 +1,5 @@
+## Sprint 1
+
 ### 🔄 Sprint Retrospective
 #### What went well ?
 - The team was able to complete almost all the planned work for this sprint.
@@ -13,3 +15,7 @@
 #### What are we going to do to improve?
 - Allocate time for integrations with other teams' microservices.
 - Review and refine our estimation process to account for potential restructuring or unexpected dependencies.
+
+### 😊 Happiness Meters:
+
+<img width="954" height="279" alt="image" src="https://github.com/user-attachments/assets/d0823916-2355-4c64-b880-778d28870cf6" />
