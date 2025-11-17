@@ -1,0 +1,1 @@
+Although the team didn't reach a full functional state in time for the end of the sprint, they are moving in the right direction.
