@@ -27,6 +27,9 @@ Nevertheless, there were aspects that could have gone better. The information re
 For the next sprint, it will be essential to ask the lecturers to align their expectations with us more clearly, in order to avoid delays and ensure greater transparency and efficiency in teamwork.
 
 
+
+**[T2.4](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/Retrospectives-%E2%80%90-%232.4)**
+
 **T7.1.**
 * **What Went Well**
   - Great team collaboration and proactivity.
