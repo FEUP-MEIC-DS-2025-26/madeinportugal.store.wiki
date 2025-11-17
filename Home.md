@@ -43,7 +43,7 @@ Here is a list of initial ideas being prototyped (to explore and validate the te
 * Store (automation tools, using the Jumpseller API)
   * [T5.3: E‐Commerce Core Features](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5BT5.3-Prototype%5D-E%E2%80%90Commerce-Core-Features)
   * [T4.4: Product Categories](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5B4.4-Prototype%5D-Product-Categories)
-  * [T3.3: Leaderboards and Loyalty System](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/[3.3]-Product-Leaderboard,-Awards-and-Loyalty)
+  * [T3.3: Leaderboards, Loyalty System and Product Reviews](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/[3.3]-Product-Leaderboard,-Awards-and-Loyalty)
 * Backoffice (web apps and tools)
   * Inventory Manager
   * Moderator
