@@ -103,3 +103,7 @@ Here are conventions defined for all teams follow together.
 ## Communities of Practice (devCoPs)
 
 The stategy used to deploy the microservices can be found [here](devCoPs)
+
+## Retrospectives
+
+All team and overall retrospectives, organized by sprint, are available [here](Retrospectives)).
