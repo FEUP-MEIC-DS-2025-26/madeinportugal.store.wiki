@@ -1,5 +1,3 @@
-# Sprint Retrospective
-
 ## What went well
 - Jumpseller integration is now fully operational.  
 - The frontend migration to React was completed successfully.  
