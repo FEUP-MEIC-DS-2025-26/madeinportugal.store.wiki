@@ -1,4 +1,6 @@
+
 # Sprint #1
+## NOTE: please include your text here, not in a linked page, to make all text easier to reach...
 
 T1.1.
 * ..
