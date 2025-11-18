@@ -62,7 +62,7 @@ Here is a list of initial ideas being prototyped (to explore and validate the te
     * [T4.4: Navigation Bar](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5B4.4-Prototype%5D-Navigation-Bar)
     * [T4.3: Producer Description](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5B4.3-Prototype%5D-Producer-Description)
     * [T3.1: Recommendations](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5B3.1-Prototype%5D-Recommendations)
-    * [T7.2: Image Search Service](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5B7.2-Prototype%5D-Image-Search-Service)
+    * [T7.2: Image Search Service](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5B7.2%5D-Image-Search-Service)
   * Customer Engagement (APO - [@jgmesquita](https://github.com/jgmesquita))
     * [T5.1: Private messages](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5B5.1-Prototype%5D-Private-Messages)
     * [T6.1: Push Notifications System](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5B6.1-Prototype%5D-Push-Notifications-System)
