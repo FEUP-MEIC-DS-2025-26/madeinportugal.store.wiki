@@ -41,7 +41,7 @@ T1.4.
   - Some problems that ended unresolved with the delivery of the prototype (namely, resolution of some quirks of the AI integration) were still not completely addressed (mainly due to not being an objective for this sprint).
 
 
-**[T7.4.](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5B7.4%5D-MCP-Server#sprint-1)**
+**[T7.4.](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5B7.4%5D-MCP-Server#sprint-retrospective)**
 
 # Sprint #2
 
