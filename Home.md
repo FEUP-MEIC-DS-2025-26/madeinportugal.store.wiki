@@ -110,7 +110,7 @@ NOTE: There is not a need for pages to document the Sprint Reviews. Use the comm
 
 ## Retrospectives
 
-All team and overall retrospectives, organized by sprint, are available [here](Retrospectives). (PLEASE MOVE YOUR RETROSPECTIVE TO THE PAGES LINKED FROM THE TABLE BELOW INSTEAD).
+IMPORTANT: Initially, team and overall retrospectives, were available [here](Retrospectives). If you have previously added your retrospective to this page, please move it to the pages linked from the table below instead.
 
 | 1MEIC01 | 1MEIC02 | 1MEIC03 | 1MEIC04 | 1MEIC05 | 1MEIC06 | 1MEIC07 |
 | ------- | ------- | ------- | ------- | ------- | ------- | ------- |
