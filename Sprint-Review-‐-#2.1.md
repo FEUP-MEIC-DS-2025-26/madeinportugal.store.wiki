@@ -1,1 +1,2 @@
-.
+The feature was not completed because it still relies on products that only exist in our local database and are not yet connected to Jumpseller. Without this integration, we could not validate the feature within MIPS.
+On the positive side, our internal suggestion logic is stable, and the service is technically ready once the product data integration is resolved.
