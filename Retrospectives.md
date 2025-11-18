@@ -42,7 +42,6 @@ T1.4.
 
 
 **[T7.4.](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5B7.4%5D-MCP-Server#sprint-1)**
-...
 
 # Sprint #2
 
