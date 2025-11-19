@@ -1,6 +1,0 @@
-- Implementation done until now needs to be integrated on the product page.
-- The definition of "group" and "option" is not well defined on the vendor customization section.
-- Stock -> give more clear information to customers about the availability of each option/combination chosen.
-- The Default option is not very well defined, neither to the customer nor from the seller.
-- Improve how the information about the choices made by the customer are shown in the product page/checkout.
-- Have a broader view about the interconnections to product customization (like product page, product creation, checkout, ...)
