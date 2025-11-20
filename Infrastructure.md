@@ -67,13 +67,13 @@ These requisites are only necessary until the final delivery; it is okay if they
 - Q: A micro-frontend needs to know a URI that it can use to make API requests.  
   _The gateway could also have a custom domain, like api.madeinportugal.store, for example._
 
-- Q: How can the gateway know to which microservice to send a message from the request received alone?
+- Q: How can the gateway know to which microservice to send a message from the request received alone?  
   _There are many ways to do this. One way can be encoding in the path URL; for example all APIs about the product microservice can be in the URL api.madeinportugal.store/product._
 
-- Q: If a component used to make communication between microservices possible goes down, the whole service is impacted; how to avoid that?
+- Q: If a component used to make communication between microservices possible goes down, the whole service is impacted; how to avoid that?  
   _Those components could be replicated, for example._
 
-- Q: How can the backend tell the frontend that an operation involving other microservices was unsuccessful if all requests go through the Pub/Sub and are, therefore, asynchronous?
+- Q: How can the backend tell the frontend that an operation involving other microservices was unsuccessful if all requests go through the Pub/Sub and are, therefore, asynchronous?  
   _The frontend can listen for requests from the backend with React Hooks, for example._
 
 ## More resources
