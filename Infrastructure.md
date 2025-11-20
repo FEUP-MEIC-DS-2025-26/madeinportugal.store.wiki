@@ -11,14 +11,14 @@ See the ToC below to find what you need:
 
 ## Table of Contents
 
-- How to integrate?
-- Prerequisites
-- Infrastructure Overview
-  - Frontend: Micro-frontend
-  - Middleware: Gateway
-  - Backend: Pub/Sub
-- Q&A
-- More resources
+- [How to integrate?](#how-to-integrate)
+- [Prerequisites](prerequisites)
+- [Infrastructure Overview](infrastructure-overview)
+  - [Frontend: Micro-frontend](frontend-micro-frontend)
+  - [Middleware: Gateway](middleware-gateway)
+  - [Backend: Pub/Sub](backend-pubsub)
+- [Q&A](qa)
+- [More resources](more-resources)
 
 ---
 
