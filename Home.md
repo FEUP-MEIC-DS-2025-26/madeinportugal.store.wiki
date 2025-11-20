@@ -81,7 +81,7 @@ Since software development is a very broad topic, we will focus on supporting Ag
 All teams will collaborate to architect, design, build, deploy and operate the overall system.
 
 The overall system architecture may need to follow a [Retrieval Augmented Generation (RAG) style](https://www.rapidinnovation.io/post/retrieval-augmented-generation-using-your-data-with-llms?ref=chitika.com). The chosen technological stack is from Google Cloud Platform. [Here is an example of RAG based on Google Cloud](https://cloud.google.com/architecture/rag-capable-gen-ai-app-using-vertex-ai).
-Details about the technological architecture are documented under in [the Infrastructure page](Infrastructure.md).
+Details about the technological architecture are documented under in [the Infrastructure page](Infrastructure).
 
 ## Development Process
 
