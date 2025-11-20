@@ -1,9 +1,9 @@
-# Infrastructure
+# Cloud Infrastructure
 
 > [!WARNING]
 > This page is still in progress. Expect breaking changes.
 
-[← Go back "Home"](Home.md)
+[← Go back "Home"](Home)
 
 In this page, all the details about the event-driven micro-architecture deployed will be documented.
 
@@ -38,7 +38,9 @@ These requisites are only necessary until the final delivery; it is okay if they
 ## Overview
 
 > [!NOTE]
-> See the [C4 diagram](https://excalidraw.com/#room=ea9b8e8ab91ec41aa71d,unD1AesOM0sSfVzioxfF7g) for a more updated diagram:
+> See the [C4 diagram](https://excalidraw.com/#room=ea9b8e8ab91ec41aa71d,unD1AesOM0sSfVzioxfF7g) for a more updated diagram.
+
+<img width=500 alt="image" src="https://github.com/user-attachments/assets/0ad40d66-bb58-4005-8dbb-5c6da7731729" />
 
 - When a user asks for a page from madeinportugal.store, the request goes to the "root" micro-frontend;
 - The "root" micro-frontend, depending on the page, is programmed to request components from other micro-frontends as needed;
