@@ -7,7 +7,11 @@ In this page, we will reflect on the team's work during each sprint, documenting
 ### What Went Well
 
 Jumpseller Connection: the connection itself went smoothly; however, we encountered issues when retrieving product reviews. The response data containedn inconsistent content, making it incompatible with our database structure and preventing proper population. As a result, these our database and populate had to be corrected and updated manually.
+
+
 Surprise ML Models: integrating the Surprise service was straightforward. However, because the Jumpseller database contains very few products, we were required to create mock data in order to provide the ML models with a sufficient dataset for training and evaluation.
+
+
 Frontend: the CSS and overall frontend development progressed well, and we now have several ideas for future sprints to further enhance and optimize the interface, during the integration between the frontend and the API, we faced a few unexpected errors, but we managed to identify and resolve them successfully.
 
 
