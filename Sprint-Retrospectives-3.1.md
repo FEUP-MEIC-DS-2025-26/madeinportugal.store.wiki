@@ -6,24 +6,27 @@ In this page, we will reflect on the team's work during each sprint, documenting
 
 ### What Went Well
 
-Jumpseller Connection: the connection itself went smoothly; however, we encountered issues when retrieving product reviews. The response data containedn inconsistent content, making it incompatible with our database structure and preventing proper population. As a result, these our database and populate had to be corrected and updated manually.
+- **Jumpseller Connection**: the connection itself went smoothly, however, we encountered issues when retrieving product reviews: the response data contained inconsistent content, making it incompatible with our database structure and preventing proper population, as a result, our database and populate had to be corrected and updated manually.
 
 
-Surprise ML Models: integrating the Surprise service was straightforward. However, because the Jumpseller database contains very few products, we were required to create mock data in order to provide the ML models with a sufficient dataset for training and evaluation.
+- **Surprise ML Models**: integrating the Surprise service was straightforward, however, because the Jumpseller database contains very few products, we were required to create mock data in order to provide the ML models with a sufficient dataset for training and evaluation.
 
 
-Frontend: the CSS and overall frontend development progressed well, and we now have several ideas for future sprints to further enhance and optimize the interface, during the integration between the frontend and the API, we faced a few unexpected errors, but we managed to identify and resolve them successfully.
+- **Frontend**: the CSS and overall frontend development progressed well and we now have several ideas for future sprints to further enhance and optimize the interface; during the integration between the frontend and the API, we faced a few unexpected errors, but we managed to identify and resolve them successfully.
 
 
 ### What Went Wrong
-If the Surprise ML Models give no recommended products, it is supposed to give the most popular products. Another group was treating this part (Best Selling Products), so we reached them to understand how they were implementing. We found out that they weren't doing most popular or wither the general best selling products, as they first told us they were only implementing overall best selling (not popular) and by category only. However, later, mid our implementation, they told us they were actually developing what we needed but they will finish at the end of the sprint, slowing us down one issue.
+
+- **Inter Group Communication**: if the Surprise ML Models give no recommended products, then the recommendations fallback to the the most popular products. Another group was working on this (Best-Selling Products), so we reached out to them to understand how they were implementing it and how we could integrate their service with our own. We found out that they weren't going to do the most popular/best-selling products overall, but rather the best-selling products by category, so we would have to work on it ourselves. However, later on, mid our implementation, they corrected themselves, telling us they would implement the overall best-selling products after all, but would only finish at the end of the sprint or later, making us unable to complete one of the issues we initially commited to.
 
 ### What is Still a Problem
-Since there is no authentication, we are still a bit confused on the following logic for recommendation algorithm.
+
+- **Lack of Users/Authentication**: the lack of an authentication service will provide some issues for the future, for example, we are still unsure on how to implement the follower/followee logic for the recommendation algorithm.
 
 ### Strategy for Improvement
-More organization.
-More communication with other groups.
+
+- More organization.
+- More and better communication with other groups.
 
 ### Project Board
 
