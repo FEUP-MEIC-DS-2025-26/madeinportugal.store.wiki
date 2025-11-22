@@ -16,15 +16,14 @@ Frontend: the CSS and overall frontend development progressed well, and we now h
 
 
 ### What Went Wrong
-[TO-DO]
+If the Surprise ML Models give no recommended products, it is supposed to give the most popular products. Another group was treating this part (Best Selling Products), so we reached them to understand how they were implementing. We found out that they weren't doing most popular or wither the general best selling products, as they first told us they were only implementing overall best selling (not popular) and by category only. However, later, mid our implementation, they told us they were actually developing what we needed but they will finish at the end of the sprint, slowing us down one issue.
 
 ### What is Still a Problem
-
-[TO-DO]
+Since there is no authentication, we are still a bit confused on the following logic for recommendation algorithm.
 
 ### Strategy for Improvement
-
-[TO-DO]
+More organization.
+More communication with other groups.
 
 ### Project Board
 
