@@ -113,12 +113,12 @@ clarification or suggestions! 👋
 
 - [Guilherme Duarte Silva Matos](mailto:up202208755@up.pt)
 - [João Vítor da Costa Ferreira](mailto:up202208393@up.pt)
-- // TODO
 
 Special thanks to:
 
 - [Prof. Filipe Figueiredo Correia](mailto:ffcorreia@fe.up.pt) for the architecture design;
-- [Rubem Viscard Neto](mailto:up202207086@up.pt) for the Pub/Sub emulator;
 - [Gustavo Poção Mateus](mailto:up202403109@up.pt) for the micro-frontend implementation;
+- [Eduardo Castro Portugal Ferreira](mailto:up202206628@up.pt) for the gateway implementation;
+- [Rubem Viscard Neto](mailto:up202207086@up.pt) for the Pub/Sub emulator;
 - [Henrique Sardo Fernandes](mailto:up202204988@up.pt) and the devCoPs team for the deployment help;
 - [José Carlos Malheiro de Sousa](mailto:up202208817@up.pt) and [Nuno Simão Nunes Rios](mailto:up202206272@up.pt) for sharing their experience with Google Pub/Sub.
