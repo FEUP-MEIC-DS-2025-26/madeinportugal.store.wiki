@@ -41,6 +41,9 @@ Depending on your needs, you may not need to have a microfrontend or a microserv
 - Add your route to the Gateway's list.  
   See the [MIPS-Gateway-Routes](https://github.com/FEUP-MEIC-DS-2025-26/MIPS-Gateway-Routes) repository for more detailed instructions.
 
+- Make sure your deployment of the microservice is only accessible via the gateway and that is not open to the internet.
+  See the [MIPS-Gateway](https://github.com/FEUP-MEIC-DS-2025-26/MIPS-Gateway) repository for the service account and the settings to change in your Cloud Run instance.
+
 ### Backend / Pub/Sub connection
 - Authenticate your microservice to get access to the production Pub/Sub.  
   Get the service account credentials in [this Microsoft Teams post available in the DevStack channel](https://teams.microsoft.com/l/message/19:072c9bcdf2324d9ca67b32b4f1eb300c@thread.tacv2/1764011968358?tenantId=b7821bc8-67cc-447b-b579-82f7854174fc&groupId=96c9c6ef-624c-42c5-b78a-b1909159d70a&parentMessageId=1764011968358&teamName=FEUP-M.EIC002-2025-1S-560266&channelName=DevStack&createdTime=1764011968358).
