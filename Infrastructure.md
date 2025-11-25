@@ -31,7 +31,7 @@ Depending on your needs, you may not need to have a microfrontend or a microserv
 
 - Make sure that in production, all of the API calls are made to the gateway URL (api.madeinportugal.store).
 
-- Add the URL provider to the host and apply the components in routes.  
+- Add your microfrontend provider URL to the host and apply the components inside routes.  
   See the repository [MIPS-Frontend-Host-Module-Federation](https://github.com/FEUP-MEIC-DS-2025-26/MIPS-Frontend-Host-Module-Federation) for more detailed instructions.
 
 ### Middleware / Gateway connection
