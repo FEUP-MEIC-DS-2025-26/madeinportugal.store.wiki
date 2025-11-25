@@ -22,7 +22,31 @@ See the ToC below to find what you need:
 
 ## How to integrate?
 
-// TODO
+See below a list of high-level actions needed to integrate your services to the production architecture.
+Depending on your needs, you may not need to have a microfrontend or a microservice.
+
+### Frontend
+- Make sure to have a microfrontend running in a Google Cloud project.  
+  See the [example in the PoC](https://github.com/gugajazz/MIPS-Frontend/tree/main/mips_example) for a starting point.
+
+- Make sure that in production, all of the API calls are made to the gateway URL (api.madeinportugal.store).
+
+- Add the URL provider to the host and apply the components in routes.  
+  See the repository [MIPS-Frontend-Host-Module-Federation](https://github.com/FEUP-MEIC-DS-2025-26/MIPS-Frontend-Host-Module-Federation) for more detailed instructions.
+
+### Middleware / Gateway connection
+- Make sure to have a microservice running in a Google Cloud project.  
+  See the [Terraform template](https://github.com/FEUP-MEIC-DS-2025-26/terraform-template/tree/main) as a starting point on how to deploy a Docker image to the cloud.
+
+- Add your route to the Gateway's list.  
+  See the [MIPS-Gateway-Routes](https://github.com/FEUP-MEIC-DS-2025-26/MIPS-Gateway-Routes) repository for more detailed instructions.
+
+### Backend / Pub/Sub connection
+- Authenticate your microservice to get access to the production Pub/Sub.  
+  Get the service account credentials in [this Microsoft Teams post available in the DevStack channel](https://teams.microsoft.com/l/message/19:072c9bcdf2324d9ca67b32b4f1eb300c@thread.tacv2/1764011968358?tenantId=b7821bc8-67cc-447b-b579-82f7854174fc&groupId=96c9c6ef-624c-42c5-b78a-b1909159d70a&parentMessageId=1764011968358&teamName=FEUP-M.EIC002-2025-1S-560266&channelName=DevStack&createdTime=1764011968358).
+
+- Create the topics and subscriptions needed for your service.  
+  See the [MIPS-PubSub](https://github.com/FEUP-MEIC-DS-2025-26/MIPS-PubSub) repository for more detailed instructions.
 
 ## Prerequisites
 
