@@ -85,15 +85,3 @@
 Sprint 1 successfully strengthened our technical foundation through comprehensive testing and infrastructure improvements, building effectively on Sprint 0's groundwork. However, the team faced challenges with inter-team coordination and backlog management.
 
 The 2 Verifiable Action Points above directly address these pain points through improved planning, communication protocols, and proactive dependency management. By implementing these measures in Sprint 2, we aim to reduce external blockers, maintain our technical quality standards, and deliver PBIs more predictably.
-
-
-# Additional Information:
-
-**Group:** 64
-
-**Members:**
-* Bernardo Costa (up202207579)
-* Diana Nunes (up202208247)
-* Sofia Gonçalves (up202205020)
-* Teresa Mascarenhas (up202206828)
-* Tiago Ferreira (up202207311)
