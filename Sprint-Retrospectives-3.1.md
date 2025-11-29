@@ -40,4 +40,20 @@ During the sprint we had to refine the board and remove the issue [#323](https:/
 
 <img width="1200" height="600" alt="image" src="https://github.com/user-attachments/assets/cc5d855c-d188-4d67-98be-aaf144e6adfc" />
 
+## Sprint 2
 
+### What Went Well
+
+
+### What Went Wrong
+
+
+### What is Still a Problem
+
+### Strategy for Improvement
+### Project Board
+
+#### Beginning of Sprint
+
+
+#### End of Sprint
