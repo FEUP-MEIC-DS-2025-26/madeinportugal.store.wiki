@@ -43,6 +43,10 @@ During the sprint we had to refine the board and remove the issue [#323](https:/
 ## Sprint 2
 
 ### What Went Well
+- **Jumpseller connection**: the API was successfully implemented, with some alterations, due to third alterations.
+- **Surprise ML Models**: all the models implemented with no difficulties.
+- **Pub/Sub connection**: the connection was easily done. Already connected to the reviews, only missing the orders (waiting for others to create the topic).
+- **Frontend**: recommendations section created in the landing page. A carousel that leads to the recommendations page when clicking "See more".
 
 
 ### What Went Wrong
