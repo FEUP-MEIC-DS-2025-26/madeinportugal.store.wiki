@@ -16,3 +16,21 @@
 - A few technical improvements, particularly related to search relevance and system refinement, remain incomplete.
 - Some integration-related issues and enhancements were postponed and still require attention.
 - The workload distribution problem persists, with uneven task ownership continuing to pose a risk for future sprints.
+
+
+## Sprint 2 Retrospective
+
+### What Went Well
+- **Productivity increased significantly** compared to Sprint 1, with all initially planned issues being successfully completed.
+- **Communication improved**, both within the team and with other prototype groups, enabling smoother integration and faster resolution of doubts.
+- The team **handled external academic pressures better** than in the previous sprint, reducing the impact of conflicting deadlines on progress.
+- **Workload distribution became more balanced**, lowering dependency on specific members and improving collective ownership of tasks.
+
+### What Went Wrong
+- External course deadlines and dependencies still caused some minor delays, despite better mitigation.
+- A few tasks required additional refinement after completion due to evolving requirements.
+
+### What Is Still a Problem
+- Overlapping deliverables from other courses can still disrupt planning and focus.
+- Some areas of the system, particularly search relevance improvements, still require further refinement in future sprints.
+
