@@ -55,9 +55,15 @@ Since the group that was dealing with the most bought products implemented their
 <img width="1920" height="200" alt="image" src="https://github.com/user-attachments/assets/2c622a94-bee2-4894-bd03-4540ba37c811" />
 
 
+
 ### What is Still a Problem
 
+In our perception, this sprint went flawlessly, implementing all the issues for this stage.
+
 ### Strategy for Improvement
+
+The strategy will be maintain our rythm and communication, stating all the alterations and communicating with the other groups.
+
 ### Project Board
 
 #### Beginning of Sprint
