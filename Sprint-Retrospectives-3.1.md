@@ -50,6 +50,9 @@ During the sprint we had to refine the board and remove the issue [#323](https:/
 
 
 ### What Went Wrong
+Since the group that was dealing with the most bought products implemented their part to the landing page, it would be redundant if we add the most popular products also at the landing page. Therefore, when no enough data for recommended products generation, it will appear this message:
+
+<img width="1920" height="456" alt="image" src="https://github.com/user-attachments/assets/2c622a94-bee2-4894-bd03-4540ba37c811" />
 
 
 ### What is Still a Problem
