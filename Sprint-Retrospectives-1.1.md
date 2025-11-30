@@ -7,4 +7,4 @@
 
 ### What to improve
 
-The github board was not updated
+- The github board was not updated
