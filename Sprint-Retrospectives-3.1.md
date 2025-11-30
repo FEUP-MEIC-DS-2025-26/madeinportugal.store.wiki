@@ -8,12 +8,9 @@ In this page, we will reflect on the team's work during each sprint, documenting
 
 - **Jumpseller Connection**: the connection itself went smoothly, however, we encountered issues when retrieving product reviews: the response data contained inconsistent content, making it incompatible with our database structure and preventing proper population, as a result, our database and populate had to be corrected and updated manually.
 
-
 - **Surprise ML Models**: integrating the Surprise service was straightforward, however, because the Jumpseller database contains very few products, we were required to create mock data in order to provide the ML models with a sufficient dataset for training and evaluation. The job trigger was also created and verified that runs every night at 2am, ensuring fresh recommendations users.
 
-
 - **Frontend**: the CSS and overall frontend development progressed well and we now have several ideas for future sprints to further enhance and optimize the interface; during the integration between the frontend and the API, we faced a few unexpected errors, but we managed to identify and resolve them successfully.
-
 
 ### What Went Wrong
 
@@ -48,13 +45,10 @@ During the sprint we had to refine the board and remove the issue [#323](https:/
 - **Pub/Sub connection**: the connection was easily done. Already connected to the reviews, only missing the orders (waiting for others to create the topic).
 - **Frontend**: recommendations section created in the landing page. A carousel that leads to the recommendations page when clicking "See more".
 
-
 ### What Went Wrong
 Since the group that was dealing with the most bought products implemented their part to the landing page, it would be redundant if we also add the most popular products at the landing page. Therefore, when no enough data for recommended products generation, it will appear this message:
 
 <img width="1920" height="200" alt="image" src="https://github.com/user-attachments/assets/2c622a94-bee2-4894-bd03-4540ba37c811" />
-
-
 
 ### What is Still a Problem
 
@@ -66,7 +60,6 @@ The strategy will be maintain our rythm and communication, stating all the alter
 
 ### Project Board
 
-#### Beginning of Sprint
-
-
 #### End of Sprint
+
+<img width="1200" height="600" alt="image" src="https://github.com/user-attachments/assets/99737768-55a9-44d7-a144-13c38b3514bc" />
