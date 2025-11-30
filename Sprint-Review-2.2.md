@@ -11,4 +11,4 @@ In the next sprint, we plan to reorganize the repository by moving some environm
 
 In this sprint we updated the routes.json to connect our deployment to the main gateway and we initialized the feat/product-page branch in the frontend host repository. Additionally, we made significant progress on the backend by working on the Pub/Sub system and help integrating the reviews microservice. More microservices from other teams are expected to be integrated in the next phase.
 
-However, this sprint was not without challenges. Progress was slowed by external blockers, including a GitHub Actions outage and unexpected data modifications in the Jumpseller database. We also encountered some problems due to communication gaps and unclear instructions regarding the main website integration.
+However, this sprint was not without challenges. Progress was slowed by external blockers, including a GitHub Actions outage and unexpected data modifications in the Jumpseller database. We also encountered some problems due to external communication gaps and unclear instructions regarding the main website integration.
