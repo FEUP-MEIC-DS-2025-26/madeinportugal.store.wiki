@@ -22,7 +22,7 @@ We successfully reviewed the [Infrastructure Wiki](https://github.com/FEUP-MEIC-
 - Despite challenges, we managed to also work on the Pub/Sub and integrate the reviews microservice.
 
 ## What to improve
-- We faced some external communication issues and there was a lack of clarity regarding specific details on how the integration with the main website should proceed, leading to unnecessary frustration.
+- We faced some external communication issues and there was a lack of clarity regarding specific details on how the integration with the main website should proceed, leading to unnecessary frustration, so better exposition of instructions would be appreciated.
 - We need to streamline the integration process to avoid the "headaches" encountered during this iteration.
 
 ## Others
