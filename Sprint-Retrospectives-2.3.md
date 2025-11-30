@@ -16,3 +16,9 @@
 > *in-depth analysis of the features prior to the attribution of the estimate*
 * Be more clear on responsibility distribution inside the team (Try to define roles and workload, more concrete sprint planning); 
 > *there will be better and more balanced work distribution within the team. Each member should have a specific assigned task. Try to define roles and workload, more concrete sprint planning*
+
+# Sprint 2
+
+## What went well
+
+* Intrateam communication;
