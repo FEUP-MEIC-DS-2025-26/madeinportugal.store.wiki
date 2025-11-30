@@ -28,4 +28,6 @@
 
 ## What to Improve (and `Verifiable action points` for Sprint 3)
 * Communication with other teams;
-> *Communication with the groups in the TP class was smooth due to the weekly lectures, but communication with the teams outside the TP can always be improved, namely with questions about integration of features.*
+> *Communication with the groups in the TP class was smooth due to the weekly lectures, but communication with the teams outside the TP can always be improved, namely with questions about integration of features. We must be less shy when in need of answering our own doubts.*
+* Workload distribution within the team can be better balanced;
+> *We will forcefully assign each team member at least one specific task on sprint planning to avoid idling as much as possible*
