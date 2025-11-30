@@ -26,4 +26,4 @@
 
 ## What to Improve (and `Verifiable action points` for Sprint 3)
 * Communication with other teams;
-> *Communication with the groups in the TP class was smooth due to the weekly lectures, but communication the teams outside the TP was somewhat lacking.*
+> *Communication with the groups in the TP class was smooth due to the weekly lectures, but communication with the teams outside the TP was somewhat lacking.*
