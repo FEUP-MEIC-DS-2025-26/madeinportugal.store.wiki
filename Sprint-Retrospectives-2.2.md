@@ -18,7 +18,7 @@
 ## What went well
 We successfully reviewed the [Infrastructure Wiki](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/Infrastructure#how-to-integrate) and identified the necessary repositories for the integration with the main website:
 - We updated the routes.json file to successfully connect our deployment to the main site ([View File](https://github.com/FEUP-MEIC-DS-2025-26/MIPS-Gateway-Routes/blob/main/routes.json)).
-- We successfully cloned the host repository and initialized the feat/product-page branch to begin adding our micro-frontend ([View Commits](https://github.com/FEUP-MEIC-DS-2025-26/MIPS-Frontend-Host-Module-Federation/commits/feat/product-page/)).
+- We cloned the frontend repository (https://github.com/FEUP-MEIC-DS-2025-26/MIPS-Frontend-Host-Module-Federation) and created the feat/product-page branch to add our frontend, as seen in the commit history (https://github.com/FEUP-MEIC-DS-2025-26/MIPS-Frontend-Host-Module-Federation/commits/feat/product-page/).
 - Despite challenges, we managed to set up the Pub/Sub and integrate the reviews microservice.
 
 ## What to improve
