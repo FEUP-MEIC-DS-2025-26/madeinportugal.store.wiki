@@ -19,7 +19,6 @@ Cross-team communication around the initial integrations (admin service, Jumpsel
 
 ### Strong SM–Developer Collaboration:
 The Scrum Master and development team worked together effectively, helping maintain focus and ensuring the sprint stayed aligned with the expected goals.
-Communication was proactive, blockers were surfaced early, and decisions were made quickly, contributing to smooth execution of the sprint.
 
 ## What Needs Improvement
 
@@ -34,10 +33,13 @@ Successfully integrated sales analytics into the vendor dashboard.
 ### Architecture Refinement:
 Pub/Sub architecture was introduced with minimal friction and strong backend collaboration, as well as backend gateway integration, working smoothly and improving communication reliability.
 
-### Accessibility
+### Accessibility:
 Accessibility improvements (hotkeys + alt text) were implemented consistently.
 
-### Python + Selenium
+### Python + Selenium:
 Test coverage improved across UI components and backend integrations.
+
+### Teamwork:
+Communication was proactive, blockers were surfaced early, and decisions were made quickly, contributing to smooth execution of the sprint.
 
 ## What Needs Improvement
