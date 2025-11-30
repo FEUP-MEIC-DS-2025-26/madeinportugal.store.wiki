@@ -12,3 +12,21 @@
 
 ### What is Still a Problem
   - Some problems that ended unresolved with the delivery of the prototype (namely, resolution of some quirks of the AI integration) were still not completely addressed (mainly due to not being an objective for this sprint).
+
+## Sprint 2
+
+### What Went Well
+
+- Successful implementation of all planned features (equivalent to good estimation).
+- Good adherence to coding standards and best practices.
+- Effective collaboration and communication within the team.
+- Good proactivity of most team members.
+
+### What Went Wrong
+
+- The progress throughout the sprint was a lot slower at the beginning, mostly due to time unavailability of some team members.
+- Delays made by other teams could have put the website feature integration in jeopardy, but luckily everything worked out in the end.
+
+### What is Still a Problem
+
+There's nothing to report here.
