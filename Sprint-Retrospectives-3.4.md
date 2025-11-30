@@ -26,7 +26,9 @@
 
 ### End of the sprint
 
-TODO
+<img alt="board1" src="https://github.com/user-attachments/assets/df932f59-47f0-4e6e-9ce6-b453ebdb62c8" />
+
+<img alt="board2" src="https://github.com/user-attachments/assets/eac2e4a4-d392-4d12-8e71-e3026b74fcc9" />
 
 # Sprint 1 - Iteration Log
 
