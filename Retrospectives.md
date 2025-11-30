@@ -67,5 +67,21 @@ While communication was good, the team could benefit from more frequent short ch
   - We encountered technical setbacks beyond our control, including a GitHub Actions outage and unexpected modifications by others to the dummy products in the Jumpseller database.
   - We are preparing for the next phase, where we expect to perform further integrations with additional microservices of other teams.
 
+**T7.4.**
+
+* **What Went Well**
+
+- Tasks were more evenly spread between group members, leading to more productivity as a whole;
+- Pub/Sub was finished and integration with another team's work went smoothly;
+
+* **What Went Wrong**
+
+- Deployment still prooved difficult, many errors and bugs;
+- Github actions were non functional for a period during production;
+- Changes in how front ends should be built made our "NEXT" based front end unusable;
+
+What are we going to do to improve?
+
+- Not leave the merge of our features to the last few days, to have more time to fix issues with the deployment;
 
 # Sprint #3
