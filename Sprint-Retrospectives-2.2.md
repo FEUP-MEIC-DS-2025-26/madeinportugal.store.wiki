@@ -26,7 +26,7 @@ We successfully reviewed the [Infrastructure Wiki](https://github.com/FEUP-MEIC-
 - We need to streamline the integration process to avoid the "headaches" encountered during this iteration.
 
 ## Others
-- We encountered technical setbacks beyond our control, including a GitHub Actions outage and unexpected modifications to the dummy products in the Jumpseller database.
+- We encountered technical setbacks beyond our control, including a GitHub Actions outage and unexpected modifications by others to the dummy products in the Jumpseller database.
 - We are preparing for the next phase, where we expect to perform further integrations with additional microservices.
 
 
