@@ -21,9 +21,10 @@
 
 ## What went well
 
-* Intrateam communication;
+* Intrateam communication, especially with the product owner;
+* We gathered a lot of knowledge about the deployment pipeline and overall project integration ideas, which was lacking;
 * The deployment pipeline was implemented without major problems;
 
 ## What to Improve (and `Verifiable action points` for Sprint 3)
 * Communication with other teams;
-> *Communication with the groups in the TP class was smooth due to the weekly lectures, but communication with the teams outside the TP was somewhat lacking.*
+> *Communication with the groups in the TP class was smooth due to the weekly lectures, but communication with the teams outside the TP can always be improved.*
