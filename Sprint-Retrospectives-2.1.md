@@ -33,3 +33,6 @@ Success in deploying the microfrontend independently on MadeInPortugal.store
 * **What could be improved**
   - **Coordination for Product Page integration** <br>
 Although the microfrontend is deployed on the platform, lack of synchronised timing with the Product Page prevented the component from being mounted on the actual page during the sprint.
+
+  - **Product data consistency** <br>
+Inconsistent handling of the shared product catalog caused unexpected issues in our microfrontend when products were removed or replaced without a clear standard. Defining a simple product-creation standard would help avoid similar problems in future sprints.
