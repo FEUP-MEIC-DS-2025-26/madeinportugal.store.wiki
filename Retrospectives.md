@@ -51,6 +51,27 @@ While communication was good, the team could benefit from more frequent short ch
 
 # Sprint #2
 
+**T2.1.**
+* **What Went Well**
+  - **Improved collaboration with other teams** <br>
+Communication with the platform and infrastructure teams was smoother compared to Sprint 1, which helped align expectations and clarify integration points.
+
+  - **GitHub Actions and automation progress** <br>
+Advanced the CI/CD process, improving the reliability of deployments and reducing manual steps.
+
+  - **Stable pub/sub workflow** <br>
+Internal pub/sub mechanisms and asynchronous communication tools worked reliably throughout the sprint, making deployments, logs and coordination smoother.
+
+  - **Independent microfrontend integration** <br>
+Success in deploying the microfrontend independently on MadeInPortugal.store
+
+* **What could be improved**
+  - **Coordination for Product Page integration** <br>
+Although the microfrontend is deployed on the platform, lack of synchronised timing with the Product Page prevented the component from being mounted on the actual page during the sprint.
+
+  - **Product data consistency** <br>
+Inconsistent handling of the shared product catalog caused unexpected issues in our microfrontend when products were removed or replaced without a clear standard. Defining a simple product-creation standard would help avoid similar problems in future sprints.
+
 **T2.2**
 
 * **What Went Well**
