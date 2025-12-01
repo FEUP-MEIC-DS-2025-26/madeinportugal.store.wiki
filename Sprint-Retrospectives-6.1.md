@@ -44,3 +44,8 @@
 #### What are we going to do to improve?
 - Define and share a unified schema for notifications and set guidelines for all groups interacting with the broker.
 - Schedule recurring syncs with other groups to clarify notifications/email microservice requirements and avoid misalignment.
+
+### 😊 Happiness Meters:
+
+<img width="954" height="279" alt="image" src="https://github.com/user-attachments/assets/8bdacb6a-2409-479e-9604-6981c4853e51" />
+
