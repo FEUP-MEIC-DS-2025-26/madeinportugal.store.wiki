@@ -33,7 +33,7 @@
 - Collaboration with other groups improved, clearer communication channels were established for how to publish notifications to the broker.
 - Organization within the team was well organized and established alternate days meetings to keep all members up to date.
 #### What went wrong ?
-- Our notifications microservices' logic of communication using pub/sub had to be changed, from JSON to Protocol Buffers, making it harder to notify every group of the update.
+- Our notifications microservices' logic of communication using pub/sub had to be changed, from JSON to Protocol Buffers, as it was not very clear, this was the chosen format, making it harder to notify every group of the update.
 - Coordination meetings with other groups were delayed, slowing alignment on the email microservice.
 - Communication with the team developing the header was not done successfully as we weren’t able to determine which team’s interface would be used , so we had to resort to changing it directly from the MIPS Host Federation.
 - Testing could not be performed thoroughly , only visual tests were possible, since most notification logic required database state changes.
