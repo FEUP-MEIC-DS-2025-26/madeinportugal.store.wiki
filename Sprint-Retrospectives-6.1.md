@@ -36,7 +36,7 @@
 - Our notifications microservices' logic of communication using pub/sub had to be changed, from JSON to Protocol Buffers, as it was not very clear, this was the chosen format, making it harder to notify every group of the update.
 - Coordination meetings with other groups were delayed, slowing alignment on the email microservice.
 - Communication with the team developing the header was not done successfully as we weren’t able to determine which team’s interface would be used , so we had to resort to changing it directly from the MIPS Host Federation.
-- We were unable to set up or run GitHub Actions for Continuous Integration, as our organization’s GitHub Actions quota had already been fully consumed by other groups.
+- We were unable to add/run GitHub Actions for continuous Integration, as our organization’s GitHub Actions quota had already been fully consumed by other groups.
 #### What puzzles us ?
 - Uncertainty around which teams intend to use notifications or emails.
 - What level of logging and monitoring we should expose to other teams.
