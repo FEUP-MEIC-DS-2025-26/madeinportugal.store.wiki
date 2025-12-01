@@ -19,3 +19,15 @@
 ### 😊 Happiness Meters:
 
 <img width="954" height="279" alt="image" src="https://github.com/user-attachments/assets/d0823916-2355-4c64-b880-778d28870cf6" />
+
+## Sprint 2
+
+### 🔄 Sprint Retrospective
+#### What went well ?
+- 
+#### What went wrong ?
+- 
+#### What puzzles us ?
+- 
+#### What are we going to do to improve?
+- 
