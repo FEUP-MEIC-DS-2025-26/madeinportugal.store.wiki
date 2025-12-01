@@ -27,7 +27,7 @@
 ### Objectives for the sprint
 - Revise and optimize database structure and logic for better integration, migrating from Cloud SQL to Google's Firebase.
 - Create and share ways to publish notifications to our broker with other groups' microservices.
-- Create/Isolate logic for a email micro service and planning with other groups how to use them.
+- Create/Isolate logic for an email micro service and planning with other groups how to use them.
 #### What went well ?
 - The team was able to complete all the planned work for this sprint.
 - Collaboration with other groups improved, clearer communication channels were established for how to publish notifications to the broker.
