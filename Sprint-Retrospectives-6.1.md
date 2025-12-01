@@ -25,20 +25,22 @@
 ### 🔄 Sprint Retrospective
 
 ### Objectives for the sprint
-- Revise and optimize database structure and logic for better integration, mitigating from Cloud SQL to Google's Firebase.
+- Revise and optimize database structure and logic for better integration, migrating from Cloud SQL to Google's Firebase.
 - Create and share ways to publish notifications to our broker with other groups' microservices.
 - Create/Isolate logic for a email micro service and planning with other groups how to use them.
 #### What went well ?
 - The team was able to complete all the planned work for this sprint.
 - Collaboration with other groups improved, clearer communication channels were established for how to publish notifications to the broker.
-- Organization within the team was well made and established alternate days meetings for up to dating all the members.
+- Organization within the team was well organized and established alternate days meetings to keep all members up to date.
 #### What went wrong ?
-- Our notifications microservice' logic of communication using pub/sub had to be changed, from JSON to protocol buffers, making it harder to notify every group of the update.
-- Coordination meetings with other groups were delayed, slowing alignment for the email microservice.
-- Communication with the team developing the header was not made sucessfully has we weren't able to find which teams interface would be used , so had to resort to change directly from MIPS Host Federation one.
-- Testing was not able to be done profusely , only using visual tests , as the best part of notifications , used modifications to the database.
+- Our notifications microservices' logic of communication using pub/sub had to be changed, from JSON to Protocol Buffers, making it harder to notify every group of the update.
+- Coordination meetings with other groups were delayed, slowing alignment on the email microservice.
+- Communication with the team developing the header was not done successfully as we weren’t able to determine which team’s interface would be used , so we had to resort to changing it directly from the MIPS Host Federation.
+- Testing could not be performed thoroughly , only visual tests were possible, since most notification logic required database state changes.
 #### What puzzles us ?
-- Uncertainty around which teams will try to use notifications/emails.
+- Uncertainty around which teams intend to use notifications or emails.
+- What level of logging and monitoring we should expose to other teams.
+- Uncertainty about the expected throughput of the email microservice.
 #### What are we going to do to improve?
 - Define and share a unified schema for notifications and set guidelines for all groups interacting with the broker.
 - Schedule recurring syncs with other groups to clarify notifications/email microservice requirements and avoid misalignment.
