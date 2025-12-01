@@ -17,4 +17,19 @@ Alignment with other teams was sometimes late or unclear, which caused delays an
 While communication was good, the team could benefit from more frequent short check‑ins to surface issues earlier and adjust priorities before the end of the sprint.
 
 # Sprint 2
+* **What Went Well**
+  - **Improved collaboration with other teams** <br>
+Communication with the platform and infrastructure teams was smoother compared to Sprint 1, which helped align expectations and clarify integration points.
 
+  - **GitHub Actions and automation progress** <br>
+Advanced the CI/CD process, improving the reliability of deployments and reducing manual steps.
+
+  - **Stable pub/sub workflow** <br>
+Internal pub/sub mechanisms and asynchronous communication tools worked reliably throughout the sprint, making deployments, logs and coordination smoother.
+
+  - **Independent microfrontend integration** <br>
+Success in deploying the microfrontend independently on MadeInPortugal.store
+
+* **What could be improved**
+  - **Coordination for Product Page integration** <br>
+Although the microfrontend is deployed on the platform, lack of synchronised timing with the Product Page prevented the component from being mounted on the actual page during the sprint.
