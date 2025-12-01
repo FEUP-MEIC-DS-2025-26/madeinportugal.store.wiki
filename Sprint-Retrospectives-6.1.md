@@ -23,11 +23,22 @@
 ## Sprint 2
 
 ### 🔄 Sprint Retrospective
+
+### Objectives for the sprint
+- Revise and optimize database structure and logic for better integration, mitigating from Cloud SQL to Google's Firebase.
+- Create and share ways to publish notifications to our broker with other groups' microservices.
+- Create/Isolate logic for a email micro service and planning with other groups how to use them.
 #### What went well ?
-- 
+- The team was able to complete all the planned work for this sprint.
+- Collaboration with other groups improved, clearer communication channels were established for how to publish notifications to the broker.
+- Organization within the team was well made and established alternate days meetings for up to dating all the members.
 #### What went wrong ?
-- 
+- Our notifications microservice' logic of communication using pub/sub had to be changed, from JSON to protocol buffers, making it harder to notify every group of the update.
+- Coordination meetings with other groups were delayed, slowing alignment for the email microservice.
+- Communication with the team developing the header was not made sucessfully has we weren't able to find which teams interface would be used , so had to resort to change directly from MIPS Host Federation one.
+- Testing was not able to be done profusely , only using visual tests , as the best part of notifications , used modifications to the database.
 #### What puzzles us ?
-- 
+- Uncertainty around which teams will try to use notifications/emails.
 #### What are we going to do to improve?
-- 
+- Define and share a unified schema for notifications and set guidelines for all groups interacting with the broker.
+- Schedule recurring syncs with other groups to clarify notifications/email microservice requirements and avoid misalignment.
