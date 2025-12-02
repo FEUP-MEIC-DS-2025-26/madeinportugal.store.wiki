@@ -30,8 +30,11 @@ The Scrum Master and development team worked together effectively, helping maint
 ### Sales Analytics Integration:
 Successfully integrated sales analytics into the vendor dashboard.
 
+### Graphical Interface:
+Sales and Performance graphs were added and provide positive value.
+
 ### Architecture Refinement:
-Pub/Sub architecture was introduced with minimal friction and strong backend collaboration, as well as backend gateway integration, working smoothly and improving communication reliability.
+Pub/Sub architecture was introduced with minimal friction and strong backend collaboration.
 
 ### Accessibility:
 Accessibility improvements (hotkeys + alt text) were implemented consistently.
@@ -39,7 +42,11 @@ Accessibility improvements (hotkeys + alt text) were implemented consistently.
 ### Python + Selenium:
 Test coverage improved across UI components and backend integrations.
 
-### Teamwork:
-Communication was proactive, blockers were surfaced early, and decisions were made quickly, contributing to smooth execution of the sprint.
 
 ## What Needs Improvement
+
+### Teamwork:
+Communication was proactive, but task delegation was not as effective as last sprint.
+
+### Architecture
+Backend gateway needs integration.
