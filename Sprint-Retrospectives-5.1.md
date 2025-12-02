@@ -16,7 +16,18 @@
 
 
 # Sprint 2
-// TODO
+## Positive points
+- Most of the promised tasks for this sprint were done without impediments or mocks;
+- The integration with the production infrastructure is done, even after a lot of problems.
+
+## Process suggestions and improvements
+- Make more decisions for the teams and communicate them as quickly as possible to Teams.
+
+## Blockers
+- Scrum Master was sick during the weekend;
+- Being one of the first groups that integrated with the production infrastructure meant that we faced more issues by ourselves;
+- Asynchronous communication between teams is really inefficient via Teams;
+- Infrastructure-related components were not ready in time to be fully integrated (e.g., authentication).
 
 # Sprint 3
 // TODO
