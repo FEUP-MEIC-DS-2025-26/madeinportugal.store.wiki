@@ -22,6 +22,9 @@ The Scrum Master and development team worked together effectively, helping maint
 
 ## What Needs Improvement
 
+### Better Refinement
+We need to integrate with the main repository
+
 
 # Sprint 2
 
