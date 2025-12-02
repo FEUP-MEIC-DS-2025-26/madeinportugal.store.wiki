@@ -106,13 +106,13 @@ Here are conventions defined for all teams follow together.
 
 The stategy used to deploy the microservices can be found [here](devCoPs)
 
-## Sprint Reviews
-
-NOTE: There is not a need for pages to document the Sprint Reviews. Use the comments in issues for that.
-
 ## Retrospectives
 
-IMPORTANT: Initially, team and overall retrospectives, were available [here](Retrospectives). If you have previously added your retrospective to that page, please move it to the pages linked from the table below instead.
+Team and overall retrospectives, should be available all in the same page, to make it easy to analyze altogether [here](Retrospectives). 
+If you have previously added your retrospective to the pages below in the table, please move it to [here](Retrospectives).
+
+
+***
 
 | 1MEIC01 | 1MEIC02 | 1MEIC03 | 1MEIC04 | 1MEIC05 | 1MEIC06 | 1MEIC07 |
 | ------- | ------- | ------- | ------- | ------- | ------- | ------- |
@@ -120,3 +120,4 @@ IMPORTANT: Initially, team and overall retrospectives, were available [here](Ret
 | [1.2]( Sprint-Retrospectives-1.2) | [2.2]( Sprint-Retrospectives-2.2) | [3.2]( Sprint-Retrospectives-3.2) | [4.2]( Sprint-Retrospectives-4.2) | [5.2]( Sprint-Retrospectives-5.2) | [6.2]( Sprint-Retrospectives-6.2) | [7.2]( Sprint-Retrospectives-7.2) |
 | [1.3.]( Sprint-Retrospectives-1.3.) | [2.3](Sprint-Retrospectives-2.3) | [3.3]( Sprint-Retrospectives-3.3) | [4.3]( Sprint-Retrospectives-4.3) | [5.3]( Sprint-Retrospectives-5.3) | [6.3](https://github.com/FEUP-MEIC-DS-2025-26/messages/wiki/Sprint-Retrospectives) | [7.3]( Sprint-Retrospectives-7.3) |
 | [1.4]( Sprint-Retrospectives-1.4) | [2.4]( Sprint-Retrospectives-2.4) | [3.4]( Sprint-Retrospectives-3.4) | [4.4]( Sprint-Retrospectives-4.4) | [5.4]( Sprint-Retrospectives-5.4) | [6.4]( Sprint-Retrospectives-6.4) | [7.4]( Sprint-Retrospectives-7.4) |
+
