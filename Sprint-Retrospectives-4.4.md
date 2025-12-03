@@ -35,11 +35,11 @@
 
 ## Before Sprint 2 
 
-<img width="1789" height="730" alt="image" src="https://github.com/user-attachments/assets/ade3cce2-2246-43f2-8456-2ea87ee7e8a0" />
+<img src="https://github.com/user-attachments/assets/ade3cce2-2246-43f2-8456-2ea87ee7e8a0" />
 
 ## After Sprint 2
 
-<img width="1807" height="746" alt="image" src="https://github.com/user-attachments/assets/01be5734-46c5-4710-bde3-f61e486b0dcc" />
+<img src="https://github.com/user-attachments/assets/01be5734-46c5-4710-bde3-f61e486b0dcc" />
 
 
 
