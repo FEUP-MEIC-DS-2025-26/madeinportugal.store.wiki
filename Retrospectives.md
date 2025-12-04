@@ -238,11 +238,11 @@ What are we going to do to improve?
 
 - Not leave the merge of our features to the last few days, to have more time to fix issues with the deployment;
 
-**T7.4.**
+**T4.1.**
 
 * **What Went Well**
 
-- All planned features implemented on our Product Performance Table
+- All planned features implemented on our Product Performance Table for this sprint
 - Performed Pub/Sub implementation and also integrated with another group (The Seller/Vendor Dashboard);
 
 * **What Went Wrong**
