@@ -70,3 +70,59 @@ This sprint demonstrated excellent delivery capability from the team, with rapid
 However, deployment readiness was significantly impacted by communication gaps and unclear responsibilities across teams, which also limited our ability to deepen certain features.
 
 By improving documentation, coordination, and cross-team communication, the team will be better positioned to deliver work predictably and reduce friction in future sprints. This will allow the team’s strong development performance to translate into successful, end-to-end delivery.
+
+
+
+## Sprint Retrospective — Sprint 2
+
+### Status:
+
+Core features were fully implemented, tested, and successfully deployed to the shared/staging environment. However, some key features delivered still require refinement and further depth to meet the desired final scope.
+
+---
+
+### What Went Well
+
+1.  **Successful End-to-End Delivery**
+    
+    The team was able to successfully deploy the completed features to the staging environment, addressing the main blocker from Sprint 1.
+    
+    Responsibilities for deployment have become clearer, significantly reducing waiting times.
+3.  **Sustained Development Quality**
+    
+    Code quality remained high, with stable builds and good local testing practices maintained throughout the sprint.
+
+---
+
+### What Didn’t Go Well
+
+1.  **Limited Feature Depth and Scope**
+    
+    While the features were delivered and deployed, some still lack the robustness and completeness initially envisioned. The focus on resolving deployment issues early in the sprint consumed time that could have been used for feature refinement.
+2.  **Increased Technical Debt**
+    
+    In the rush to integrate with the newly clarified deployment pipeline and meet the delivery goal, some areas of the codebase were implemented with temporary solutions that will require rework in the next sprints.
+
+---
+
+### What Is Still a Problem
+
+1.  **Feature Refinement Priority**
+    
+    We have successfully delivered, but we still need to improve the depth and completeness of several key features. A more explicit plan for "refinement sprints" or dedicated refinement time is needed.
+
+---
+
+### Lessons Learned
+
+**Delivery is the First Step, Refinement is Key**
+
+Successfully deploying work allows for end-to-end testing, but the team must allocate specific time and focus to iterate on and deepen the features *after* the initial delivery to truly complete the product.
+
+---
+
+### Overall Summary
+
+Sprint 2 was a significant success in terms of **delivery capability**. We overcame the cross-team deployment blockers from Sprint 1, which now allows us to deliver end-to-end. This success confirms the team's strong development performance.
+
+However, the intense focus on "getting the features deployed" meant we traded off some **feature depth and completeness**. While we are now able to deliver, our next priority must shift to refining these delivered features, smoothing out the flow into the pipeline to ensure that what we deliver is not just *available*, but also *high-quality and fully complete*.
