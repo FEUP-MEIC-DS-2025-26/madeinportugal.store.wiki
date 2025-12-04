@@ -27,6 +27,17 @@
 ## What could be done differently for the next sprint
 * Improve communication between teams. 
 
+## Project Board
+
+### Beginning of the sprint
+
+<img alt="imagem" src="https://github.com/user-attachments/assets/117bd628-6adf-4125-9355-3ae969dd94fc" />
+
+### End of the sprint
+
+<img alt="image" src="https://github.com/user-attachments/assets/7fd59d05-2195-44d9-a789-a6a9a01b2ef6" />
+
+
 # Sprint 3
 
 ## Sprint Objectives
