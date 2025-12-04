@@ -73,7 +73,7 @@ By improving documentation, coordination, and cross-team communication, the team
 
 
 
-## 🚀 Sprint Retrospective — Sprint 2
+## Sprint Retrospective — Sprint 2
 
 ### Status:
 
