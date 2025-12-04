@@ -72,47 +72,6 @@ However, deployment readiness was significantly impacted by communication gaps a
 By improving documentation, coordination, and cross-team communication, the team will be better positioned to deliver work predictably and reduce friction in future sprints. This will allow the team’s strong development performance to translate into successful, end-to-end delivery.
 
 
-
-## Sprint Retrospective — Sprint 2
-
-### Status:
-
-Core features were fully implemented and tested. The team successfully overcame the process blockers from Sprint 1, but the **deployment to production was blocked** at the end of the cycle due to infrastructure/cost limits, and some delivered features still require refinement.
-
----
-
-### What Went Well
-
-1.  **Improved Deployment Coordination (Process)**
-    
-    The team proactively identified and engaged the process-owning team earlier, allowing code integration into the pipeline to proceed more clearly and with monitoring access.
-2.  **Sustained Development Quality**
-    
-    Code quality remained high, with stable builds and good local testing practices maintained throughout the sprint.
-3.  **Delivery Readiness (Code Perspective)**
-    
-    The team successfully developed code that was ready for deployment, confirming the strong internal development capacity.
-
----
-
-### What Didn’t Go Well
-
-1.  **Deployment Blocked by GitHub Credit Limit**
-    
-    The final deployment to production was prevented because the GitHub account **ran out of minutes/credits** for the GitHub Actions runners.
-2.  **Limited Feature Depth and Scope**
-    
-    The intense focus on resolving deployment issues (both process and infrastructure) consumed time that should have been dedicated to feature refinement, resulting in delivered features that, while functional, lack greater depth.
-
----
-
-### What Is Still a Problem
-
-1.  **Feature Refinement Priority**
-    
-    The need to deepen and refine the delivered functionalities remains critical. The focus needs to shift from "just delivering" to "delivering completely."
-
-
 ## Sprint Retrospective — Sprint 2
 
 ### Status:
