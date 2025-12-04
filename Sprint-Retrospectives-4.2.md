@@ -11,8 +11,9 @@
 
 ## Sprint 2
 # What Went Well
-- 
+- Successfully integrated the jumpseller data with our prototype using pub-sub
+- Improved frontend structure to be coherent with the main website and the POC
 # What Went Wrong
--
+- We were not able to integrate the frontend directly on the main website
 
 
