@@ -1,36 +1,31 @@
 # Sprint 1
 
 ## What went well
-* 
-* 
+* The sprint backlog items were all finished.
+* Successfully set up and deployed the API on GCP.
 
 ## What went wrong
-* 
-* 
+* Poor communication between teams, which makes the development and integration process more difficult and less efficient.
+* Issues with database integration on GCP, slowing development progress.
 
 ## What could be done differently for the next sprint
-* 
+* Set up bi-weekly check-ins to better understand challenges and find solutions.
 
 # Sprint 2
 
 ## Sprint Objectives
-* 
-* 
-* 
+* Deploy the Producer page.
 
 ## What went well
-* 
-* 
-* 
+* The sprint backlog item was finished.
+* We successfully completed the deployment.
 
 ## What went wrong
-* 
-*  
-* 
+* Several Product Backlog Items were taken over by other teams, impacting our planned workload.
+* There was significant disorganization in the integration of the different microservices.
 
 ## What could be done differently for the next sprint
-* 
-* 
+* Improve communication between teams. 
 
 # Sprint 3
 
