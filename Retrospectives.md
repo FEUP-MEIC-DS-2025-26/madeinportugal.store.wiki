@@ -163,6 +163,64 @@ Inconsistent handling of the shared product catalog caused unexpected issues in 
   - We encountered technical setbacks beyond our control, including a GitHub Actions outage and unexpected modifications by others to the dummy products in the Jumpseller database.
   - We are preparing for the next phase, where we expect to perform further integrations with additional microservices of other teams.
 
+
+**T5.4**
+
+### Status:
+
+Core features were fully implemented and tested. The team successfully overcame the process blockers from Sprint 1, but the **deployment to production was blocked** at the end of the cycle due to infrastructure/cost limits, and some delivered features still require refinement.
+
+---
+
+### What Went Well
+
+1.  **Improved Deployment Coordination (Process)**
+    
+    The team proactively identified and engaged the process-owning team earlier, allowing code integration into the pipeline to proceed more clearly and with monitoring access.
+2.  **Sustained Development Quality**
+    
+    Code quality remained high, with stable builds and good local testing practices maintained throughout the sprint.
+3.  **Delivery Readiness (Code Perspective)**
+    
+    The team successfully developed code that was ready for deployment, confirming the strong internal development capacity.
+
+---
+
+### What Didn’t Go Well
+
+1.  **Deployment Blocked by GitHub Credit Limit**
+    
+    The final deployment to production was prevented because the GitHub account **ran out of minutes/credits** for the GitHub Actions runners.
+2.  **Limited Feature Depth and Scope**
+    
+    The intense focus on resolving deployment issues (both process and infrastructure) consumed time that should have been dedicated to feature refinement, resulting in delivered features that, while functional, lack greater depth.
+
+---
+
+### What Is Still a Problem
+
+1.  **Feature Refinement Priority**
+    
+    The need to deepen and refine the delivered functionalities remains critical. The focus needs to shift from "just delivering" to "delivering completely."
+2.  **Technical Debt Management**
+    
+    An explicit plan is needed to address the technical debt created this sprint, ensuring it does not become a future roadblock.
+
+---
+
+### Lessons Learned
+
+The team resolved the communication and process barriers from Sprint 1.
+
+---
+
+### Overall Summary
+
+Sprint 2 demonstrated excellent progression, confirming the team's high development capability and the successful overcoming of the inter-team process challenges from the previous sprint. However, delivery was once again compromised by an external factor: the **GitHub credit limitation**.
+
+The focus for the next sprint must be: Direct development efforts toward deepening the features already delivered** and resolving the accumulated technical debt.
+
+
 **T7.4.**
 
 * **What Went Well**
