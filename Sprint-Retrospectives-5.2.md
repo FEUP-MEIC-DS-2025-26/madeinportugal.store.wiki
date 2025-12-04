@@ -30,7 +30,13 @@ Due to the absence of a Product Owner at the start, the board was not fully prep
 
 ### What went well:
 
+- The Gateway has been completed and is fully operational, now available for use by all teams.
+
+- Product Listing and Filtering functionalities are working correctly and have been successfully deployed to the site, providing a smooth experience for end users.
+
 ### What went wrong:
+
+- Sorting Products and Navigating to the Vendor Profile Page faced delays. The main issue was that authentication was not ready at the time, which caused these features to lag behind the schedule. As a result, the vendor-related parts of the site could not be fully implemented during this sprint.
 
 ## Project Board
 
