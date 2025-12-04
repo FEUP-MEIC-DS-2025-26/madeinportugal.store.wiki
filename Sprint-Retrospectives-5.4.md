@@ -73,35 +73,36 @@ By improving documentation, coordination, and cross-team communication, the team
 
 
 
-## Sprint Retrospective — Sprint 2
+## 🚀 Sprint Retrospective — Sprint 2
 
 ### Status:
 
-Core features were fully implemented, tested, and successfully deployed to the shared/staging environment. However, some key features delivered still require refinement and further depth to meet the desired final scope.
+Core features were fully implemented and tested. The team successfully overcame the process blockers from Sprint 1, but the **deployment to production was blocked** at the end of the cycle due to infrastructure/cost limits, and some delivered features still require refinement.
 
 ---
 
 ### What Went Well
 
-1.  **Successful End-to-End Delivery**
+1.  **Improved Deployment Coordination (Process)**
     
-    The team was able to successfully deploy the completed features to the staging environment, addressing the main blocker from Sprint 1.
-    
-    Responsibilities for deployment have become clearer, significantly reducing waiting times.
-3.  **Sustained Development Quality**
+    The team proactively identified and engaged the process-owning team earlier, allowing code integration into the pipeline to proceed more clearly and with monitoring access.
+2.  **Sustained Development Quality**
     
     Code quality remained high, with stable builds and good local testing practices maintained throughout the sprint.
+3.  **Delivery Readiness (Code Perspective)**
+    
+    The team successfully developed code that was ready for deployment, confirming the strong internal development capacity.
 
 ---
 
 ### What Didn’t Go Well
 
-1.  **Limited Feature Depth and Scope**
+1.  **Deployment Blocked by GitHub Credit Limit**
     
-    While the features were delivered and deployed, some still lack the robustness and completeness initially envisioned. The focus on resolving deployment issues early in the sprint consumed time that could have been used for feature refinement.
-2.  **Increased Technical Debt**
+    The final deployment to production was prevented because the GitHub account **ran out of minutes/credits** for the GitHub Actions runners.
+2.  **Limited Feature Depth and Scope**
     
-    In the rush to integrate with the newly clarified deployment pipeline and meet the delivery goal, some areas of the codebase were implemented with temporary solutions that will require rework in the next sprints.
+    The intense focus on resolving deployment issues (both process and infrastructure) consumed time that should have been dedicated to feature refinement, resulting in delivered features that, while functional, lack greater depth.
 
 ---
 
@@ -109,20 +110,61 @@ Core features were fully implemented, tested, and successfully deployed to the s
 
 1.  **Feature Refinement Priority**
     
-    We have successfully delivered, but we still need to improve the depth and completeness of several key features. A more explicit plan for "refinement sprints" or dedicated refinement time is needed.
+    The need to deepen and refine the delivered functionalities remains critical. The focus needs to shift from "just delivering" to "delivering completely."
+
+
+## Sprint Retrospective — Sprint 2
+
+### Status:
+
+Core features were fully implemented and tested. The team successfully overcame the process blockers from Sprint 1, but the **deployment to production was blocked** at the end of the cycle due to infrastructure/cost limits, and some delivered features still require refinement.
+
+---
+
+### What Went Well
+
+1.  **Improved Deployment Coordination (Process)**
+    
+    The team proactively identified and engaged the process-owning team earlier, allowing code integration into the pipeline to proceed more clearly and with monitoring access.
+2.  **Sustained Development Quality**
+    
+    Code quality remained high, with stable builds and good local testing practices maintained throughout the sprint.
+3.  **Delivery Readiness (Code Perspective)**
+    
+    The team successfully developed code that was ready for deployment, confirming the strong internal development capacity.
+
+---
+
+### What Didn’t Go Well
+
+1.  **Deployment Blocked by GitHub Credit Limit**
+    
+    The final deployment to production was prevented because the GitHub account **ran out of minutes/credits** for the GitHub Actions runners.
+2.  **Limited Feature Depth and Scope**
+    
+    The intense focus on resolving deployment issues (both process and infrastructure) consumed time that should have been dedicated to feature refinement, resulting in delivered features that, while functional, lack greater depth.
+
+---
+
+### What Is Still a Problem
+
+1.  **Feature Refinement Priority**
+    
+    The need to deepen and refine the delivered functionalities remains critical. The focus needs to shift from "just delivering" to "delivering completely."
+2.  **Technical Debt Management**
+    
+    An explicit plan is needed to address the technical debt created this sprint, ensuring it does not become a future roadblock.
 
 ---
 
 ### Lessons Learned
 
-**Delivery is the First Step, Refinement is Key**
-
-Successfully deploying work allows for end-to-end testing, but the team must allocate specific time and focus to iterate on and deepen the features *after* the initial delivery to truly complete the product.
+The team resolved the communication and process barriers from Sprint 1.
 
 ---
 
 ### Overall Summary
 
-Sprint 2 was a significant success in terms of **delivery capability**. We overcame the cross-team deployment blockers from Sprint 1, which now allows us to deliver end-to-end. This success confirms the team's strong development performance.
+Sprint 2 demonstrated excellent progression, confirming the team's high development capability and the successful overcoming of the inter-team process challenges from the previous sprint. However, delivery was once again compromised by an external factor: the **GitHub credit limitation**.
 
-However, the intense focus on "getting the features deployed" meant we traded off some **feature depth and completeness**. While we are now able to deliver, our next priority must shift to refining these delivered features, smoothing out the flow into the pipeline to ensure that what we deliver is not just *available*, but also *high-quality and fully complete*.
+The focus for the next sprint must be: Direct development efforts toward deepening the features already delivered** and resolving the accumulated technical debt.
