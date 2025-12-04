@@ -34,6 +34,81 @@ While communication was good, the team could benefit from more frequent short ch
   - The information regarding Jumpseller was not publicly available, which meant we had to rely on another group and this caused delays.  
   - Furthermore, we only gained access to the assessment parameters very close to the end of the sprint, as they were not communicated during lectures or practical sessions, and we only noticed their publication on Moodle at the last minute. For the next sprint, it will be essential to ask the lecturers to align their expectations with us more clearly, in order to avoid delays and ensure greater transparency and efficiency in teamwork.  
 
+
+**T5.4**
+
+## Planned PBIs
+- Delivery options integration  
+- Pickup point selection logic  
+- Shipping address management improvements  
+- Initial deployment setup for delivery-related features  
+
+**Status:**  
+Core features were fully implemented and tested locally, but deployment to shared/staging environments was not completed.
+
+---
+
+# What Went Well
+
+### 1. Strong Development Pace
+The team implemented and validated assigned features quickly. Local development went smoothly thanks to prior groundwork and clear internal division of tasks.
+
+### 2. High Code Quality
+- Stable local builds  
+- Good testing discipline before handoff  
+
+### 3. Good Internal Communication
+Team communication during development was effective, with rapid alignment on technical decisions and quick resolution of internal blockers.
+
+### 4. Smooth Feature Integration (Locally)
+Delivery methods, pickup point logic, and address management were integrated cleanly in the local environment, with minimal merge conflicts.
+
+---
+
+# What Didn’t Go Well
+
+### 1. Deployment Bottlenecks
+Although development was completed quickly, the team was **unable to properly deploy** due to:
+- unclear ownership of the deployment pipeline  
+- limited access to required environments  
+- dependency on other teams to trigger or review deployment steps  
+
+### 2. Cross-Team Communication Gaps
+Coordination with other teams (responsible for infra, API, or deployment review) was slow, resulting in:
+- waiting times for responses  
+- uncertainty about who was responsible for what  
+- misalignment between development readiness and deployment scheduling  
+
+---
+
+# What Is Still a Problem
+
+### 1. Unclear Deployment Responsibilities
+It is still not fully defined who triggers deployments, who approves them, and how teams should coordinate them.
+
+### 2. Staging Environment Synchronization
+Staging is not consistently aligned with the state of development, causing uncertainty about when features can be tested collaboratively.
+
+### 4. Limited Feature Depth
+Although the work delivered this sprint is **high quality and stable**, some features could have been expanded further in depth and completeness.  
+With smoother cross-team coordination, we would have had the opportunity to refine and enhance these features beyond their initial functional scope.
+
+---
+
+# Lessons Learned
+
+### Early Coordination Is Critical
+Even if development goes smoothly, late-stage blockers can prevent delivery. Dependencies and contact points must be identified earlier in the sprint.
+
+---
+
+# Overall Summary
+This sprint demonstrated excellent delivery capability from the team, with rapid and high-quality development of planned features.  
+However, deployment readiness was significantly impacted by communication gaps and unclear responsibilities across teams, which also limited our ability to deepen certain features.
+
+By improving documentation, coordination, and cross-team communication, the team will be better positioned to deliver work predictably and reduce friction in future sprints. This will allow the team’s strong development performance to translate into successful, end-to-end delivery.
+
+
 **T7.4.**
 * **What Went Well**
   - Tasks were more evenly spread between group members, leading to more productivity as a whole;
