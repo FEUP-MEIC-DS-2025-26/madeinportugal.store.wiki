@@ -17,3 +17,21 @@
 - Better goal definition
 - Sprint planning with other teams
 - Improve organization
+
+---
+
+# Sprint 2
+
+## What went well
+
+- Better goal definition
+- Good communication with other teams, especially when facing obstacles.
+
+## What went wrong
+
+- Technical problems slowed down our work
+- We couldn't make our page reachable from the home page
+
+## Things to improve
+
+- Better task division between team members
