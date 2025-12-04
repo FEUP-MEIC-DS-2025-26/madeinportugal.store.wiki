@@ -21,7 +21,7 @@
 - The integration with the production infrastructure is done, even after a lot of problems.
 
 ## Process suggestions and improvements
-- Make more decisions for the teams and communicate them as quickly as possible to Teams.
+- Make more decisions for the teams and communicate with them as quickly as possible to Teams.
 
 ## Blockers
 - Scrum Master was sick during the weekend;
