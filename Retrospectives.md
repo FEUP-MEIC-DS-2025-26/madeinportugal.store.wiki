@@ -238,4 +238,24 @@ What are we going to do to improve?
 
 - Not leave the merge of our features to the last few days, to have more time to fix issues with the deployment;
 
+**T7.4.**
+
+* **What Went Well**
+
+- All planned features implemented on our Product Performance Table
+- Performed Pub/Sub implementation and also integrated with another group (The Seller/Vendor Dashboard);
+
+* **What Went Wrong**
+
+- Bug with the mock products does not always show after deployment
+- No CI/CD Pipeline, code not tested
+
+What are we going to do to improve?
+
+- Add CI/CD Pipeline
+- Hopefully Authentication integration according to AuthCoP
+- Convert to React and integrate into MIPS-Frontend-Host-Module-Federation as described on the wiki page
+
+
+
 # Sprint #3
