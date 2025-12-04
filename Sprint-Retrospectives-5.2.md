@@ -26,3 +26,21 @@
 
 Due to the absence of a Product Owner at the start, the board was not fully prepared for the sprint, and throughout the sprint it underwent significant changes.
 
+## Sprint 2 Retrospective
+
+### What went well:
+
+### What went wrong:
+
+## Project Board
+
+### Beginning of the sprint
+
+<img width="896" height="606" alt="image" src="https://github.com/user-attachments/assets/d1bd5121-3d11-4473-92d6-0145620b8984" />
+
+### End of the sprint
+
+<img width="886" height="510" alt="image" src="https://github.com/user-attachments/assets/ecac1ee0-9e4d-4e8b-8ac5-f7d94a4ff855" />
+
+
+
