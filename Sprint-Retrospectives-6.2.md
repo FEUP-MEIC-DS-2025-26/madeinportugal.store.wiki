@@ -115,3 +115,24 @@ Although our Pub/Sub migration was completed, its functionality is not fully ver
 ### 3. Commit Format Standardization
 
 We did not standardize the format of our commit messages once again. This should be done on sprint 3.
+
+## Verifiable Action Points (VAP)
+
+- **Unify the Pub/Sub database worker implementation**
+  - *Goal*: Eliminate the split between the local (pull) and cloud (push) subscription workers into a single, unified codebase that dynamically supports both environments.
+  - *Verified by*: A single worker file/module handles Pub/Sub subscriptions for both local and cloud deployments, validated by successful message processing in both environments.
+  - *Owner*: Dev Team
+  - *Deadline*: Mid-Sprint 3
+
+- **Complete cross-page integrations**
+  - *Goal*: Integrate our features (breakdown widget and customization form) with the dependent mip.s product and product configuration pages.
+  - *Verified by*: Successful user flow from product page to our widget, potentially validated by an integration test.
+  - *Owner*: Dev Team
+  - *Deadline*: End of Sprint 3
+
+- *Review and enforce Commit Format compliance*
+  - *Goal*: Ensure the team is adhering to the standardized commit message format
+  - *Verified by*: Audit of last 20 commits shows at least 90% adherence to the shared template
+  - *Owner*: Scrum Master
+  - *Deadline*: Throughout Sprint 3
+
