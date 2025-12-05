@@ -234,7 +234,7 @@ The focus for the next sprint must be: Direct development efforts toward deepeni
 - Github actions were non functional for a period during production;
 - Changes in how front ends should be built made our "NEXT" based front end unusable;
 
-What are we going to do to improve?
+* **What are we going to do to improve?**
 
 - Not leave the merge of our features to the last few days, to have more time to fix issues with the deployment;
 
