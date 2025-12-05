@@ -130,7 +130,7 @@ We did not standardize the format of our commit messages once again. This should
   - *Owner*: Dev Team
   - *Deadline*: End of Sprint 3
 
-- *Review and enforce Commit Format compliance*
+- **Review and enforce Commit Format compliance**
   - *Goal*: Ensure the team is adhering to the standardized commit message format
   - *Verified by*: Audit of last 20 commits shows at least 90% adherence to the shared template
   - *Owner*: Scrum Master
