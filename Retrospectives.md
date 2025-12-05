@@ -220,6 +220,31 @@ Sprint 2 demonstrated excellent progression, confirming the team's high developm
 
 The focus for the next sprint must be: Direct development efforts toward deepening the features already delivered** and resolving the accumulated technical debt.
 
+**T6.1.**
+
+### 🔄 Sprint Retrospective 6.1
+
+### Objectives for the sprint
+- Revise and optimize database structure and logic for better integration, migrating from Cloud SQL to Google's Firebase.
+- Create and share ways to publish notifications to our broker with other groups' microservices.
+- Create/Isolate logic for an email micro service and planning with other groups how to use them.
+#### What went well ?
+- The team was able to complete all the planned work for this sprint.
+- Collaboration with other groups improved, clearer communication channels were established for how to publish notifications to the broker.
+- Organization within the team was well organized and established alternate days meetings to keep all members up to date.
+#### What went wrong ?
+- Our notifications microservices' logic of communication using pub/sub had to be changed, from JSON to Protocol Buffers, as it was not very clear, this was the chosen format, making it harder to notify every group of the update.
+- Coordination meetings with other groups were delayed, slowing alignment on the email microservice.
+- Communication with the team developing the header was not done successfully as we weren’t able to determine which team’s interface would be used , so we had to resort to changing it directly from the MIPS Host Federation.
+- We were unable to add/run GitHub Actions for continuous Integration, as our organization’s GitHub Actions quota had already been fully consumed by other groups.
+#### What puzzles us ?
+- Uncertainty around which teams intend to use notifications or emails.
+- What level of logging and monitoring we should expose to other teams.
+- Uncertainty about the expected throughput of the email microservice.
+#### What are we going to do to improve?
+- Define and share a unified schema for notifications and set guidelines for all groups interacting with the broker.
+- Schedule recurring syncs with other groups to clarify notifications/email microservice requirements and avoid misalignment.
+
 
 **T7.4.**
 
