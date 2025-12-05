@@ -76,3 +76,42 @@ Commits lacked standardization, making sprint progress harder to trace and revie
 - **Weekly meetings outside class to monitor progress**
   - *Verified by:* Attendance by all team members
   - *Owner*: SM
+
+
+# Sprint 2 Retrospective
+
+## Overview
+
+Sprint 2 focused heavily on addressing the architectural carry-overs from Sprint 1 and progressing with core feature integration. We successfully completed the migration from gRPC to Google Pub/Sub and implemented an internal feature integration between the breakdown widget and customization form. However, the Pub/Sub implementation still requires a fix on the mip.s frontend, and the necessity of maintaining two separate database workers (one for local development, one for cloud deployment) is a non-ideal technical debt that complicates maintenance. Due to prioritizing this infrastructure stabilization, we again had to defer the planned cross-product page integrations to Sprint 3. Furthermore, we retired one of our original backlog items (creation of templates in the customization form).
+
+## What went well
+
+### 1. Resolution of Major Architectural Blocker
+
+The complex gRPC to Google Pub/Sub migration was completed, successfully meeting the key Verifiable Action Point (VAP) from Sprint 1. This stabilizes the backend messaging architecture.
+
+### 2. Internal Feature Integration Completed
+
+The integration between the breakdown widget and the customization form was successfully completed, delivering end-to-end functionality for the core features within our team's scope.
+
+### 3. Scope Reduction
+
+We made a decision to retire the backlog item for customization form templates since the mip.s scope is now exclusively focused on food items, preventing unnecessary development effort in the next sprint.
+
+### 4. Focused Prioritization
+
+The team made a conscious, correct decision to prioritize the completion of infrastructure/architectural items (Pub/Sub migration) over integration of features, recognizing the foundational nature of the VAPs.
+
+## What went wrong
+
+### 1. Cloud vs Local Configuration Split
+
+The implementation of the Pub/Sub worker required two separate database worker versions: one using push subscriptions for Cloud Run/cloud deployment and one using pull subscriptions for local development. This introduces configuration complexity and maintenance risk, as a unified solution is preferred.
+
+### 2. External Integration Block
+
+Although our Pub/Sub migration was completed, its functionality is not fully verified on the mip.s frontend due to inadequate interference/work by other dependent groups. This makes our VAP completion technically incomplete from an end-to-end perspective.
+
+### 3. Commit Format Standardization
+
+We did not standardize the format of our commit messages once again. This should be done on sprint 3.
