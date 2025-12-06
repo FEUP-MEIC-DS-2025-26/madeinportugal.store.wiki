@@ -32,7 +32,34 @@ While communication was good, the team could benefit from more frequent short ch
 
 * **Others**
   - The information regarding Jumpseller was not publicly available, which meant we had to rely on another group and this caused delays.  
-  - Furthermore, we only gained access to the assessment parameters very close to the end of the sprint, as they were not communicated during lectures or practical sessions, and we only noticed their publication on Moodle at the last minute. For the next sprint, it will be essential to ask the lecturers to align their expectations with us more clearly, in order to avoid delays and ensure greater transparency and efficiency in teamwork.  
+  - Furthermore, we only gained access to the assessment parameters very close to the end of the sprint, as they were not communicated during lectures or practical sessions, and we only noticed their publication on Moodle at the last minute. For the next sprint, it will be essential to ask the lecturers to align their expectations with us more clearly, in order to avoid delays and ensure greater transparency and efficiency in teamwork. 
+
+**T3.4**
+
+**What went well?**
+- The sprint backlog items were all finished.
+- The team responded effectively to challenges that arose mid‑sprint, particularly the need to integrate with the Jumpseller API.
+- The team maintained effective communication with other teams to support the integration of our service with the external services it depends on.
+
+**What should we do differently?**
+- The team should engage with other teams earlier in the sprint, as communication during this sprint only began after the first third had passed.
+
+**What still puzzles me?**
+- Other teams are not communicating effectively, which makes the development and integration process more difficult and less efficient.
+- The overall organization of the project across all teams has been challenging, with difficulties in aligning technology choices and ensuring smooth integration.
+
+**Project Board**
+
+**Beginning of the sprint**
+
+<img  alt="backlog beg" src="https://github.com/user-attachments/assets/39a468a9-0720-43cb-a22f-4ae7f54ee765" />
+
+
+**End of the sprint**
+
+The board was refined during the sprint, which resulted in an increased number of SBIs by the end.
+
+<img  alt="backlog beg" src="https://github.com/user-attachments/assets/9fd98f83-90a8-4d33-ab45-c270bdec32ad" /> 
 
 
 **T5.4**
@@ -162,6 +189,35 @@ Inconsistent handling of the shared product catalog caused unexpected issues in 
 * **Others**
   - We encountered technical setbacks beyond our control, including a GitHub Actions outage and unexpected modifications by others to the dummy products in the Jumpseller database.
   - We are preparing for the next phase, where we expect to perform further integrations with additional microservices of other teams.
+
+**T3.4**
+
+**What went well?**
+- The sprint backlog items were all finished.
+- The team responded effectively to the challenges, particularly in integrating with other teams’ services and managing the overall MIPS infrastructure.
+- The team maintained effective communication with other teams to support the integration of our service with the external services it depends on.
+
+**What should we do differently?**
+- The team should begin working on user stories earlier. However, since the TP class is only held on Fridays, this makes the process more difficult.
+
+**What still puzzles me?**
+- The problems are the same as in the last sprint: 
+   - Other teams are not communicating effectively, which makes the development and integration process more difficult and less efficient.
+   - The overall organization of the project across all teams has been challenging, with difficulties in aligning technology choices and ensuring smooth integration.
+
+**Project Board**
+
+**Beginning of the sprint**
+
+<img alt="sprint2-planning" src="https://github.com/user-attachments/assets/4c81b599-6450-4ff9-b99e-50d4e0fbd7f7" />
+
+<img alt="sprint2-planning2" src="https://github.com/user-attachments/assets/fd7533c7-e2dd-400f-84c6-955d866a7e24" />
+
+**End of the sprint**
+
+<img alt="board1" src="https://github.com/user-attachments/assets/df932f59-47f0-4e6e-9ce6-b453ebdb62c8" />
+
+<img alt="board2" src="https://github.com/user-attachments/assets/eac2e4a4-d392-4d12-8e71-e3026b74fcc9" />
 
 
 **T5.4**
