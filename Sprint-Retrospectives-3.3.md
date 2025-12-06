@@ -21,3 +21,13 @@ In the next sprint we intend to fix the issues mentioned above, taking a more ma
 #### Sprint Ending
 
 ![Sprint Ending](https://github.com/user-attachments/assets/c382ff74-3217-43d0-8d64-8a15ae7e0147)
+
+## Sprint 2
+
+### Retrospective
+
+In this sprint the team focused on integrating our microservices with other teams working in the same value areas, deploying them to the public madeinportugal website and integrating the app with the Jumpseller API. The team suceeded in this, making the current progress properly integrated and available in the madeinportugal page.
+
+The focus on integration unfortunately took an additional ammount of effort that lead to the team not being able to complete the sprint backlog. The commit titles and descriptions were also insuficiently descriptive and standardized, which might make the code harder to maintain in future sprints. 
+
+In future sprints we must consider the ways in which integration might affect our workload in order to prevent further overestimations of how many PBIs the team can handle and we should define a standard, descriptive way to write commit titles and descriptions to prevent the aforementioned code maintenance issues.
