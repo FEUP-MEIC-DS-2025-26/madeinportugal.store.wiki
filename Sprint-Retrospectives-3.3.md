@@ -36,10 +36,9 @@ In future sprints we must consider the ways in which integration might affect ou
 
 #### Sprint Beginning
 
-<img width="1918" height="817" alt="image" src="https://github.com/user-attachments/assets/b0fd7553-45f1-48d4-a753-693e955cdd18" />
+![Sprint Beginning](https://github.com/user-attachments/assets/b0fd7553-45f1-48d4-a753-693e955cdd18)
 
 #### Sprint Ending´
 
-<img width="1918" height="807" alt="image" src="https://github.com/user-attachments/assets/8613e37b-4454-4138-be81-a9a204ed9bdd" />
-
+![Sprint Ending](https://github.com/user-attachments/assets/8613e37b-4454-4138-be81-a9a204ed9bdd)
 
