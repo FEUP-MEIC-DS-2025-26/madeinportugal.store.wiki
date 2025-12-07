@@ -32,4 +32,14 @@ The focus on integration unfortunately took an additional ammount of effort that
 
 In future sprints we must consider the ways in which integration might affect our workload in order to prevent further overestimations of how many PBIs the team can handle and we should define a standard, descriptive way to write commit titles and descriptions to prevent the aforementioned code maintenance issues.
 
+### Project Board
+
+#### Sprint Beginning
+
+<img width="1918" height="817" alt="image" src="https://github.com/user-attachments/assets/b0fd7553-45f1-48d4-a753-693e955cdd18" />
+
+#### Sprint Ending´
+
+<img width="1918" height="807" alt="image" src="https://github.com/user-attachments/assets/8613e37b-4454-4138-be81-a9a204ed9bdd" />
+
 
