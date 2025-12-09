@@ -35,8 +35,8 @@ The following commands should be run from the project base directory in order to
 
 ```pwsh
 cd frontend
-npm install
-npm run dev
+pnpm install
+pnpm dev
 ```
 
 The frontend will be available at `http://localhost:5173`
