@@ -1,4 +1,3 @@
-## Project Management
 
 ### Sprint 1
 
