@@ -151,7 +151,7 @@ By improving documentation, coordination, and cross-team communication, the team
   - Schedule integrations with other teams' microservices right off the bat;
   - Improve our communication by relaying constant updates to the team members;
 
-# T7.3
+**T2.1.**
 
 ### Sprint 1
 
@@ -359,7 +359,7 @@ What are we going to do to improve?
 - Hopefully Authentication integration according to AuthCoP
 - Convert to React and integrate into MIPS-Frontend-Host-Module-Federation as described on the wiki page
 
-# T7.3
+**T2.1.**
 
 ### Sprint 2
 
