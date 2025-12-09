@@ -21,3 +21,21 @@
 * Enhance deployment automation to make updates faster and reduce manual steps.
 
 * Expand functionality beyond barebones features.
+
+# Sprint 2
+
+## What went well
+
+* Continued steady progress on the landing page and expanded its functionality.
+
+* Added the “Recommended For You” section.
+
+* Implemented lots of linking to the different services from the landing page.
+
+## What needs to be improved
+
+* Improve communication with other teams, as delays in obtaining necessary information slowed progress.
+
+* Strengthen our approach to micro-frontend integration, as this presented significant challenges.
+
+* Increase early testing coverage to catch integration issues sooner.
