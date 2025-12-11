@@ -55,3 +55,12 @@
 * Difficulty in identifying existing PBIs in the backlog related with our ongoing work (ex: Producer Description features).
 * Bad communication and unclear issue descriptions led to the misinterpretation of some PBI.
 * 
+## Project Board
+
+### Beginning of the sprint
+
+<img alt="image" src="https://github.com/user-attachments/assets/9ebccc4c-83b8-49ee-9a28-5f31cb9e81ed" />
+
+### End of the sprint
+
+<img alt="image" src="https://github.com/user-attachments/assets/3ad31aaa-9708-4cee-ac0c-16a42590f9d9" />
