@@ -41,16 +41,17 @@
 # Sprint 3
 
 ## Sprint Objectives
-* 
-* 
-* 
+* Integrate, at least partially, the Producer Profile prototype into the main website ecosystem.
+* Refine and improve existing features.
+* Conduct system testing to ensure stability before the final release.
+
 
 ## What went well
-* 
+* Successfully implemented the static "About Us" page.
 * 
 * 
 
 ## What went wrong
-* 
-*  
+* Difficulty in identifying existing PBIs in the backlog related with our ongoing work (ex: Producer Description features).
+* Bad communication and unclear issue descriptions led to the misinterpretation of some PBI.
 * 
