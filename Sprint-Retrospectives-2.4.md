@@ -17,3 +17,17 @@ Lack of time to dedicate to the tasks - Deligate tasks better to team members, w
 _What is worth discusing but we aren't sure are positive or negative_
 
 Nothing to add
+
+# Sprint 2
+
+## What went well
+-We joined a collaboration on starting and managing the micro frontend host page and its reposotory.
+-We developed a quality, responsive UI for product filtering and browsing.
+
+## What to improve
+- We faced some external communication issues, because we started in a repository, but midway we discover there was a group working in the same zone and in something similar we were, which caused some frustration  and confusion on the members.
+
+## Others
+- We are preparing for the next phase, where we expect to develop further the catalog page and also work on the responsiveness of the elements like the header.
+
+
