@@ -43,7 +43,24 @@ What Went Wrong:
 
 - Dependency: Our work were sometimes conditioned by the other groups progress.
 
-## Future Work
+## Sprint 3
 
-- Improve the overall quality.
-- Better integration.
+This sprint focused on enhancing the robustness of our testing infrastructure and improving the user interface experience.
+
+#### Sprint Overview
+In this sprint, our team addressed the following key areas:
+
+- **Testing Reliability:** We refactored the review moderation page to ensure it is testable regardless of the external group's availability. This independence ensures reliable and consistent testing cycles.
+- **UI Enhancements:** We improved the design and styling of the Alert UI to create a more polished and user-friendly experience.
+
+[572](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/issues/572) - Ensure reliable testing independence for review moderation
+
+[566](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/issues/566) - Improve Alert UI styling
+
+#### Retrospective
+
+**What Went Well:**
+- **Testing Independence:** We successfully mitigated the "dependency" issue identified in the previous sprint by decoupling our tests from the live external API.
+- **UI Polish:** The visual improvements to the Alert system have made the application feedback clearer and more aesthetic.
+
+**What Went Wrong:**
