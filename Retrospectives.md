@@ -508,6 +508,25 @@ What Went Wrong:
 
 # Sprint #3
 
+**T1.2.**
+* **What went well**
+
+  - Implemented and validated a test pipeline for landing page sections, strengthening quality assurance and deployment confidence.
+
+  - All planned sprint items were completed and accepted, including several high- and critical-priority tasks.
+
+  - Successfully redirected the micro-frontend home page (Landing Page 2) to the primary landing page, reducing duplication and improving user flow.
+
+  - Updated micro-frontend components to use the same navbar as the landing page, resulting in a more consistent user experience.
+
+* **What needs to be improved**
+
+  - Cross-team and cross-component changes (especially micro-frontends) still require clearer ownership and coordination to reduce friction.
+
+  - Test pipeline work could be started earlier in the sprint to catch integration issues sooner.
+
+  - Asset dependencies (e.g., logos) should be finalized earlier to avoid potential blockers for implementation tasks.
+
 **T7.3**
 
 This sprint focused on enhancing the robustness of our testing infrastructure and improving the user interface experience.
