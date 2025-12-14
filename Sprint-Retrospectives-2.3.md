@@ -39,7 +39,6 @@
 
 * Once again improved intrateam communication, especially with respect to the product owner;
 * Successfully implemented the Pub/Sub integration (we believe);
-* Integration with the product page was also done without major issues;
 * Communication with teams within the TP class even though we had no TP classes due to the holidays;
 
 ## What to Improve (and `Verifiable action points` for a fictional Sprint 4)
