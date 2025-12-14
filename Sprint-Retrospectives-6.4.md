@@ -172,3 +172,109 @@ The team successfully delivered key features, mainly infrastructure improvements
 However, the sprint revealed significant process issues: frequent merge conflicts and difficulty in integrating with other teams. The major restructuring mid-sprint added unnecessary complexity.
 
 The solution is to follow the correct practices starting Sprint 3 to prevent these issues from recurring.
+
+# Sprint 3 Retrospective
+
+**Sprint Duration:** 01/12/2025 – 12/12/2025 (12 days)  
+**Team:** Group 64 (Bernardo Costa, Diana Nunes, Sofia Gonçalves, Teresa Mascarenhas, Tiago Ferreira)
+
+---
+
+## Sprint Goals & Outcomes
+
+**Planned PBIs:**
+- Access Product Page from Wishlist (#316)
+- Correct Dark/Light Theme Switching in Wishlist (#599)
+- Integrate Add To Wishlist Button in Product Page (#467)
+- Integrate Remove From Wishlist Button In Product Page (#468)
+- Correct API Connection with JumpSeller - Product listing in Wishlist (#600)
+
+**Status:** Completed with successful inter-team integration
+
+**Key Deliverables:**
+- **Testing Infrastructure**: Cypress E2E tests, comprehensive Jest unit/integration tests for both repositories
+- **CI/CD Pipeline**: Automated testing, linting, security scanning, and deployment workflows
+- **Pub/Sub MCP Integration**: Worker service for async wishlist requests from other MCP components
+- **Database Migrations**: Automated migration system with tracking for Product Report
+- **UI/UX Improvements**: Light/dark mode support, category badges, improved wishlist card styling
+- **Successful Integration**: Connected wishlist and product page features with other teams' work
+
+---
+
+## What Went Well 
+
+1. **Quality Assurance**
+   - Implemented comprehensive test coverage (E2E, unit, integration)
+   - Automated CI pipeline catching issues before deployment
+   - Migration tracking prevents database inconsistencies
+
+2. **Inter-Team Collaboration**
+   - Successfully integrated wishlist buttons into product pages (#467, #468)
+   - Pub/Sub MCP worker enabling async communication between microservices
+   - Mid-sprint checkpoint (VAP from Sprint 2) helped resolve blockers early
+   - Product page navigation from wishlist working seamlessly (#316)
+
+3. **Infrastructure Maturity**
+   - Full CI/CD pipeline operational for both repositories
+   - Automated security scanning (npm audit, Snyk)
+   - Deployment workflow streamlined with Terraform
+
+4. **Bug Fixes and Polish**
+   - Resolved dark/light theme switching issues (#599)
+   - Fixed JumpSeller API connection for product listing (#600)
+   - Improved CORS handling and endpoint stability
+
+---
+
+## What Didn't Go Well
+
+1. **CI Pipeline Reliability**
+   - GitHub billing/spending limits caused intermittent job failures unrelated to code quality
+   - Pipeline may not always run as expected due to external constraints
+---
+
+## Lessons Learned
+
+1. **Testing Pays Off**
+   - Early test implementation caught edge cases (duplicate entries, parameter validation, error handling)
+   - Automated testing increases confidence in deployments
+
+2. **Async Communication Works**
+   - Pub/Sub pattern enables loose coupling between services
+   - Retry logic and error handling critical for distributed systems
+
+3. **Integration Testing Critical**
+   - UI integration issues (themes, navigation) only surfaced late in sprint
+   - Earlier integration testing with dependent teams would catch issues sooner
+
+4. **Migration Tracking Essential**
+   - `schema_migrations` table prevents duplicate migrations
+   - Automated migration application reduces deployment errors
+
+---
+
+## Verifiable Action Points (VAPs)
+
+### 1. CI Pipeline Optimization and Monitoring
+**Problem Addressed:** CI pipeline reliability issues due to GitHub billing/spending limits  
+**Action:** 
+- Implement caching for dependencies (npm, Docker layers)
+- Add conditional pipeline runs (skip on documentation-only changes)
+- Monitor CI usage weekly and optimize resource-intensive jobs
+**Owner:** Bernardo Costa  
+**Timeline:** Implementation in first week of Sprint 4, ongoing monitoring  
+**Verification Criteria:**
+- Pipeline run time reduced by 20%
+- Document workarounds for billing-related failures
+
+---
+
+## Overall Retrospective Summary
+
+Sprint 3 marked a significant maturity milestone with comprehensive testing infrastructure, fully automated CI/CD pipelines, and successful microservice integration via Pub/Sub MCP. The team completed all planned PBIs including critical integrations with other teams' product page features.
+
+The VAPs from Sprint 2 (Git workflow, mid-sprint checkpoints) successfully addressed previous coordination issues, evidenced by smoother integration and successful delivery of inter-dependent features (#467, #468, #316).
+
+The foundation built in Sprint 3—automated testing, CI/CD, and microservice communication positions the team well for sustained delivery velocity in subsequent sprints.
+
+---
