@@ -6,21 +6,23 @@ In this page, we will reflect on the team's work during each sprint, documenting
 
 ### What Went Well
 
-**Frontend**: The frontend was successfully integrated into the host page. All identified bugs were detected and fixed.
-**Pub/Sub connection**: The Pub/Sub mechanism for required updates was implemented. Although some microservices did not publish updated data or follow the standard procedure, we were able to proceed using mocks within our microservice.
-**Micro service integration**: Our microservice was well integrated into the product and functioned as expected.
+- **Frontend**: The frontend was successfully integrated into the host page. All identified bugs were detected and fixed.
+
+- **Pub/Sub connection**: The Pub/Sub mechanism for required updates was implemented. Although some microservices did not publish updated data or follow the standard procedure, we were able to proceed using mocks within our microservice.
+
+- **Micro service integration**: Our microservice was well integrated into the product and functioned as expected.
 
 ### What Went Wrong
 
-**Pub/Sub integration**: Although this was outside our direct responsibility, some microservices did not integrate properly with Pub/Sub. As a result, our Pub/Sub pipeline is not fully functional and does not support all required updates. Additionally, instead of immediately relying on mocks, we waited for those services, which led to an accumulation of tasks toward the end of the sprint.
+- **Pub/Sub integration**: Although this was outside our direct responsibility, some microservices did not integrate properly with Pub/Sub. As a result, our Pub/Sub pipeline is not fully functional and does not support all required updates. Additionally, instead of immediately relying on mocks, we waited for those services, which led to an accumulation of tasks toward the end of the sprint.
 
-**Bugs**: In Jumpseller, wishlist data is not available, and the corresponding microservice only publishes notifications rather than wishlist events. As a result, the Surprise model will rely solely on orders and reviews to generate product recommendations for users.(Checked on 14/12 at 16:00)
+- **Bugs**: In Jumpseller, wishlist data is not available, and the corresponding microservice only publishes notifications rather than wishlist events. As a result, the Surprise model will rely solely on orders and reviews to generate product recommendations for users.(Checked on 14/12 at 16:00)
 
 ### What is Still a Problem
 
-**Pub/Sub** This component is still experiencing issues, as some updated data is not being received. The mock data and mock protobuf definitions will likely need to be updated.
+- **Pub/Sub** This component is still experiencing issues, as some updated data is not being received. The mock data and mock protobuf definitions will likely need to be updated.
 
-**Missing data**: in Jumpseller, there is no whishlist data and this micro service is not publishing the wishlist (only notifications). Therefore, Surprise model will only use orders and reviews to generate recommended products for users. (checked 14/12 at 16 p.m.)
+- **Missing data**: in Jumpseller, there is no whishlist data and this micro service is not publishing the wishlist (only notifications). Therefore, Surprise model will only use orders and reviews to generate recommended products for users. (checked 14/12 at 16 p.m.)
 
 ### Strategy for Improvement
 
