@@ -572,6 +572,38 @@ What Went Wrong:
 
   - Asset dependencies (e.g., logos) should be finalized earlier to avoid potential blockers for implementation tasks.
 
+**T3.3**
+
+* **What Went Well**
+  - **Frontend**: The frontend was successfully integrated into the host page. All identified bugs were detected and fixed.
+  - **Pub/Sub connection**: The Pub/Sub mechanism for required updates was implemented. Although some microservices did not publish updated data or follow the standard procedure, we were able to proceed using mocks within our microservice.
+  - **Micro service integration**: Our microservice was well integrated into the product and functioned as expected.
+
+* **What Went Wrong**
+  - **Pub/Sub integration**: Although this was outside our direct responsibility, some microservices did not integrate properly with Pub/Sub. As a result, our Pub/Sub pipeline is not fully functional and does not support all required updates. Additionally, instead of immediately relying on mocks, we waited for those services, which led to an accumulation of tasks toward the end of the sprint.
+  - **Bugs**: In Jumpseller, wishlist data is not available, and the corresponding microservice only publishes notifications rather than wishlist events. As a result, the Surprise model will rely solely on orders and reviews to generate product recommendations for users.(Checked on 14/12 at 16:00)
+
+* **What is Still a Problem**
+  - **Pub/Sub** This component is still experiencing issues, as some updated data is not being received. The mock data and mock protobuf definitions will likely need to be updated.
+  - **Missing data**: in Jumpseller, there is no whishlist data and this micro service is not publishing the wishlist (only notifications). Therefore, Surprise model will only use orders and reviews to generate recommended products for users. (checked 14/12 at 16 p.m.)
+
+* **Strategy for Improvement**
+  If this were not the final sprint, the following strategies would be applied:
+  - Perform daily checks on the Pub/Sub integration of all microservices that publish the data we depend on.
+  - If integration issues are detected, promptly contact the responsible teams and assist them in following the standard procedure (e.g., proper use of protobuf).
+  - If a microservice is still not integrated 3–5 days before the end of the sprint, immediately implement a mock to avoid delays.
+  - Every 2–3 days, verify whether the orders, reviews, and wishlists microservices have changed the populated data structure.
+  - Maintain regular communication: contact the dependent microservices (especially the three required for model generation) at least once per week to stay informed about their progress, since our work depends on them.
+
+* **Project Board**
+  - **Beginning of Sprint**
+  <img width="1200" height="600" alt="image" src="https://github.com/user-attachments/assets/a5ad721e-b990-4c1a-afa5-be256441a006" />
+
+  - **End of Sprint:** during the sprint, we had to refine the board, adding new feature issues ([#606](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/issues/606), [#612](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/issues/612), [#615](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/issues/615), [#630](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/issues/630), [#631](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/issues/631), [#632](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/issues/632), [#633](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/issues/633), [#634](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/issues/634) and [#638](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/issues/638)), new task issues ([#609](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/issues/601), [#610](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/issues/610) and [#611](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/issues/611)), and new bug issues ([#607](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/issues/607), [#616](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/issues/616), [#618](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/issues/618), [#646](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/issues/646) and [#656](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/issues/658)).
+  <img width="1200" height="500" alt="image" src="https://github.com/user-attachments/assets/c557e373-6aa1-44b3-8799-54d4058e4ff1" />
+  <img width="1200" height="500" alt="image" src="https://github.com/user-attachments/assets/09acae70-583c-47f9-9b5f-49194adbc378" />
+  <img width="1200" height="500" alt="image" src="https://github.com/user-attachments/assets/ab4d8c6f-7496-416b-acc9-2d899195e6cf" />
+
 **T3.4**
 
 **What went well?**
