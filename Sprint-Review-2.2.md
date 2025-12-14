@@ -19,6 +19,6 @@ However, this sprint was not without challenges. Progress was slowed by external
 
 Sprint 3 was highly productive on the feature development front. We successfully delivered comprehensive test coverage improvements, implemented a dark/light mode feature, and made the reviews' average indicator work. The História field now correctly fetches its content from the Jumpseller, and a fallback mockup was created for products not found, improving user experience.
 
-The split-screen UI development progressed well, and most significantly, various microservices from other teams were integrated like wishlist, product reporting, bundle recommendations and user authentication. These integrations substantially expand the product page's functionality.
+The split-screen UI development progressed well, and most significantly, various microservices from other teams were integrated like wishlist, product reporting, bundle recommendations, user authentication, chat with vendor, product certification and product customization. These integrations substantially expand the product page's functionality.
 
 However, the sprint revealed timing challenges in the integration process. Microservices integrations were requested to us later than optimal, which compressed the testing window and limited the team's ability to comprehensively identify and address integration issues, creating some frustration.
