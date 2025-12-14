@@ -14,18 +14,6 @@
  - Re-define roles in our group to deal with the loss of a Product Owner.
 
 
-## Project Board
-
-### Beginning of the sprint
-
-<img alt="image" src="https://github.com/user-attachments/assets/21e188c1-510c-4536-b5f1-48badcd42f44" />
-
-### End of the sprint
-
-<img alt="image" src="https://github.com/user-attachments/assets/e0523e91-2607-4e2a-ba6b-298d052d5c27" />
-
-Due to the absence of a Product Owner at the start, the board was not fully prepared for the sprint, and throughout the sprint it underwent significant changes.
-
 ## Sprint 2 Retrospective
 
 ### What went well:
@@ -38,15 +26,10 @@ Due to the absence of a Product Owner at the start, the board was not fully prep
 
 - Sorting Products and Navigating to the Vendor Profile Page faced delays. The main issue was that authentication was not ready at the time, which caused these features to lag behind the schedule. As a result, the vendor-related parts of the site could not be fully implemented during this sprint.
 
-## Project Board
+## Sprint 3 Retrospective
 
-### Beginning of the sprint
+### What went well:
 
-<img width="896" height="606" alt="image" src="https://github.com/user-attachments/assets/d1bd5121-3d11-4473-92d6-0145620b8984" />
-
-### End of the sprint
-
-<img width="886" height="510" alt="image" src="https://github.com/user-attachments/assets/ecac1ee0-9e4d-4e8b-8ac5-f7d94a4ff855" />
-
+### What went wrong:
 
 
