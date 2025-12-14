@@ -6,11 +6,31 @@ In this page, we will reflect on the team's work during each sprint, documenting
 
 ### What Went Well
 
+**Frontend**: The frontend was successfully integrated into the host page. All identified bugs were detected and fixed.
+**Pub/Sub connection**: The Pub/Sub mechanism for required updates was implemented. Although some microservices did not publish updated data or follow the standard procedure, we were able to proceed using mocks within our microservice.
+**Micro service integration**: Our microservice was well integrated into the product and functioned as expected.
+
 ### What Went Wrong
+
+**Pub/Sub integration**: Although this was outside our direct responsibility, some microservices did not integrate properly with Pub/Sub. As a result, our Pub/Sub pipeline is not fully functional and does not support all required updates. Additionally, instead of immediately relying on mocks, we waited for those services, which led to an accumulation of tasks toward the end of the sprint.
+
+**Bugs**: In Jumpseller, wishlist data is not available, and the corresponding microservice only publishes notifications rather than wishlist events. As a result, the Surprise model will rely solely on orders and reviews to generate product recommendations for users.(Checked on 14/12 at 16:00)
 
 ### What is Still a Problem
 
+**Pub/Sub** This component is still experiencing issues, as some updated data is not being received. The mock data and mock protobuf definitions will likely need to be updated.
+
+**Missing data**: in Jumpseller, there is no whishlist data and this micro service is not publishing the wishlist (only notifications). Therefore, Surprise model will only use orders and reviews to generate recommended products for users. (checked 14/12 at 16 p.m.)
+
 ### Strategy for Improvement
+
+If this were not the final sprint, the following strategies would be applied:
+
+- Perform daily checks on the Pub/Sub integration of all microservices that publish the data we depend on.
+- If integration issues are detected, promptly contact the responsible teams and assist them in following the standard procedure (e.g., proper use of protobuf).
+- If a microservice is still not integrated 3–5 days before the end of the sprint, immediately implement a mock to avoid delays.
+- Every 2–3 days, verify whether the orders, reviews, and wishlists microservices have changed the populated data structure.
+- Maintain regular communication: contact the dependent microservices (especially the three required for model generation) at least once per week to stay informed about their progress, since our work depends on them.
 
 ### Project Board
 
