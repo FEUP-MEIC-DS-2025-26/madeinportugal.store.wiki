@@ -138,7 +138,7 @@ The board was refined during the sprint, which resulted in an increased number o
 
 **T5.4**
 
-** Planned PBIs **
+**Planned PBIs**
 - Delivery options integration  
 - Pickup point selection logic  
 - Shipping address management improvements  
@@ -149,32 +149,32 @@ Core features were fully implemented and tested locally, but deployment to share
 
 ---
 
-** What Went Well **
+**What Went Well**
 
-** 1. Strong Development Pace **
+**1. Strong Development Pace**
 The team implemented and validated assigned features quickly. Local development went smoothly thanks to prior groundwork and clear internal division of tasks.
 
-** 2. High Code Quality **
+**2. High Code Quality**
 - Stable local builds  
 - Good testing discipline before handoff  
 
-** 3. Good Internal Communication **
+**3. Good Internal Communication**
 Team communication during development was effective, with rapid alignment on technical decisions and quick resolution of internal blockers.
 
-** 4. Smooth Feature Integration (Locally) **
+**4. Smooth Feature Integration (Locally)**
 Delivery methods, pickup point logic, and address management were integrated cleanly in the local environment, with minimal merge conflicts.
 
 ---
 
-** What Didn’t Go Well **
+**What Didn’t Go Well**
 
-** 1. Deployment Bottlenecks **
+**1. Deployment Bottlenecks**
 Although development was completed quickly, the team was **unable to properly deploy** due to:
 - unclear ownership of the deployment pipeline  
 - limited access to required environments  
 - dependency on other teams to trigger or review deployment steps  
 
-** 2. Cross-Team Communication Gaps **
+**2. Cross-Team Communication Gaps**
 Coordination with other teams (responsible for infra, API, or deployment review) was slow, resulting in:
 - waiting times for responses  
 - uncertainty about who was responsible for what  
@@ -182,28 +182,28 @@ Coordination with other teams (responsible for infra, API, or deployment review)
 
 ---
 
-** What Is Still a Problem **
+**What Is Still a Problem**
 
-** 1. Unclear Deployment Responsibilities **
+**1. Unclear Deployment Responsibilities**
 It is still not fully defined who triggers deployments, who approves them, and how teams should coordinate them.
 
-** 2. Staging Environment Synchronization **
+**2. Staging Environment Synchronization**
 Staging is not consistently aligned with the state of development, causing uncertainty about when features can be tested collaboratively.
 
-** 4. Limited Feature Depth **
+**4. Limited Feature Depth**
 Although the work delivered this sprint is **high quality and stable**, some features could have been expanded further in depth and completeness.  
 With smoother cross-team coordination, we would have had the opportunity to refine and enhance these features beyond their initial functional scope.
 
 ---
 
-** Lessons Learned **
+**Lessons Learned**
 
-** Early Coordination Is Critical **
+**Early Coordination Is Critical**
 Even if development goes smoothly, late-stage blockers can prevent delivery. Dependencies and contact points must be identified earlier in the sprint.
 
 ---
 
-** Overall Summary **
+**Overall Summary**
 This sprint demonstrated excellent delivery capability from the team, with rapid and high-quality development of planned features.  
 However, deployment readiness was significantly impacted by communication gaps and unclear responsibilities across teams, which also limited our ability to deepen certain features.
 
