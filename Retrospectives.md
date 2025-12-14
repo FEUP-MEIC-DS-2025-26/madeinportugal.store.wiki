@@ -397,33 +397,33 @@ The team proactively identified and engaged the process-owning team earlier, all
 
 **2. Sustained Development Quality**
     
-    Code quality remained high, with stable builds and good local testing practices maintained throughout the sprint.
+Code quality remained high, with stable builds and good local testing practices maintained throughout the sprint.
 
 **3. Delivery Readiness (Code Perspective)**
     
-    The team successfully developed code that was ready for deployment, confirming the strong internal development capacity.
+The team successfully developed code that was ready for deployment, confirming the strong internal development capacity.
 
 
 **What Didn’t Go Well**
 
 **1. Deployment Blocked by GitHub Credit Limit**
     
-    The final deployment to production was prevented because the GitHub account **ran out of minutes/credits** for the GitHub Actions runners.
+The final deployment to production was prevented because the GitHub account **ran out of minutes/credits** for the GitHub Actions runners.
 
 **2. Limited Feature Depth and Scope**
     
-    The intense focus on resolving deployment issues (both process and infrastructure) consumed time that should have been dedicated to feature refinement, resulting in delivered features that, while functional, lack greater depth.
+The intense focus on resolving deployment issues (both process and infrastructure) consumed time that should have been dedicated to feature refinement, resulting in delivered features that, while functional, lack greater depth.
 
 
 **What Is Still a Problem**
 
 **1. Feature Refinement Priority**
     
-    The need to deepen and refine the delivered functionalities remains critical. The focus needs to shift from "just delivering" to "delivering completely."
+The need to deepen and refine the delivered functionalities remains critical. The focus needs to shift from "just delivering" to "delivering completely."
 
 **2. Technical Debt Management**
     
-    An explicit plan is needed to address the technical debt created this sprint, ensuring it does not become a future roadblock.
+An explicit plan is needed to address the technical debt created this sprint, ensuring it does not become a future roadblock.
 
 
 **Lessons Learned**
