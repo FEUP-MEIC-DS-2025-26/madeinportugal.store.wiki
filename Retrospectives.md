@@ -393,7 +393,7 @@ Core features were fully implemented and tested. The team successfully overcame 
 
 **1. Improved Deployment Coordination (Process)**
     
-    The team proactively identified and engaged the process-owning team earlier, allowing code integration into the pipeline to proceed more clearly and with monitoring access.
+The team proactively identified and engaged the process-owning team earlier, allowing code integration into the pipeline to proceed more clearly and with monitoring access.
 
 **2. Sustained Development Quality**
     
