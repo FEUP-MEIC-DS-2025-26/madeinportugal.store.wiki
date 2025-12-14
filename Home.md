@@ -44,7 +44,6 @@ Here is a list of initial ideas being prototyped (to explore and validate the te
   * [T5.3: E‐Commerce Core Features](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5BT5.3-Prototype%5D-Shopping-Cart-Features)
   * [T4.4: Product Categories](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5B4.4-Prototype%5D-Product-Categories)
   * [T4.4: Comment and Rating Analysis](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5B4.4%5D-Comment-and-Rating-Analysis)
-  * [T3.3: Leaderboards, Loyalty System and Product Reviews](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/[3.3]-Product-Leaderboard,-Awards-and-Loyalty)
 * Backoffice (web apps and tools)
   * Inventory Manager
   * Moderator (APO - [@nottPdj](https://github.com/nottPdj))
@@ -66,6 +65,7 @@ Here is a list of initial ideas being prototyped (to explore and validate the te
     * [T5.2: Product Listing Page](https://github.com/FEUP-MEIC-DS-2025-26/-prototype-ProductListingPage-5.2)
     * [T3.1: Recommendation System](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5B3.1%5D-Recommendation-System)
     * [T7.2: Image Search Service](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5B7.2%5D-Image-Search-Service)
+    * [T3.3: Leaderboards, Loyalty System and Product Reviews](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/[3.3]-Product-Leaderboard,-Awards-and-Loyalty)
   * Customer Engagement (APO - [@jgmesquita](https://github.com/jgmesquita))
     * [T5.1: Private messages](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5B5.1-Prototype%5D-Private-Messages)
     * [T6.1: Push Notifications System](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/wiki/%5B6.1-Prototype%5D-Push-Notifications-System)
