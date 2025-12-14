@@ -135,6 +135,7 @@ The board was refined during the sprint, which resulted in an increased number o
 
 <img  alt="backlog beg" src="https://github.com/user-attachments/assets/9fd98f83-90a8-4d33-ab45-c270bdec32ad" /> 
 
+---
 
 **T5.4**
 
