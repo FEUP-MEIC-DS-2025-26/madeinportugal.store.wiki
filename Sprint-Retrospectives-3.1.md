@@ -2,6 +2,58 @@
 
 In this page, we will reflect on the team's work during each sprint, documenting what went well, what went wrong, what is still a problem, and a strategy for improvement after each iteration.
 
+## Sprint 3
+
+### What Went Well
+
+### What Went Wrong
+
+### What is Still a Problem
+
+### Strategy for Improvement
+
+### Project Board
+
+#### Beginning of Sprint
+
+<img width="1200" height="600" alt="image" src="https://github.com/user-attachments/assets/a5ad721e-b990-4c1a-afa5-be256441a006" />
+
+#### End of Sprint
+
+During the sprint, we had to refine the board, adding new feature issues ([#606](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/issues/606), [#612](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/issues/612), [#615](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/issues/615), [#630](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/issues/630), [#631](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/issues/631), [#632](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/issues/632), [#633](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/issues/633), [#634](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/issues/634) and [#638](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/issues/638)), new task issues ([#609](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/issues/601), [#610](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/issues/610) and [#611](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/issues/611)), and new bug issues ([#607](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/issues/607), [#616](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/issues/616), [#618](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/issues/618), [#646](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/issues/646) and [#656](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/issues/658)).
+
+<img width="1400" height="600" alt="image" src="https://github.com/user-attachments/assets/c557e373-6aa1-44b3-8799-54d4058e4ff1" />
+
+## Sprint 2
+
+### What Went Well
+- **Jumpseller connection**: the API was successfully implemented, with some alterations, due to third alterations.
+- **Surprise ML Models**: all the models implemented with no difficulties.
+- **Pub/Sub connection**: the connection was easily done. Already connected to the reviews, only missing the orders (waiting for others to create the topic).
+- **Frontend**: recommendations section created in the landing page. A carousel that leads to the recommendations page when clicking "See more".
+
+### What Went Wrong
+Since the group that was dealing with the most bought products implemented their part to the landing page, it would be redundant if we also add the most popular products at the landing page. Therefore, when no enough data for recommended products' generation, it will appear this message:
+
+<img width="1920" height="200" alt="image" src="https://github.com/user-attachments/assets/2c622a94-bee2-4894-bd03-4540ba37c811" />
+
+### What is Still a Problem
+
+In our perception, this sprint went flawlessly, implementing all the issues for this stage.
+
+### Strategy for Improvement
+
+The strategy will be to maintain our rhythm and communication, stating all the alterations and communicating with the other groups.
+
+### Project Board
+
+#### End of Sprint
+
+This sprint we were able to sucessfully complete all the issues we proposed to at the initial sprint planning.
+
+<img width="1200" height="600" alt="image" src="https://github.com/user-attachments/assets/99737768-55a9-44d7-a144-13c38b3514bc" />
+
+
 ## Sprint 1
 
 ### What Went Well
@@ -36,32 +88,3 @@ In this page, we will reflect on the team's work during each sprint, documenting
 During the sprint, we had to refine the board and remove the issue [#323](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/issues/323), since we were dependent on the work of another team in order to finalize it. Besides [#323](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/issues/323), which we are waiting for the other team input, we were able to finish all the planned issues.
 
 <img width="1200" height="600" alt="image" src="https://github.com/user-attachments/assets/cc5d855c-d188-4d67-98be-aaf144e6adfc" />
-
-## Sprint 2
-
-### What Went Well
-- **Jumpseller connection**: the API was successfully implemented, with some alterations, due to third alterations.
-- **Surprise ML Models**: all the models implemented with no difficulties.
-- **Pub/Sub connection**: the connection was easily done. Already connected to the reviews, only missing the orders (waiting for others to create the topic).
-- **Frontend**: recommendations section created in the landing page. A carousel that leads to the recommendations page when clicking "See more".
-
-### What Went Wrong
-Since the group that was dealing with the most bought products implemented their part to the landing page, it would be redundant if we also add the most popular products at the landing page. Therefore, when no enough data for recommended products' generation, it will appear this message:
-
-<img width="1920" height="200" alt="image" src="https://github.com/user-attachments/assets/2c622a94-bee2-4894-bd03-4540ba37c811" />
-
-### What is Still a Problem
-
-In our perception, this sprint went flawlessly, implementing all the issues for this stage.
-
-### Strategy for Improvement
-
-The strategy will be to maintain our rhythm and communication, stating all the alterations and communicating with the other groups.
-
-### Project Board
-
-#### End of Sprint
-
-This sprint we were able to sucessfully complete all the issues we proposed to at the initial sprint planning.
-
-<img width="1200" height="600" alt="image" src="https://github.com/user-attachments/assets/99737768-55a9-44d7-a144-13c38b3514bc" />
