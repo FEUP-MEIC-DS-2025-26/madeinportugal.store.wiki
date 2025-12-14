@@ -23,6 +23,10 @@ In this page, we will reflect on the team's work during each sprint, documenting
 During the sprint, we had to refine the board, adding new feature issues ([#606](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/issues/606), [#612](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/issues/612), [#615](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/issues/615), [#630](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/issues/630), [#631](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/issues/631), [#632](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/issues/632), [#633](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/issues/633), [#634](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/issues/634) and [#638](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/issues/638)), new task issues ([#609](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/issues/601), [#610](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/issues/610) and [#611](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/issues/611)), and new bug issues ([#607](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/issues/607), [#616](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/issues/616), [#618](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/issues/618), [#646](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/issues/646) and [#656](https://github.com/FEUP-MEIC-DS-2025-26/madeinportugal.store/issues/658)).
 
 <img width="1400" height="600" alt="image" src="https://github.com/user-attachments/assets/c557e373-6aa1-44b3-8799-54d4058e4ff1" />
+<img width="1400" height="600" alt="image" src="https://github.com/user-attachments/assets/09acae70-583c-47f9-9b5f-49194adbc378" />
+<img width="1400" height="600" alt="image" src="https://github.com/user-attachments/assets/ab4d8c6f-7496-416b-acc9-2d899195e6cf" />
+
+
 
 ## Sprint 2
 
