@@ -29,4 +29,12 @@ We successfully reviewed the [Infrastructure Wiki](https://github.com/FEUP-MEIC-
 - We encountered technical setbacks beyond our control, including a GitHub Actions outage and unexpected modifications by others to the dummy products in the Jumpseller database.
 - We are preparing for the next phase, where we expect to perform further integrations with additional microservices of other teams.
 
+# Sprint 3
 
+## What Went Well
+
+In this sprint we added more test coverage, implemented dark/light mode, and got the reviews' average indicator operational. The História field now fetches its content correctly, and we created a fallback mockup for the page for products not found. The split-screen UI was developed, and we successfully integrated various microservices from other teams like the wishlist, product reporting, bundle recommendations and user authentication.
+
+## What to Improve
+
+The timing of microservices integrations could have been more strategic. Integrations came later in the sprint than ideal, compressing the testing window and limiting our ability to identify integration issues comprehensively, leading to some frustration.
