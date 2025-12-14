@@ -572,6 +572,37 @@ What Went Wrong:
 
   - Asset dependencies (e.g., logos) should be finalized earlier to avoid potential blockers for implementation tasks.
 
+**T3.4**
+
+**What went well?**
+- The team responded effectively to the challenges, particularly in integrating with other teams’ services and managing the overall MIPS infrastructure. This is especially noteworthy given that some teams only replied to our messages near the end of the sprint; despite this, our team adapted quickly and successfully completed the integration.
+- The team maintained effective communication with other teams to support the integration of our service with the external services it depends on, even in situations where collaboration from other teams was limited by their lack of communication.
+
+
+**What should we do differently?**
+- Using alternative communication channels for teams that are not responding to our messages would help make the integration process smoother.
+
+**What still puzzles me?**
+- The problems are the same as in the last two sprints: 
+   - Some teams are still not communicating effectively, which makes the development and integration process more difficult and less efficient. Although communication improved during this sprint, it is still not at the level required for smooth collaboration.
+   - The overall organization of the project across all teams has been challenging, with difficulties in aligning technology choices and ensuring smooth integration.
+
+**Project Board**
+
+**Beginning of the sprint**
+
+Due to technical limitations, it was not possible to capture a screenshot at the start of the sprint. The image below reflects how the board would have looked at that time, although some user stories already appear as closed.
+
+<img  alt="sprint3_board" src="https://github.com/user-attachments/assets/bd94eb4f-4702-48e1-88f4-362b0cbb499e" />
+
+
+**End of the sprint**
+
+Unfortunately, one user story could not be completed because the team responsible for integrating with our service was unable to do so.
+
+<img  alt="sprint3_board_final" src="https://github.com/user-attachments/assets/50a1511d-94f3-469c-80af-033d55cbddac" />
+
+
 **T7.3**
 
 This sprint focused on enhancing the robustness of our testing infrastructure and improving the user interface experience.
