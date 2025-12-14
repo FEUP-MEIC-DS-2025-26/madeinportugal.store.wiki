@@ -658,3 +658,14 @@ In this sprint, our team addressed the following key areas:
 
 **What Went Wrong:**
 - Lack of communication
+
+
+**T2.2**
+
+**What Went Well**
+
+- In this sprint we added more test coverage, implemented dark/light mode, and got the reviews' average indicator operational. The História field now fetches its content correctly, and we created a fallback mockup for the page for products not found. The split-screen UI was developed, and we successfully integrated various microservices from other teams like the wishlist, product reporting, bundle recommendations and user authentication.
+
+**What to Improve**
+
+- The timing of microservices integrations could have been more strategic. Integrations came later in the sprint than ideal, compressing the testing window and limiting our ability to identify integration issues comprehensively, leading to some frustration.
