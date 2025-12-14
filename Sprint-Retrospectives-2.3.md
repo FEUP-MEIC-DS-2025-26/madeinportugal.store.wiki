@@ -31,3 +31,17 @@
 > *Communication with the groups in the TP class was smooth due to the weekly lectures, but communication with the teams outside the TP can always be improved, namely with questions about integration of features. We must be less shy when in need of answering our own doubts.*
 * Workload distribution within the team can be better balanced;
 > *We will forcefully assign each team member at least one specific task on sprint planning to avoid idling as much as possible*
+
+
+# Sprint 3
+
+## What went well
+
+* Once again improved intrateam communication, especially with respect to the product owner;
+* Successfully implemented the Pub/Sub integration (we believe);
+* Integration with the product page was also done without major issues;
+* Communication with teams within the TP class even though we had no TP classes due to the holidays;
+
+## What to Improve (and `Verifiable action points` for a fictional Sprint 4)
+* Communication with other teams;
+> *While once again communication with teams within the TP class flowed smoothly, the communication with some teams outside the class hit a few roadblocks, mainly because we received no answers to our inquiries. In future we should try to badger the other teams a bit more.*
