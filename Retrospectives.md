@@ -663,7 +663,7 @@ In this sprint, our team addressed the following key areas:
 
 - **What Went Well**
 
-  - In this sprint we added more test coverage, implemented dark/light mode, and got the reviews' average indicator operational. The História field now fetches its content correctly, and we created a fallback mockup for the page for products not found. The split-screen UI was developed, and we successfully integrated various microservices from other teams like the wishlist, product reporting, bundle recommendations and user authentication.
+  - In this sprint we added more test coverage, implemented dark/light mode, and got the reviews' average indicator operational. The História field now fetches its content correctly, and we created a fallback mockup for the page for products not found. The split-screen UI was developed, and we successfully integrated various microservices from other teams like the wishlist, product reporting, bundle recommendations, user authentication, chat with vendor, product certification and product customization.
 
 - **What to Improve**
 
