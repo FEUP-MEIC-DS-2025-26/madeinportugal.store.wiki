@@ -148,7 +148,6 @@ The board was refined during the sprint, which resulted in an increased number o
 **Status:**  
 Core features were fully implemented and tested locally, but deployment to shared/staging environments was not completed.
 
----
 
 **What Went Well**
 
@@ -165,7 +164,6 @@ Team communication during development was effective, with rapid alignment on tec
 **4. Smooth Feature Integration (Locally)**
 Delivery methods, pickup point logic, and address management were integrated cleanly in the local environment, with minimal merge conflicts.
 
----
 
 **What Didn’t Go Well**
 
@@ -181,7 +179,6 @@ Coordination with other teams (responsible for infra, API, or deployment review)
 - uncertainty about who was responsible for what  
 - misalignment between development readiness and deployment scheduling  
 
----
 
 **What Is Still a Problem**
 
@@ -195,14 +192,12 @@ Staging is not consistently aligned with the state of development, causing uncer
 Although the work delivered this sprint is **high quality and stable**, some features could have been expanded further in depth and completeness.  
 With smoother cross-team coordination, we would have had the opportunity to refine and enhance these features beyond their initial functional scope.
 
----
 
 **Lessons Learned**
 
 **Early Coordination Is Critical**
 Even if development goes smoothly, late-stage blockers can prevent delivery. Dependencies and contact points must be identified earlier in the sprint.
 
----
 
 **Overall Summary**
 This sprint demonstrated excellent delivery capability from the team, with rapid and high-quality development of planned features.  
@@ -385,62 +380,64 @@ Inconsistent handling of the shared product catalog caused unexpected issues in 
 
 <img alt="board2" src="https://github.com/user-attachments/assets/eac2e4a4-d392-4d12-8e71-e3026b74fcc9" />
 
+---
 
 **T5.4**
 
-### Status:
+**Status:**
 
 Core features were fully implemented and tested. The team successfully overcame the process blockers from Sprint 1, but the **deployment to production was blocked** at the end of the cycle due to infrastructure/cost limits, and some delivered features still require refinement.
 
----
 
-### What Went Well
+**What Went Well**
 
-1.  **Improved Deployment Coordination (Process)**
+**1. Improved Deployment Coordination (Process)**
     
     The team proactively identified and engaged the process-owning team earlier, allowing code integration into the pipeline to proceed more clearly and with monitoring access.
-2.  **Sustained Development Quality**
+
+**2. Sustained Development Quality**
     
     Code quality remained high, with stable builds and good local testing practices maintained throughout the sprint.
-3.  **Delivery Readiness (Code Perspective)**
+
+**3. Delivery Readiness (Code Perspective)**
     
     The team successfully developed code that was ready for deployment, confirming the strong internal development capacity.
 
----
 
-### What Didn’t Go Well
+**What Didn’t Go Well**
 
-1.  **Deployment Blocked by GitHub Credit Limit**
+**1. Deployment Blocked by GitHub Credit Limit**
     
     The final deployment to production was prevented because the GitHub account **ran out of minutes/credits** for the GitHub Actions runners.
-2.  **Limited Feature Depth and Scope**
+
+**2. Limited Feature Depth and Scope**
     
     The intense focus on resolving deployment issues (both process and infrastructure) consumed time that should have been dedicated to feature refinement, resulting in delivered features that, while functional, lack greater depth.
 
----
 
-### What Is Still a Problem
+**What Is Still a Problem**
 
-1.  **Feature Refinement Priority**
+**1. Feature Refinement Priority**
     
     The need to deepen and refine the delivered functionalities remains critical. The focus needs to shift from "just delivering" to "delivering completely."
-2.  **Technical Debt Management**
+
+**2. Technical Debt Management**
     
     An explicit plan is needed to address the technical debt created this sprint, ensuring it does not become a future roadblock.
 
----
 
-### Lessons Learned
+**Lessons Learned**
 
 The team resolved the communication and process barriers from Sprint 1.
 
----
 
-### Overall Summary
+**Overall Summary**
 
 Sprint 2 demonstrated excellent progression, confirming the team's high development capability and the successful overcoming of the inter-team process challenges from the previous sprint. However, delivery was once again compromised by an external factor: the **GitHub credit limitation**.
 
 The focus for the next sprint must be: Direct development efforts toward deepening the features already delivered** and resolving the accumulated technical debt.
+
+--- 
 
 **T6.1.**
 
