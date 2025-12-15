@@ -11,9 +11,11 @@ Developed a quality, responsive UI for product filtering and browsing.
 
 # Sprint 3
 
-Of the issues / tickets / user stories we had selected for our team to work on this sprint, many were hijacked, ending up being pushed to the repos without any communication with our team.
+Of the issues / tickets / user stories that we were already working on, and had selected for our team to work on on the github board this sprint, many were hijacked, ending up being pushed to the repos without any communication with our team, or updating anything on the board.
 
 In light of this the team pivoted to working on more diverse, ad-hock issues that were found.
 
 - Placed effort in improving our capability to tests our code. Achieved around 70% code coverage. 
-- Introduced Alt text to product images, for improved accessibility.
+- Introduced Alt text to product images, for improved accessibility. (One of the original issues we had assigned to our team this sprint)
+- Implemented much needed branch protection for the MIPS frontend branch.
+
