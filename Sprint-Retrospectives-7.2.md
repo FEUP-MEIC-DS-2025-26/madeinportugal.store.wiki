@@ -34,3 +34,20 @@
 - Overlapping deliverables from other courses can still disrupt planning and focus.
 - Some areas of the system, particularly search relevance improvements, still require further refinement in future sprints.
 
+## Sprint 3 Retrospective
+
+### What Went Well
+- **All planned sprint goals were successfully achieved**, reflecting strong planning and realistic scope definition.
+- **Team communication was excellent throughout the sprint**, with frequent updates and quick alignment on decisions, preventing misunderstandings or duplicated work.
+- **System stability improved**, and the team responded effectively to temporary service disruptions (e.g., actions going down) by relying on **local deployments and comprehensive test suites**.
+- **Local testing and validation proved reliable**, allowing progress to continue uninterrupted even when external services were unavailable.
+- **Collaboration across the team was seamless**, with proactive support and shared responsibility for tasks, further reinforcing balanced workload distribution.
+
+### What Went Wrong
+- Some **external service dependencies experienced downtime**, which temporarily limited access to certain automated actions.
+- A small number of tasks required **minor adjustments** after integration testing, though these were resolved quickly without impacting sprint goals.
+
+### What Is Still a Problem
+- **Reliance on external services** remains a potential risk when they become unavailable, even though mitigation strategies are now in place.
+- There is still room to **further harden fallback mechanisms and monitoring**, ensuring even faster detection and recovery in future sprints.
+
