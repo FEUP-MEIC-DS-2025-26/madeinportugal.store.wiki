@@ -872,6 +872,35 @@ The team achieved technical stability in Cart Operations, successfully linking t
 
 --- 
 
+**T6.1**
+
+### 🔄 Sprint Retrospective
+
+### Objectives for the sprint
+- Change serialization logic from JSON to Protocol Buffers.
+- Update email functionality to support multiple senders.
+- Introduce formatted email strings for per-user personalization without separate sends.
+- Provide reusable templates for services integrating with email.
+- Add test coverage to the backend and actions to format/lint and security checks.
+#### What went well ?
+- The team was able to complete all the planned work for this latest sprint, with the exception of one item, that required billing information.
+- Organization within the team maintaned being organized and flowed naturally , taking advatange of alternate days meetings to keep all members up to date.
+- Testing, formatting/linting, and security checks improved overall confidence in merges.
+- Final product for both notifications and email microservice, is almost production ready , only with some final touches needed.
+#### What went wrong ?
+- Communication with other teams was not great , as this last sprint required a lot of effort for correcting merge conflicts with other teams' work and we kept not being able to determine which team’s interface would be used , so we had to resort to changing it directly from the MIPS Host Federation.
+- Late-breaking integration changes from other microservices slowed down possible improvements.
+- Not able to integrate our microservice with microservices from other teams.
+#### What work could be done in a future sprint ?
+- Improvement of the email templates, so predefined emails already have predifined fillable spots.
+- Usage of a real SMTP provider, using an official billing method that can be able to use.
+- Support custom pictures/icons per notification type.
+- Targeted newsletter notifications for specific customer segments.
+
+<img width="882" height="149" alt="image" src="https://github.com/user-attachments/assets/f5d2af61-4441-481a-900f-cca6050d762e" />
+
+---
+
 **T7.3**
 
 This sprint focused on enhancing the robustness of our testing infrastructure and improving the user interface experience.
