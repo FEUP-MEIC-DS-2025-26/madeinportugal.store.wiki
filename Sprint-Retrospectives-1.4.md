@@ -51,36 +51,36 @@ Test coverage improved across UI components and backend integrations.
 ### Teamwork:
 Communication was proactive, but task delegation was not as effective as last sprint.
 
-### Architecture
+### Architecture:
 Backend gateway needs integration.
 
 # Sprint 3
 
 ## What Went Well
 
-### Core Platform Integrations Completed
+### Core Platform Integrations Completed:
 Successfully integrated the service with the MIPS Gateway, aligning it with the platform’s core infrastructure and unblocking downstream dependencies.
 
-### Pub/Sub Integration Finalized
+### Pub/Sub Integration Finalized:
 Completed the Pub/Sub integration, enabling reliable asynchronous communication and validating architectural decisions from previous sprints.
 
-### Improved Microfrontend Interoperability
+### Improved Microfrontend Interoperability:
 Updated microfrontend integration links to use the official MIPS Frontend URLs, improving interoperability and reducing integration risk.
 
-### UI Consistency & Styling Improvements
+### UI Consistency & Styling Improvements:
 Fixed multiple CSS issues and visual inconsistencies, resulting in a more cohesive UI aligned with the platform’s design system.
 
-### Incremental Quality & Polish
+### Incremental Quality & Polish:
 Refined layouts and styling enhanced usability and overall user perception without compromising delivery goals.
 
-### Effective Cross-Team Collaboration
+### Effective Cross-Team Collaboration:
 Coordination with backend and frontend platform teams (Gateway, Pub/Sub, MIPS Frontend) was effective and enabled smooth completion of critical integrations.
 
-## What Needs Improvement**
+## What Needs Improvement
 
-### Earlier UI Validation
+### Earlier UI Validation:
 More frequent UI reviews and design checkpoints could help catch styling and layout issues earlier in the sprint.
 
-### Integration Dependency Planning
+### Integration Dependency Planning:
 Platform dependency timelines should be clarified earlier to reduce end-of-sprint pressure and last-minute coordination.
 
