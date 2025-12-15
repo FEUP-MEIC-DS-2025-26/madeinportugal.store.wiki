@@ -30,6 +30,11 @@
 
 ### What went well:
 
+- The team successfully implemented key usability features like enhanced product sorting and saved search presets, which improve the user experience.  
+- Product cards were updated with relevant information (seller name, region, rating) and a responsive design, making it easier for users to browse products.  
+
+
 ### What went wrong:
 
+- Communication with other teams was delayed, causing dependencies to be resolved later than expected.
 
