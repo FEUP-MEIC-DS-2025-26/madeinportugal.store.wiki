@@ -21,4 +21,5 @@ In light of this the team pivoted to working on more diverse, ad-hock issues tha
 - Placed effort in improving our capability to tests our code. Achieved around 70% code coverage. 
 - Introduced Alt text to product images, for improved accessibility. (One of the original issues we had assigned to our team this sprint)
 - Implemented much needed branch protection for the MIPS frontend branch.
+- Wrote and improved some wiki documentation on MIPS‐Frontend‐Host‐Module‐Federation
 
