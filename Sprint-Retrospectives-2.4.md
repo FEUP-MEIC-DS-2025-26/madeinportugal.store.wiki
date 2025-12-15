@@ -21,9 +21,8 @@ Nothing to add
 # Sprint 2
 
 ## What went well
--We joined a collaboration on starting and managing the micro frontend host page and its repository.
-
--We developed a quality, responsive UI for product filtering and browsing.
+- We joined a collaboration on starting and managing the micro frontend host page and its repository.
+- We developed a quality, responsive UI for product filtering and browsing.
 
 ## What to improve
 - We faced some external communication issues, because we started in a repository, but midway we discover there was a group working in the same zone and in something similar we were, which caused some frustration  and confusion on the members.
