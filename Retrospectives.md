@@ -955,3 +955,11 @@ In this sprint, our team addressed the following key areas:
 - **What to Improve**
 
   - The timing of microservices integrations could have been more strategic. Integrations came later in the sprint than ideal, compressing the testing window and limiting our ability to identify integration issues comprehensively, leading to some frustration.
+
+**T4.1**
+
+- **What Went Well**
+In Sprint 3 did we focus on to make our product, the Performance Table, more robust. The previously mentioned bug was fixed to start off which allowed us to concentrate on the CI/CD pipeline, converting to React and finally publishing our product to the frontend.madeinportugal.store. 
+
+- **What to improve**
+More different values could be integrated with other teams to ensure it reflects the page and the state of the website. In addition are there still functionalities that might be added such as following and implementing the rules of Authentication to ensure that users can explore our product safely. Also, the product should also include more styling and themes to ensure it inherits the same styling as the rest of the website. 
