@@ -271,6 +271,9 @@ However, deployment readiness was significantly impacted by communication gaps a
 
 By improving documentation, coordination, and cross-team communication, the team will be better positioned to deliver work predictably and reduce friction in future sprints. This will allow the team’s strong development performance to translate into successful, end-to-end delivery.
 
+
+
+
 ---
 
 **T7.4.**
@@ -898,6 +901,23 @@ The team achieved technical stability in Cart Operations, successfully linking t
 - Targeted newsletter notifications for specific customer segments.
 
 <img width="882" height="149" alt="image" src="https://github.com/user-attachments/assets/f5d2af61-4441-481a-900f-cca6050d762e" />
+
+---
+
+**7.1**
+
+- **What Went Well**
+  - Successful implementation of all planned features (equivalent to good estimation), especially the complex refactoring to the new architecture.
+  - Good adherence to coding standards and best practices.
+  - Good collaboration between team members, with effective communication and support.
+  - More consistent progression along the sprint.
+
+- **What Went Wrong**
+  - Since the refactoring to the new architecture was a complex task, and was required before moving to other frontend related issues, it lead to an initial period of stagnation in the sprint.
+  - Due to the sheer last-minute integration requests from other teams, combined with the team members' lack of availability in the end of the semester, lead to a much more stressful end of the sprint than desired.
+
+- **What is Still a Problem**
+  - There's nothing to report here.
 
 ---
 
