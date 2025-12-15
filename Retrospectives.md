@@ -809,22 +809,27 @@ Unfortunately, one user story could not be completed because the team responsibl
 - Order Review & Confirmation Screens
 
 **Status** 
+
 Cart management features (removing items, fixing database fetch) are Done. However, the broader Checkout flow (Payment methods #176, Order Review #179, Checkout Service #595) remains in the Product Backlog and was not started.
 
 **What Went Well**
 
 **1. Cart Stability & Logic Fixed**
+
 The team successfully resolved critical backend logic. Specifically, "Fixed Cloud Database" (#3) and ensuring the cart "correctly fetches userId from auth service" are marked as Done. This proves the data flow is now working.
 
 **2. Modular Feature Completion**
+
 Breaking down the cart features worked well. Individual components like "Remove Items from Cart" (#850) and "View Cart Summary" (#847) were successfully moved to Done, showing steady progress on the frontend.
 
-**Local Deployment Success**
+**3. Local Deployment Success**
+
 The task "deployment code added into working local cart" (#2) is in the Done column. This confirms that while cloud deployment failed, the containerization/local setup was achieved.
 
 **What Didn’t Go Well**
 
 **1. Checkout Scope Not Touched**
+
 A significant portion of the planned Sprint 3 scope is still sitting in the Product Backlog. This includes:
 - "Implement Checkout Service" (#595)
 
@@ -833,14 +838,17 @@ A significant portion of the planned Sprint 3 scope is still sitting in the Prod
 - "Payment methods" (#176) This suggests the sprint was either over-scoped or the team got stuck perfecting the Cart before moving to Checkout.
 
 **2. Epic Management**
+
 The parent Epic "Cart Operations" (#541) is still in the Product Backlog despite its sub-tasks (like #850, #847) being Done. This makes tracking actual progress difficult at a glance.
 
 **What Is Still a Problem**
 
 **1. Disconnect Between Frontend and Backend**
+
 Checkout We have "Checkout implementation" (#1) in the Done column, but "Implement Checkout Service" (#595) is in the Backlog. This implies we might have a frontend button that doesn't actually connect to a working backend service yet.
 
 **2. Deployment Blockers**
+
 Since "Deployment code" (#2) is only "Done" (and not Accepted) and restricted to the local cart, we still lack a live environment to test the integration of these finished cart features.
 
 **Lessons Learned**
