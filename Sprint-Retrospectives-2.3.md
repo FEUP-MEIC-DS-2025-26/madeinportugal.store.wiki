@@ -44,4 +44,4 @@
 
 ## What to Improve (and `Verifiable action points` for a fictional Sprint 4)
 * Communication with other teams;
-> *While once again communication with teams within the TP class flowed smoothly, the communication with some teams outside the class hit a few roadblocks, mainly because we received no answers to our inquiries. In future we should try to badger the other teams a bit more.*
+> *While once again communication with teams within the TP class flowed smoothly, the communication with some teams outside the class hit a few roadblocks, mainly because we received no answers to our inquiries. In the future we should try to badger the other teams a bit more.*
