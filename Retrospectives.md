@@ -974,6 +974,20 @@ In this sprint, our team addressed the following key areas:
 **What Went Wrong:**
 - Lack of communication
 
+**T7.4.**
+
+* **What Went Well**
+
+- Deployment was greatly improved;
+- Development of authentication and Feup's gateway increased the security of the platform;
+- Improved gateway to allow for larger files;
+- Modified frontend to adapt to micro-frontend approach;
+
+* **What Went Wrong**
+
+- College workload made it harder to develop every issue;
+- Development was impaired and slowed-down by having to wait for other teams;
+
 
 **T2.2**
 
