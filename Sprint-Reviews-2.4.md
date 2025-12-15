@@ -11,3 +11,5 @@ Developed a quality, responsive UI for product filtering and browsing.
 
 # Sprint 3
 
+Placed effort in improving our capability to tests our code. Achieved around 70% code coverage. 
+
