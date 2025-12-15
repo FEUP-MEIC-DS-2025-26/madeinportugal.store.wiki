@@ -36,3 +36,12 @@ Although the microfrontend is deployed on the platform, lack of synchronised tim
 
   - **Product data consistency** <br>
 Inconsistent handling of the shared product catalog caused unexpected issues in our microfrontend when products were removed or replaced without a clear standard. Defining a simple product-creation standard would help avoid similar problems in future sprints.
+
+# Sprint 3
+* **What Went Well**
+  - **Adaptability and delivery under constraints** <br>
+Despite having to abandon one feature that was tightly coupled with another planned feature, the team successfully completed the remaining planned work, maintaining steady progress and meeting the sprint objectives.
+
+* **What could be improved**
+  - **Communication with other teams** <br>
+We started implementing a feature at the beginning of Sprint 3 and completed its development. However, at a later stage, another team informed us that they were already working on the same feature, which forced us to abandon our implementation. Earlier and clearer cross-team coordination would have avoided duplicated effort and wasted development time.
