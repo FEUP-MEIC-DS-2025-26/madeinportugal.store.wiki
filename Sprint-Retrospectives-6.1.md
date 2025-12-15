@@ -72,5 +72,8 @@
 - Improvement of the email templates, so predefined emails already have predifined fillable spots.
 - Usage of a real SMTP provider, using an official billing method that can be able to use.
 - Support custom pictures/icons per notification type.
-- Specific newsletter notifications for a target customer base.
+- Targeted newsletter notifications for specific customer segments.
+
+<img width="882" height="149" alt="image" src="https://github.com/user-attachments/assets/f5d2af61-4441-481a-900f-cca6050d762e" />
+
 
