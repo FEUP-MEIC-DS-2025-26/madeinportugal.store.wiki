@@ -1,5 +1,8 @@
 # Sprint 1
 
+Developed and explored a POC and prototype for product browsing with Svelte and fast API.
+Created communication channels and strategies to work together as a team.
+
 # Sprint 2
 
 Although the team didn't reach a full functional state in time for the end of the sprint, they are moving in the right direction.
