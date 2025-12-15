@@ -709,6 +709,36 @@ What Went Wrong:
 
   - Asset dependencies (e.g., logos) should be finalized earlier to avoid potential blockers for implementation tasks.
 
+**T1.4.**
+
+* **What Went Well**
+
+  - **Core Platform Integrations Completed** <br>
+Successfully integrated the service with the MIPS Gateway, aligning it with the platform’s core infrastructure and unblocking downstream dependencies.
+
+  - **Pub/Sub Integration Finalized** <br>
+Completed the Pub/Sub integration, enabling reliable asynchronous communication and validating architectural decisions from previous sprints.
+
+  - **Improved Microfrontend Interoperability** <br>
+Updated microfrontend integration links to use the official MIPS Frontend URLs, improving interoperability and reducing integration risk.
+
+  - **UI Consistency & Styling Improvements** <br>
+Fixed multiple CSS issues and visual inconsistencies, resulting in a more cohesive UI aligned with the platform’s design system.
+
+  - **Incremental Quality & Polish** <br>
+Refined layouts and styling enhanced usability and overall user perception without compromising delivery goals.
+
+  - **Effective Cross-Team Collaboration** <br>
+Coordination with backend and frontend platform teams (Gateway, Pub/Sub, MIPS Frontend) was effective and enabled smooth completion of critical integrations.
+
+* **What Needs Improvement**
+
+  - **Earlier UI Validation** <br>
+More frequent UI reviews and design checkpoints could help catch styling and layout issues earlier in the sprint.
+
+  - **Integration Dependency Planning** <br>
+Platform dependency timelines should be clarified earlier to reduce end-of-sprint pressure and last-minute coordination.
+
 **T3.3**
 
 * **What Went Well**
