@@ -139,7 +139,7 @@ The board was refined during the sprint, which resulted in an increased number o
 
 **T5.3**
 
-**Planned PBIs**
+## Planned PBIs
 - Pub/Sub integration for shopping cart operations
 
 - Event-driven cart updates and messaging flow
@@ -148,48 +148,57 @@ The board was refined during the sprint, which resulted in an increased number o
 
 - Initial Google Cloud infrastructure alignment (topics, subscriptions, IAM)
 
-**Status:**  
+## Status: 
+
 Core Pub/Sub functionality and infrastructure definitions were implemented and validated locally. The deployement of the cart was not completed.
 
 
-**What Went Well**
+## What Went Well
 
 **1. Solid Technical Progress**
+
 The team successfully integrated Pub/Sub into core shopping cart operations, enabling event-driven communication and decoupling cart logic from downstream consumers.
 
 **2. Successful Prototype-to-Production Transition**
+
 The cart prototype was effectively refactored to align with the main store project standards. 
 
 **3. Great communication between team members**
+
 Team members communicated efficiently during development.
 
-**What Didn’t Go Well**
+## What Didn’t Go Well
 
 **1. Deployment and Environment Blockers**
+
 Despite having working code and infrastructure definitions, deployment was blocked due to:
 - Unclear ownership of Google Cloud project-level resources
 - Limited access to apply Terraform in shared environments
 
-**What Is Still a Problem**
+## What Is Still a Problem
 
 **1. Undefined Deployment Ownership**
+
 It remains unclear:
 - Who is responsible for applying Terraform changes
 - Who approves infrastructure changes in the main store project
 - How application teams should coordinate infra deployments
 
 **2. Limited Access to Shared Environments**
+
 The team lacks consistent access to staging or shared environments, making it difficult to:
 - Validate Pub/Sub behavior end-to-end
 - Test integration with other services
 - Detect environment-specific issues early
 
-**Lessons Learned**
+## Lessons Learned
 
 **Infrastructure and Deployment Must Be Planned Early**
+
 Infrastructure and deployment dependencies can become critical blockers. Ownership, access, and approval paths must be clarified at the start of the sprint.
 
-**Overall Summary**
+## Overall Summary
+
 This sprint demonstrated the challenges that come with integrating Pub/Sub and event-driven architectures within a large, multi-team environment. Despite strong technical execution, high code quality, and successful local validation of both application and infrastructure changes, the team faced limitations in achieving full end-to-end delivery due to deployment and coordination constraints. Nevertheless, the sprint established a solid foundation for an event-driven shopping cart service and highlighted key process improvements needed to ensure future sprints can more effectively translate development progress into deployed, production-ready outcomes.
 
 ---
@@ -441,18 +450,18 @@ Inconsistent handling of the shared product catalog caused unexpected issues in 
 
 **T5.3**
 
-**Planned PBIs**
+## Planned PBIs
 - Implementation of core shopping cart features
 
 - Integration of cart page with main application pages
 
 - Enable navigation to the cart page from the home page
 
-**Status:**
+## Status: 
 
 Some core cart logic was completed, but several planned features were deferred to Sprint 3 due to technical issues and dependencies on other teams. Deployment and page reachability were not successfully completed.
 
-**What Went Well**
+## What Went Well 
 
 **1. Improved Sprint Focus**
     
@@ -471,7 +480,7 @@ Despite broader challenges, the team fully implemented and validated key cart fu
 
 - Adding and removing items (locally)
 
-**What Didn’t Go Well**
+## What Didn’t Go Well 
 
 **1. Dependency-Related Delays**
     
@@ -495,7 +504,7 @@ There was ongoing confusion regarding how the cart functionality should integrat
 
 Various technical issues, particularly related to environment setup and integration, slowed development and reduced overall sprint throughput.
 
-**What Is Still a Problem**
+## What Is Still a Problem 
 
 **1. Unclear Integration Responsibilities**
     
@@ -508,11 +517,11 @@ Limited access and unclear processes for deploying to shared environments contin
 **3. Carryover Work Between Sprints**
 Due to unresolved dependencies, multiple features had to be carried over to Sprint 3, increasing pressure on future sprint planning.
 
-**Lessons Learned**
+## Lessons Learned 
 
 Cart functionality cannot be developed in isolation. Integration contracts, ownership, and dependencies with other teams must be clarified early to avoid delays and rework.
 
-**Overall Summary**
+## Overall Summary 
 
 This sprint showed improvement in goal definition and cross-team communication, and successfully delivered core shopping cart logic.
 
@@ -802,17 +811,18 @@ Unfortunately, one user story could not be completed because the team responsibl
 <img  alt="sprint3_board_final" src="https://github.com/user-attachments/assets/50a1511d-94f3-469c-80af-033d55cbddac" />
 
 **T5.3**
-**Planned PBIs**
+
+## Planned PBIs 
 - Cart Operations (View, Modify, Remove)
 - Cloud Database Integration & User Fetching
 - Checkout Service Implementation & Payment Methods
 - Order Review & Confirmation Screens
 
-**Status** 
+## Status 
 
 Cart management features (removing items, fixing database fetch) are Done. However, the broader Checkout flow (Payment methods #176, Order Review #179, Checkout Service #595) remains in the Product Backlog and was not started.
 
-**What Went Well**
+## What Went Well 
 
 **1. Cart Stability & Logic Fixed**
 
@@ -826,7 +836,7 @@ Breaking down the cart features worked well. Individual components like "Remove 
 
 The task "deployment code added into working local cart" (#2) is in the Done column. This confirms that while cloud deployment failed, the containerization/local setup was achieved.
 
-**What Didn’t Go Well**
+## What Didn’t Go Well 
 
 **1. Checkout Scope Not Touched**
 
@@ -841,7 +851,7 @@ A significant portion of the planned Sprint 3 scope is still sitting in the Prod
 
 The parent Epic "Cart Operations" (#541) is still in the Product Backlog despite its sub-tasks (like #850, #847) being Done. This makes tracking actual progress difficult at a glance.
 
-**What Is Still a Problem**
+## What Is Still a Problem 
 
 **1. Disconnect Between Frontend and Backend**
 
@@ -851,7 +861,7 @@ Checkout We have "Checkout implementation" (#1) in the Done column, but "Impleme
 
 Since "Deployment code" (#2) is only "Done" (and not Accepted) and restricted to the local cart, we still lack a live environment to test the integration of these finished cart features.
 
-**Lessons Learned**
+## Lessons Learned 
 
 Don't Let Perfect be the Enemy of Done We spent the entire sprint perfecting Cart Operations (database fixes, removal logic, viewing summaries) but left zero time for the Checkout Service. In the next sprint, we must prioritize the critical path (getting an order through) over refining the cart UI.
 
@@ -860,7 +870,7 @@ Overall Summary
 
 The team achieved technical stability in Cart Operations, successfully linking the cloud database and auth services locally. However, we missed the sprint goal regarding the Checkout Service and Payments, which remain in the backlog. The disconnect between the frontend "Checkout implementation" (Done) and the backend "Checkout Service" (Backlog) presents a clear risk that needs immediate attention in the next sprint planning.
 
----
+--- 
 
 **T7.3**
 
