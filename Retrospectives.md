@@ -992,3 +992,40 @@ In Sprint 3 did we focus on to make our product, the Performance Table, more rob
 
 - **What to improve**
 More different values could be integrated with other teams to ensure it reflects the page and the state of the website. In addition are there still functionalities that might be added such as following and implementing the rules of Authentication to ensure that users can explore our product safely. Also, the product should also include more styling and themes to ensure it inherits the same styling as the rest of the website. 
+
+---
+
+**T5.4**
+
+**Status:**
+We did not complete the full scope of planned work this sprint. However, the features that were delivered are **fully functional, stable, and working properly**, marking a shift from previous infrastructure blockers to actual usable value.
+
+---
+**What Went Well**
+
+**1. High Stability and Correctness**
+Unlike previous sprints where deployment or feature depth was compromised, the work delivered in Sprint 3 is working properly. We prioritized **correctness over speed**, ensuring no immediate rework is required.
+
+**2. Deployment Success**
+The deployment issues (process and credit limits) from Sprints 1 & 2 have been resolved. The delivered features are successfully running in the target environment.
+
+---
+
+**What Didn’t Go Well**
+
+**1. Lower Velocity**
+We did not achieve the volume of work initially planned. The focus on ensuring stability and finalizing the pipeline meant we had to **reduce our scope** and push some items to the next sprint.
+
+---
+
+**Lessons Learned**
+
+**Quality Over Quantity**
+It is better to deliver fewer features that work perfectly than a large number of features that require immediate bug fixing. This sprint proved that slowing down allows us to validate functionality properly.
+
+---
+
+**Overall Summary**
+Sprint 3 was a **consolidation sprint**. While we did not deliver as much volume as we wanted, we successfully shifted from the blockers of previous sprints to a state where features are **"working properly."**
+
+The output is smaller than anticipated, but it is **high-quality and dependable**. For the next sprint, the goal is to maintain this stability while gradually increasing our velocity again.
