@@ -138,7 +138,7 @@ However, technical issues, unresolved dependencies, and deployment challenges pr
 
 # Sprint 3
 
-Planned PBIs
+**Planned PBIs**
 - Cart Operations (View, Modify, Remove)
 - Cloud Database Integration & User Fetching
 - Checkout Service Implementation & Payment Methods
