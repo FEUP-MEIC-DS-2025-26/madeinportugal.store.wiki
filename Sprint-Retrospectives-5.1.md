@@ -30,7 +30,17 @@
 - Infrastructure-related components were not ready in time to be fully integrated (e.g., authentication).
 
 # Sprint 3
-// TODO
+## Positive points
+- Functionalities were prioritized and developed ahead of time;
+- Communication with other teams about integration was made as soon as possible.
+
+## Process suggestions and improvements
+- Unit tests and acceptance tests for each feature (if applicable);
+- Git pre-commit hooks to avoid commits that the linter says are not formatted properly;
+- Deployment to a development instance everytime a commit is pushed to the dev branch.
+
+## Blockers
+- External influences (course) reduced the available time for development.
 
 ---
 
