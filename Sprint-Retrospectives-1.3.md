@@ -29,3 +29,7 @@
 - Finalization of the pub/sub implementation.
 
 - Integration of our microservice with the updated frontend on the landing page.
+
+## What Needs Improvement
+
+- Translation of some category names into English.
