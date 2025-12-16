@@ -882,6 +882,19 @@ Unfortunately, one user story could not be completed because the team responsibl
 
 <img  alt="sprint3_board_final" src="https://github.com/user-attachments/assets/50a1511d-94f3-469c-80af-033d55cbddac" />
 
+**T5.1**
+* **Positive points**
+  - Functionalities were prioritized and developed ahead of time;
+  - Communication with other teams about integration was made as soon as possible.
+
+* **Process suggestions and improvements**
+  - Unit tests and acceptance tests for each feature (if applicable);
+  - Git pre-commit hooks to avoid commits that the linter says are not formatted properly;
+  - Deployment to a development instance everytime a commit is pushed to the dev branch.
+
+* **Blockers**
+  - External influences (course) reduced the available time for development.
+
 **T5.3**
 
 ## Planned PBIs 
