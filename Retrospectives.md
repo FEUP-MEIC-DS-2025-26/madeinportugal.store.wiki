@@ -478,6 +478,20 @@ Inconsistent handling of the shared product catalog caused unexpected issues in 
 
 <img alt="board2" src="https://github.com/user-attachments/assets/eac2e4a4-d392-4d12-8e71-e3026b74fcc9" />
 
+**T5.1**
+* **Positive points**
+  - Most of the promised tasks for this sprint were done without impediments or mocks;
+  - The integration with the production infrastructure is done, even after a lot of problems.
+
+* **Process suggestions and improvements**
+  - Make more decisions for the teams and communicate with them as quickly as possible to Teams.
+
+* **Blockers**
+  - Scrum Master was sick during the weekend;
+  - Being one of the first groups that integrated with the production infrastructure meant that we faced more issues by ourselves;
+  - Asynchronous communication between teams is really inefficient via Teams;
+  - Infrastructure-related components were not ready in time to be fully integrated (e.g., authentication).
+
 ---
 
 **T5.3**
