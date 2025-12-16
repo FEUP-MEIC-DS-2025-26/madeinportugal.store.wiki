@@ -41,5 +41,30 @@
 
 <img src="https://github.com/user-attachments/assets/01be5734-46c5-4710-bde3-f61e486b0dcc" />
 
+# Sprint 3
 
+## Sprint Objectives
+* Work on final integration of our features with the microservices repo.
+* Ensure no bugs and errors were happening in this merging process.
+* Prepare final presentation and demo for last week.
+* If possible work on the development of the promotion and pricing tools.
 
+## What went well
+* Solved the conflicts of our features with the micro-frontends repo.
+* Managed to work on adding the services developed to the main repo.
+* Worked through some doughts and problems that were raised on the merging.
+* Team took iniciative and were more proactive than ever.
+
+## What went wrong
+* Lack of time to work on the promotion and pricing tools feature we proposed to do in the start of the Sprint.
+
+## What could be done differently for the next sprint
+* Better time awareness of our deadlines.
+* Understand better our capacity as a team.
+
+## After Sprint 3
+<img width="1806" height="747" alt="image" src="https://github.com/user-attachments/assets/a7cd4086-6f66-4ecf-b0c1-a293816e058a" />
+
+# To resume
+
+As a team we improved week by week, gaining each others trust and learning how to work together. After all, we are proud of not only the work we were able to do but also the evolution we had.
