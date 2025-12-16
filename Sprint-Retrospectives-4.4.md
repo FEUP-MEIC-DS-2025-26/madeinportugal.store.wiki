@@ -63,7 +63,7 @@
 * Understand better our capacity as a team.
 
 ## After Sprint 3
-<img width="1806" height="747" alt="image" src="https://github.com/user-attachments/assets/a7cd4086-6f66-4ecf-b0c1-a293816e058a" />
+<img src="https://github.com/user-attachments/assets/a7cd4086-6f66-4ecf-b0c1-a293816e058a" />
 
 # To resume
 
