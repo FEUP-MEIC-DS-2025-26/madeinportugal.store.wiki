@@ -140,7 +140,7 @@ We did not standardize the format of our commit messages once again. This should
 
 ## Overview
 
-Sprint 3 focused on improving frontend quality, usability, and delivery reliability while attempting to complete long-awaited cross-page integrations. We successfully adopted the Material UI (MUI) component library, implemented input validation for the pricing breakdown form, and refined our CI/CD pipeline to improve deployment confidence. These changes improved consistency, robustness, and developer experience.
+Sprint 3 focused on improving frontend quality, usability, and delivery reliability while attempting to complete long-awaited cross-page integrations. We prepared the adoption of the Material UI (MUI) component library, implemented input validation for the pricing breakdown form, and refined our CI/CD pipeline to improve deployment confidence. These changes improved consistency, robustness, and developer experience.
 
 However, we were unable to complete the planned cross-page integrations. The pricing breakdown was not integrated into the product page, and although the customization integration with the product configuration page was implemented, it was not accepted due to a CORS-related bug. Additionally, planned unit testing for both the backend and frontend was not completed. While commit message formatting improved toward the end of the sprint, it was not consistently applied throughout.
 
@@ -148,21 +148,21 @@ Overall, Sprint 3 delivered meaningful quality and infrastructure improvements b
 
 ## What went well
 
-### 1. UI Consistency and Usability Improvements
-
-The adoption of the Material UI component library significantly improved visual consistency, accessibility, and maintainability of the frontend. Standardized components reduced custom styling overhead and laid a strong foundation for future UI work.
-
-### 2. Improved Input Robustness
+### 1. Improved Input Robustness
 
 Input validation was successfully implemented for the pricing breakdown form, reducing the risk of invalid or malformed data reaching the backend. This improves system stability and user experience, particularly as integrations expand.
 
-### 3. CI/CD Pipeline Refinement
+### 2. CI/CD Pipeline Refinement
 
 The CI/CD pipeline was refined, improving build reliability and deployment confidence. This investment reduces friction during development and supports faster iteration in eventual future sprints.
 
-### 4. Improved Commit Hygiene (Partially)
+### 3. Improved Commit Hygiene (Partially)
 
 Commit message formatting was respected toward the end of the sprint, indicating progress toward better version control discipline. This shows the team is capable of adhering to process improvements once reinforced.
+
+### 4. Progress in Material UI adoption (Not Yet Applied)
+
+The Material UI (MUI) component library was successfully integrated at the codebase level, and initial components were prepared. However, the full visual rollout was intentionally postponed to avoid visual inconsistency, as dependent integration groups had not yet adopted MUI. Further refinement is still needed before full application, but the groundwork has been laid for a consistent and modern UI once cross-team alignment is achieved.
 
 ## What went wrong
 
@@ -207,3 +207,9 @@ The sprint contained multiple quality and infrastructure-focused tasks (UI libra
   - *Verified by*: 90%+ compliance across all Sprint 4 commits, measured at sprint end.
   - *Owner*: Scrum Master
   - *Deadline*: Entire Sprint 4 (assuming project development continued)
+
+- **Refine and apply Material UI consistently**
+  - **Goal**: Finalize MUI component usage and apply it once dependent integration groups are aligned.
+  - **Verified by**: All user-facing components use MUI consistently across integrated pages in staging.
+  - **Owner**: Dev Team
+  - **Deadline**: Sprint 4 (subject to integration readiness, and assuming project development continued)
