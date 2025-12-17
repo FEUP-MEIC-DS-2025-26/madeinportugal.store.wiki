@@ -136,3 +136,74 @@ We did not standardize the format of our commit messages once again. This should
   - *Owner*: Scrum Master
   - *Deadline*: Throughout Sprint 3
 
+# Sprint 3 Retrospective
+
+## Overview
+
+Sprint 3 focused on improving frontend quality, usability, and delivery reliability while attempting to complete long-awaited cross-page integrations. We successfully adopted the Material UI (MUI) component library, implemented input validation for the pricing breakdown form, and refined our CI/CD pipeline to improve deployment confidence. These changes improved consistency, robustness, and developer experience.
+
+However, we were unable to complete the planned cross-page integrations. The pricing breakdown was not integrated into the product page, and although the customization integration with the product configuration page was implemented, it was not accepted due to a CORS-related bug. Additionally, planned unit testing for both the backend and frontend was not completed. While commit message formatting improved toward the end of the sprint, it was not consistently applied throughout.
+
+Overall, Sprint 3 delivered meaningful quality and infrastructure improvements but fell short on integration and testing goals, indicating a continued tendency to prioritize internal improvements over externally verifiable feature completion.
+
+## What went well
+
+### 1. UI Consistency and Usability Improvements
+
+The adoption of the Material UI component library significantly improved visual consistency, accessibility, and maintainability of the frontend. Standardized components reduced custom styling overhead and laid a strong foundation for future UI work.
+
+### 2. Improved Input Robustness
+
+Input validation was successfully implemented for the pricing breakdown form, reducing the risk of invalid or malformed data reaching the backend. This improves system stability and user experience, particularly as integrations expand.
+
+### 3. CI/CD Pipeline Refinement
+
+The CI/CD pipeline was refined, improving build reliability and deployment confidence. This investment reduces friction during development and supports faster iteration in eventual future sprints.
+
+### 4. Improved Commit Hygiene (Partially)
+
+Commit message formatting was respected toward the end of the sprint, indicating progress toward better version control discipline. This shows the team is capable of adhering to process improvements once reinforced.
+
+## What went wrong
+
+### 1. Cross-Page Integration Still Not Delivered
+
+The pricing breakdown was not integrated into the product page, despite being a recurring sprint objective. The customization integration with the product configuration page was technically completed but rejected due to a CORS bug, preventing acceptance and end-to-end verification. This continues the pattern of integration work being deferred or blocked late in the sprint.
+
+### 2. Testing Was Deprioritized
+
+Unit testing for both backend and frontend was not implemented. This creates risk as complexity increases and reduces confidence in future refactoring and integration efforts.
+
+### 3. Late Process Adoption
+
+While commit format compliance improved, it was not enforced consistently throughout the sprint. Late adoption limited its usefulness for tracking sprint progress and reviewing changes.
+
+### 4. Overloading the Sprint With Quality Improvements
+
+The sprint contained multiple quality and infrastructure-focused tasks (UI library migration, validation, CI/CD refinement) alongside integration and testing goals. This diluted focus and contributed to the non-completion of higher-risk integration work.
+
+## Verifiable Action Points (VAP)
+
+- **Fix CORS issue blocking product configuration integration**
+  - *Goal*: Resolve the CORS bug preventing acceptance of the customization integration.
+  - *Verified by*: Successful end-to-end flow from product configuration page to pricing breakdown, validated in staging without browser CORS errors.
+  - *Owner*: Dev Team
+  - *Deadline*: Early Sprint 4 (assuming project development continued)
+
+- **Integrate Pricing Breakdown into Product Page**
+ - *Goal*: Complete and validate the integration of the pricing breakdown on the product page.
+ - *Verified by*: User can access and interact with the breakdown widget directly from the product page in staging.
+ - *Owner*: Dev Team
+ - *Deadline*: End of Sprint 4 (assuming project development continued)
+
+- **Introduce Unit Testing (Frontend & Backend)**
+ - *Goal*: Establish baseline unit test coverage for critical logic.
+ - *Verified by*: Test suites running in CI with a minimum agreed coverage threshold (e.g., smoke tests or critical paths).
+ - *Owner*: Dev Team
+ - *Deadline*: End of Sprint 4 (assuming project development continued)
+
+- **Enforce Commit Message Format From Sprint Start**
+ - *Goal*: Ensure commit formatting is applied consistently throughout the sprint.
+ - *Verified by*: 90%+ compliance across all Sprint 4 commits, measured at sprint end.
+ - *Owner*: Scrum Master
+ - *Deadline*: Entire Sprint 4 (assuming project development continued)
