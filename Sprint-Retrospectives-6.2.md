@@ -191,19 +191,19 @@ The sprint contained multiple quality and infrastructure-focused tasks (UI libra
   - *Deadline*: Early Sprint 4 (assuming project development continued)
 
 - **Integrate Pricing Breakdown into Product Page**
- - *Goal*: Complete and validate the integration of the pricing breakdown on the product page.
- - *Verified by*: User can access and interact with the breakdown widget directly from the product page in staging.
- - *Owner*: Dev Team
- - *Deadline*: End of Sprint 4 (assuming project development continued)
+  - *Goal*: Complete and validate the integration of the pricing breakdown on the product page.
+  - *Verified by*: User can access and interact with the breakdown widget directly from the product page in staging.
+  - *Owner*: Dev Team
+  - *Deadline*: End of Sprint 4 (assuming project development continued)
 
 - **Introduce Unit Testing (Frontend & Backend)**
- - *Goal*: Establish baseline unit test coverage for critical logic.
- - *Verified by*: Test suites running in CI with a minimum agreed coverage threshold (e.g., smoke tests or critical paths).
- - *Owner*: Dev Team
- - *Deadline*: End of Sprint 4 (assuming project development continued)
+  - *Goal*: Establish baseline unit test coverage for critical logic.
+  - *Verified by*: Test suites running in CI with a minimum agreed coverage threshold (e.g., smoke tests or critical paths).
+  - *Owner*: Dev Team
+  - *Deadline*: End of Sprint 4 (assuming project development continued)
 
 - **Enforce Commit Message Format From Sprint Start**
- - *Goal*: Ensure commit formatting is applied consistently throughout the sprint.
- - *Verified by*: 90%+ compliance across all Sprint 4 commits, measured at sprint end.
- - *Owner*: Scrum Master
- - *Deadline*: Entire Sprint 4 (assuming project development continued)
+  - *Goal*: Ensure commit formatting is applied consistently throughout the sprint.
+  - *Verified by*: 90%+ compliance across all Sprint 4 commits, measured at sprint end.
+  - *Owner*: Scrum Master
+  - *Deadline*: Entire Sprint 4 (assuming project development continued)
