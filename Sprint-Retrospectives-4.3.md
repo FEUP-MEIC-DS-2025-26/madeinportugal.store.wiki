@@ -48,13 +48,13 @@
 
 ## What went well
 * Successfully implemented the static "About Us" page.
-* 
-* 
+* Ensured full compliance and alignment with the work developed by the other teams.
+* Successfully integrated the Producer Profile prototype into the official website.
 
 ## What went wrong
 * Difficulty in identifying existing PBIs in the backlog related with our ongoing work (ex: Producer Description features).
 * Bad communication and unclear issue descriptions led to the misinterpretation of some PBI.
-* 
+
 ## Project Board
 
 ### Beginning of the sprint
