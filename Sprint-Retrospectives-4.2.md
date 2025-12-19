@@ -16,4 +16,11 @@
 # What Went Wrong
 - We were not able to integrate the frontend directly on the main website
 
+## Sprint 3
+# What Went Well
+- We were able to integrate our project into the main website as intended
+- We integrated github actions into our development pipeline
 
+# What Went Wrong
+- We were not able to do as much as we envisioned due to problems in the deployment and mips integration
+- Up until the last week, only one member could deploy due to the github actions being down and google cloud problems, which slowed us down
