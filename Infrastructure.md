@@ -9,9 +9,6 @@ See the ToC below to find what you need:
 - [How to integrate?](#how-to-integrate)
 - [Prerequisites](#prerequisites)
 - [Infrastructure Overview](#infrastructure-overview)
-  - [Frontend: Micro-frontend](#frontend-micro-frontend)
-  - [Middleware: Gateway](#middleware-gateway)
-  - [Backend: Pub/Sub](#backend-pubsub)
 - [Q&A](#qa)
 - [More resources](#more-resources)
 
@@ -68,20 +65,9 @@ These requisites are only necessary until the final delivery; it is okay if they
 - The "root" micro-frontend, depending on the page, is programmed to request components from other micro-frontends as needed;
 - When a micro-frontend needs data from its backend, a request is made to the gateway, specifying the request itself and which microservice should be contacted;
 - Each request to the gateway is responded to by the gateway with the content of the answer given by the microservice;
+- The gateway should also handle common tasks for all backends, including authentication and security;
 - When a micro-frontend wants to do an action to a different microservice, it should request its backend via a REST API to ask for that action via the Google Pub/Sub; When that microservice is available, it sends the response to the Pub/Sub, which is later read by the backend;
 - Each microservice is also responsible for listening to subscribed messages and for sending state changes of their own context in a way that is useful for other microservices; the Google Pub/Sub is the intermediary of this event-driven communication.
-
-### Frontend: Micro-frontend
-
-// TODO
-
-### Middleware: Gateway
-
-// TODO
-
-### Backend: Pub/Sub
-
-// TODO
 
 ## Q&A
 
@@ -119,6 +105,7 @@ Special thanks to:
 - [Prof. Filipe Figueiredo Correia](mailto:ffcorreia@fe.up.pt) for the architecture design;
 - [Gustavo Poção Mateus](mailto:up202403109@up.pt) for the micro-frontend implementation;
 - [Eduardo Castro Portugal Ferreira](mailto:up202206628@up.pt) for the gateway implementation;
+- [António Abílio Parada Santos](mailto:up202205469@up.pt) and [Vanessa Sophie Barros Queirós](mailto:up202207919@up.pt) for the authentication service and their integration with the gateway;
 - [Rubem Viscard Neto](mailto:up202207086@up.pt) for the Pub/Sub emulator;
 - [Henrique Sardo Fernandes](mailto:up202204988@up.pt) and the devCoPs team for the deployment help;
 - [José Carlos Malheiro de Sousa](mailto:up202208817@up.pt) and [Nuno Simão Nunes Rios](mailto:up202206272@up.pt) for sharing their experience with Google Pub/Sub.
