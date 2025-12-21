@@ -200,11 +200,9 @@ The MCP Server consumes the following RESTful endpoints from the external Jumpse
 | :--- | :--- | :--- | :--- |
 | **Products** | `POST` | `$IMAGE_SEARCH_SERVICE_URL` | `image_search` |
 
-## Sprints
+## Sprint Retrospectives
 
 ### Sprint 1
-
-#### Sprint Retrospective
 
 * **What Went Well**
   - Tasks were more evenly spread between group members, leading to more productivity as a whole;
@@ -222,20 +220,30 @@ The MCP Server consumes the following RESTful endpoints from the external Jumpse
 
 ### Sprint 2
 
-* **What Went Well**
+- **What Went Well**
+  - Tasks were more evenly spread between group members, leading to more productivity as a whole;
+  - Pub/Sub was finished and integration with another team's work went smoothly;
 
-- Tasks were more evenly spread between group members, leading to more productivity as a whole;
-- Pub/Sub was finished and integration with another team's work went smoothly;
+- **What Went Wrong**
+  - Deployment still prooved difficult, many errors and bugs;
+  - Github actions were non functional for a period during production;
+  - Changes in how front ends should be built made our "NEXT" based front end unusable;
+
+- **What are we going to do to improve?**
+  - Not leave the merge of our features to the last few days, to have more time to fix issues with the deployment;
+
+### Sprint 3
+
+**T7.4.**
+- **What Went Well**
+  - Deployment was greatly improved;
+  - Development of authentication and Feup's gateway increased the security of the platform;
+  - Improved gateway to allow for larger files;
+  - Modified frontend to adapt to micro-frontend approach;
 
 * **What Went Wrong**
-
-- Deployment still prooved difficult, many errors and bugs;
-- Github actions were non functional for a period during production;
-- Changes in how front ends should be built made our "NEXT" based front end unusable;
-
-* **What are we going to do to improve?**
-
-- Not leave the merge of our features to the last few days, to have more time to fix issues with the deployment;
+  - College workload made it harder to develop every issue;
+  - Development was impaired and slowed-down by having to wait for other teams;
 
 ## Future Enhancements
 
