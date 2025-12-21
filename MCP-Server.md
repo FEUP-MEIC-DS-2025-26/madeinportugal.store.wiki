@@ -122,35 +122,35 @@ The diagram depicts four main deployment environments:
 ## Technologies
 
 ### Core Technologies
-- **Frontend Framework**: Next.js 15+ with React 18+, TypeScript
+- **Frontend Framework**: React 18.3.1
+- **Fontend Backend**: Node.js 18+
 - **Backend Framework**: FastMCP (Python-based MCP server implementation)
 - **Python Version**: 3.13
-- **Node Version**: Node.js 20
 - **Package Managers**:
     - Frontend: pnpm
     - Backend: uv (Python package manager)
-- **Styling**: Tailwind CSS with custom assistant-ui components
+- **Styling**: Tailwind CSS
 
 ### AI Integration Layer
 - **Primary AI Model**: Google Gemini 2.5 Flash (via @ai-sdk/google)
 - **AI SDK**: Vercel AI SDK for streaming purposes
 - **MCP Protocol**: Model Context Protocol for tool integration
     - FastMCP server implementation
-    - SSE (Server-Sent Events) transport for real-time communication
+    - Streamable HTTP for real-time communication
 - **Tool integration**:
     - Product search via Jumpseller API
     - Custom tool definitions
 
 ### Infrastructure and Deployment
 - **Google Cloud Platform**:
-    - **Cloud Run**: Serverless container deployment for both frontend and backend
+    - **Cloud Run**: Serverless container deployment for frontend, frontend backend, backend, agent, pub/sub;
     - **Artifact Registry**: Docker image storage (region: europe-west1)
 - **Containerization**: Docker with multi-stage builds
 - **Infrastructure as Code**: Terraform
     - Provider: hashicorp/google ~> 6.0
     - Resources: Cloud Run services with IAM policies
 - **CI/CD**:
-    - **Platform**: GitHub Actions  
+    - **Platform**: GitHub Actions (alternatively, custom script `deploy<version number>.sh`, where `version number = 2, 3`)
 
 ## API Endpoints
 
@@ -162,19 +162,25 @@ These endpoints facilitate real-time communication between the AI agents/clients
 
 | Endpoint Path | Method | Description | Transport Protocol |
 | :--- | :--- | :--- | :--- |
-| **`/mcp`** (or `/mcp/sse`) | **GET/POST** | Primary **Model Context Protocol** endpoint. Used by the client to initialize the session and call the backend tools (e.g., `get_all_products`). | **SSE** (Server-Sent Events) or HTTP |
+| **`/mcp`** | **GET/POST** | Primary **Model Context Protocol** endpoint. Used by the client to initialize the session and call the backend tools (e.g., `get_all_products`). | Streamable HTTP |
 
 ---
 
-### 2. Client/Agent Frontend Endpoints (Exposed)
+### 2. Agent Frontend Endpoints (Exposed)
 
-The Next.js frontend application exposes a serverless route to manage the conversational state, which brokers communication between the user, the Gemini model, and the MCP Server.
+The Agent exposes a RESTful API (Google ADK API Server).
 
 | Endpoint Path | Method | Description | Protocol |
 | :--- | :--- | :--- | :--- |
 | **`/api/chat`** | **POST** | Handles the core chat stream: receives user messages, calls the **Google Gemini** model, and manages the execution of backend MCP tools. | **HTTPS** (via Vercel AI SDK) |
 
+<figure>
+    <img width="1920" alt="API 1" src="https://github.com/user-attachments/assets/31a750c2-9263-4df8-9f26-bce362313a0f" />
+   <img width="1920" alt="API 2" src="https://github.com/user-attachments/assets/6c33c7bf-1046-42ba-b974-563ec72e9c1f" />
+</figure>
+
 ---
+
 
 ### 3. External Jumpseller API Endpoints (Consumed by Backend)
 
