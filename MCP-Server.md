@@ -8,6 +8,9 @@ The goal of the MCP Server is to connect the store’s core services with AI sys
 ## Vision
 The MCP Server aims to create a smarter, context-aware store environment by bridging core services with AI-assisted systems. It enables natural language interaction and intelligent automation, allowing the store to respond dynamically to user intent and deliver personalized, efficient experiences.
 
+## Business Value
+The MCP Server delivers business value to the store by transforming how customers engage with it. Customers can browse, create, and wishlist products, or even search by uploading an image, while stores benefit from streamlined workflows and dynamic responses to inventory and order updates. The conversational nature of the interactions makes the experience more intuitive and personal. 
+
 ## Key Features
 - **Context Synchronization**: Automatically synchronizes product metadata, store, location data and customer interactions into a unified context accessible by AI assistants and other services.
 
@@ -256,3 +259,8 @@ The MCP Server consumes the following RESTful endpoints from the external Jumpse
 - `get_customer_details` - single view
 - `create_customer_note` - add internal notes
 - `recommend_products` - AI-based suggestions
+
+## How to Run
+- development: `docker compose up --build`
+- production: `./startup.sh`
+Note that the environment variables need to be set up accordingly.
