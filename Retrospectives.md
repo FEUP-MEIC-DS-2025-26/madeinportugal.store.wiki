@@ -676,16 +676,14 @@ The focus for the next sprint must be: Direct development efforts toward deepeni
 
 **T7.4.**
 
-* **What Went Well**
+- **What Went Well**
+  - Tasks were more evenly spread between group members, leading to more productivity as a whole;
+  - Pub/Sub was finished and integration with another team's work went smoothly;
 
-- Tasks were more evenly spread between group members, leading to more productivity as a whole;
-- Pub/Sub was finished and integration with another team's work went smoothly;
-
-* **What Went Wrong**
-
-- Deployment still prooved difficult, many errors and bugs;
-- Github actions were non functional for a period during production;
-- Changes in how front ends should be built made our "NEXT" based front end unusable;
+- **What Went Wrong**
+  - Deployment still prooved difficult, many errors and bugs;
+  - Github actions were non functional for a period during production;
+  - Changes in how front ends should be built made our "NEXT" based front end unusable;
 
 * **What are we going to do to improve?**
 
@@ -1029,17 +1027,15 @@ In this sprint, our team addressed the following key areas:
 
 **T7.4.**
 
-* **What Went Well**
-
-- Deployment was greatly improved;
-- Development of authentication and Feup's gateway increased the security of the platform;
-- Improved gateway to allow for larger files;
-- Modified frontend to adapt to micro-frontend approach;
+- **What Went Well**
+  - Deployment was greatly improved;
+  - Development of authentication and Feup's gateway increased the security of the platform;
+  - Improved gateway to allow for larger files;
+  - Modified frontend to adapt to micro-frontend approach;
 
 * **What Went Wrong**
-
-- College workload made it harder to develop every issue;
-- Development was impaired and slowed-down by having to wait for other teams;
+  - College workload made it harder to develop every issue;
+  - Development was impaired and slowed-down by having to wait for other teams;
 
 
 **T2.2**
