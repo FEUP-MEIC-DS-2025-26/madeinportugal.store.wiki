@@ -263,4 +263,5 @@ The MCP Server consumes the following RESTful endpoints from the external Jumpse
 ## How to Run
 - development: `docker compose up --build`
 - production: `./startup.sh`
+
 Note that the environment variables need to be set up accordingly.
