@@ -113,13 +113,14 @@ The diagram depicts four main deployment environments:
 * **CI/CD Pipeline**: Automated deployment workflow using GitHub Actions and Terraform
 
 <figure>
-    <img width="1920" height="720" alt="UML_Deployment_Diagram-WithPubSub drawio_1" src="https://github.com/user-attachments/assets/3d125c75-127e-4344-851d-05c9e1b037b8" />
+    <img width="1920" alt="UML_Deployment_Diagram-WithPubSub drawio_1" src="https://github.com/user-attachments/assets/808b419a-0892-49c0-968a-82220c2a8f87" />
     <br><figcaption>
     <strong>Figure 2:</strong> MCP Server UML Deployment Diagram 
   </figcaption>
 </figure>
 
 ## Technologies
+
 ### Core Technologies
 - **Frontend Framework**: Next.js 15+ with React 18+, TypeScript
 - **Backend Framework**: FastMCP (Python-based MCP server implementation)
