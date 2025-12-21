@@ -234,7 +234,6 @@ The MCP Server consumes the following RESTful endpoints from the external Jumpse
 
 ### Sprint 3
 
-**T7.4.**
 - **What Went Well**
   - Deployment was greatly improved;
   - Development of authentication and Feup's gateway increased the security of the platform;
