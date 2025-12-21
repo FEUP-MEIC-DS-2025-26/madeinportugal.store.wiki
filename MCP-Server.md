@@ -253,12 +253,6 @@ The MCP Server consumes the following RESTful endpoints from the external Jumpse
 - `track_order` - fetch delivery updates
 
 #### Customer Tools
-- `get_customers` - list all customers
 - `get_customer_details` - single view
 - `create_customer_note` - add internal notes
 - `recommend_products` - AI-based suggestions
-
-### 3. Shopping Cart Support
-
-We aim to allow AI assistants and users to manage cart contents via natural language commands. 
-As there is another team working on integrating shopping carts into MIPS, we aim to work alongside them to implement their work into our MCP, via de PUB/SUB infrastructure.
