@@ -170,17 +170,12 @@ These endpoints facilitate real-time communication between the AI agents/clients
 
 The Agent exposes a RESTful API (Google ADK API Server).
 
-| Endpoint Path | Method | Description | Protocol |
-| :--- | :--- | :--- | :--- |
-| **`/api/chat`** | **POST** | Handles the core chat stream: receives user messages, calls the **Google Gemini** model, and manages the execution of backend MCP tools. | **HTTPS** (via Vercel AI SDK) |
-
 <figure>
     <img width="1920" alt="API 1" src="https://github.com/user-attachments/assets/31a750c2-9263-4df8-9f26-bce362313a0f" />
    <img width="1920" alt="API 2" src="https://github.com/user-attachments/assets/6c33c7bf-1046-42ba-b974-563ec72e9c1f" />
 </figure>
 
 ---
-
 
 ### 3. External Jumpseller API Endpoints (Consumed by Backend)
 
