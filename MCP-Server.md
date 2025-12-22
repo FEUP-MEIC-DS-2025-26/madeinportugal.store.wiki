@@ -32,18 +32,8 @@ System configuration and [authentication](https://github.com/FEUP-MEIC-DS-2025-2
 
 Each MCP tool returns structured JSON responses containing both data and metadata, facilitating reliable machine-to-machine communication. The architecture supports event-driven updates aswell, which enables the system to maintain real-time contextual awareness of inventory states, orders, and customer interactions. 
 
-
 To conclude, our backend design establishes a scalable and context-aware computational layer that enables adaptive, AI-assisted decision-making within the digital store ecosystem.
 
-### Authentication
-
-Authentication is made via a micro front end, where the user can register or login into the platform. For both of these features, there is a route that calls upon api.madeinportugal.store/api/auth via the MIPS-Gateway, connecting the front end to our back end, where these requests are processed in the following way:
-<figure>
-  <img width="862" height="498" alt="image daadadadad" src="https://github.com/user-attachments/assets/c4d326ec-2f4b-45d0-a3a4-1005d92a8091" />
-  <br><figcaption>
-    <strong>Figure 1:</strong> Authentication Sequence Diagram 
-  </figcaption>
-</figure>
 
 ### Client AI Models or Agents
 The frontend of the MCP server implements a modern chat interface that connects AI models and agents to the backend MCP tools. Built with Next.js and React, it provides a rich conversational UI powered by the assistant-ui library.
@@ -244,7 +234,7 @@ The MCP Server consumes the following RESTful endpoints from the external Jumpse
   - College workload made it harder to develop every issue;
   - Development was impaired and slowed-down by having to wait for other teams;
 
-## Future Enhancements
+## Possible Enhancements
 
 ### 1. Expand MCP Tool Library
 
